@@ -1,0 +1,142 @@
+{
+  "name": "britannica-sample",
+  "description": "Questions over samples/britannica-sample.md (four slices of the 1911 Encyclopaedia Britannica, ~4,600 chunks: Banks-Bassoon, Kite-Flying-Kyshtym, Map-Mars, Electrostatics-Engis). Ingest that file into the RAG API under test before running. Mixes rare names and numbers, paraphrased questions, and topics with near-duplicate articles (several BANKS biographies, Franklin's kite vs the electricity articles).",
+  "testCases": [
+    {
+      "id": "joseph-banks-royal-society",
+      "category": "biography",
+      "difficulty": "easy",
+      "question": "Whose place did the naturalist Sir Joseph Banks take as president of the Royal Society, and in what year?",
+      "expectedAnswer": "In 1778 Joseph Banks succeeded Sir John Pringle as president of the Royal Society, and held the office until his death.",
+      "expectedSources": [{ "documentName": "britannica-sample.md", "chunkContains": "succeeded Sir John Pringle" }]
+    },
+    {
+      "id": "nathaniel-banks-speaker-ballot",
+      "category": "biography",
+      "difficulty": "medium",
+      "question": "How many ballots did it take before Nathaniel Banks was elected Speaker of the US House of Representatives?",
+      "expectedAnswer": "Nathaniel Banks was chosen Speaker on the 133rd ballot, after a contest lasting from 3 December 1855 to 2 February 1856.",
+      "expectedSources": [{ "documentName": "britannica-sample.md", "chunkContains": "chosen on the 133rd ballot" }]
+    },
+    {
+      "id": "thomas-banks-catherine",
+      "category": "biography",
+      "difficulty": "medium",
+      "question": "Which work by the English sculptor Thomas Banks did the Russian empress buy?",
+      "expectedAnswer": "The empress Catherine purchased Thomas Banks's \"Cupid tormenting a Butterfly\" while he was working in St Petersburg.",
+      "expectedSources": [{ "documentName": "britannica-sample.md", "chunkContains": "Cupid tormenting a Butterfly" }]
+    },
+    {
+      "id": "kyshtym-population",
+      "category": "geography",
+      "difficulty": "easy",
+      "question": "What was the population of Kyshtym in 1897?",
+      "expectedAnswer": "Kyshtym, a town in the Russian government of Perm, had a population of 12,331 in 1897.",
+      "expectedSources": [{ "documentName": "britannica-sample.md", "chunkContains": "Pop. (1897), 12,331" }]
+    },
+    {
+      "id": "krakatoa-pressure-wave",
+      "category": "science",
+      "difficulty": "medium",
+      "question": "How many times did weather stations pick up the air pressure wave from the 1883 Krakatoa eruption as it circled the globe?",
+      "expectedAnswer": "The atmospheric wave was observed not fewer than seven times at many stations: four passages travelling from Krakatoa and three travelling back from its antipodes.",
+      "expectedSources": [{ "documentName": "britannica-sample.md", "chunkContains": "not fewer than seven times" }]
+    },
+    {
+      "id": "krakatoa-peak-height",
+      "category": "geography",
+      "difficulty": "medium",
+      "question": "Before the 1883 eruption, how high did the tallest cone of Krakatoa rise above sea level?",
+      "expectedAnswer": "The most important cone rose to 2623 ft. above the sea and formed the peak of the island of Krakatoa.",
+      "expectedSources": [{ "documentName": "britannica-sample.md", "chunkContains": "2623 ft. above the sea" }]
+    },
+    {
+      "id": "koumiss-milk",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "What animals' milk is the fermented drink koumiss usually made from?",
+      "expectedAnswer": "Koumiss is generally made from mares' or camels' milk, fermented by adding a little finished koumiss to fresh milk.",
+      "expectedSources": [{ "documentName": "britannica-sample.md", "chunkContains": "mares' or camels' milk" }]
+    },
+    {
+      "id": "kovalevsky-prize",
+      "category": "biography",
+      "difficulty": "medium",
+      "question": "What prize did the mathematician Sophie Kovalevsky win in 1888, and what problem was it for?",
+      "expectedAnswer": "In 1888 she won the Prix Bordin of the Paris Academy, for perfecting the theory of the movement of a solid body round an immovable point.",
+      "expectedSources": [{ "documentName": "britannica-sample.md", "chunkContains": "Prix Bordin offered by the Paris Academy" }]
+    },
+    {
+      "id": "kovalevsky-professor-years",
+      "category": "biography",
+      "difficulty": "hard",
+      "question": "For roughly how many years was Sophie Kovalevsky a full professor at Stockholm?",
+      "expectedAnswer": "About seven years: she was appointed full professor in 1884 and held the post until her death on 10 February 1891.",
+      "expectedSources": [{ "documentName": "britannica-sample.md", "chunkContains": "in 1884 she was appointed full professor" }]
+    },
+    {
+      "id": "klondike-discovery",
+      "category": "history",
+      "difficulty": "easy",
+      "question": "Where and when was the gold find that set off the Klondike rush?",
+      "expectedAnswer": "Rich gold-bearing gravel was discovered on Bonanza Creek in 1896, which set off a rush to the Klondike.",
+      "expectedSources": [{ "documentName": "britannica-sample.md", "chunkContains": "discovered on Bonanza Creek in 1896" }]
+    },
+    {
+      "id": "kowtow-emperor",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "How was the kowtow performed before the Chinese emperor?",
+      "expectedAnswer": "To the emperor the kowtow was performed by kneeling three times, each time touching the ground with the forehead.",
+      "expectedSources": [{ "documentName": "britannica-sample.md", "chunkContains": "kneeling three times" }]
+    },
+    {
+      "id": "electrum-ratio",
+      "category": "science",
+      "difficulty": "easy",
+      "question": "According to Pliny, how much silver and gold does electrum contain?",
+      "expectedAnswer": "Pliny described electrum as containing one part of silver to four parts of gold.",
+      "expectedSources": [{ "documentName": "britannica-sample.md", "chunkContains": "one part of silver to four of gold" }]
+    },
+    {
+      "id": "kite-inventor",
+      "category": "history",
+      "difficulty": "medium",
+      "question": "Who, according to tradition, came up with the kite?",
+      "expectedAnswer": "Tradition says kites were invented by Archytas of Tarentum, four centuries before the Christian era.",
+      "expectedSources": [{ "documentName": "britannica-sample.md", "chunkContains": "invented by Archytas of Tarentum" }]
+    },
+    {
+      "id": "franklin-kite-year",
+      "category": "science",
+      "difficulty": "medium",
+      "question": "In what year did Benjamin Franklin fly his kite to show that lightning is electrical?",
+      "expectedAnswer": "Franklin made his kite experiment in 1752, demonstrating the electrical nature of lightning.",
+      "expectedSources": [{ "documentName": "britannica-sample.md", "chunkContains": "In 1752 Benjamin Franklin made his memorable kite experiment" }]
+    },
+    {
+      "id": "bassoon-tube-length",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "How long is a bassoon's tube, and how does the instrument stay a manageable size?",
+      "expectedAnswer": "The bassoon's wooden tube is about 8 ft. long (93 in.); it is doubled back upon itself, which reduces the height of the instrument to about 4 ft.",
+      "expectedSources": [{ "documentName": "britannica-sample.md", "chunkContains": "about 8 ft. long (93 in.)" }]
+    },
+    {
+      "id": "kraken-pontoppidan",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "Which bishop described the kraken sea monster in 1752?",
+      "expectedAnswer": "The Norwegian bishop Pontoppidan described the kraken in 1752, with a back about a mile and a half round.",
+      "expectedSources": [{ "documentName": "britannica-sample.md", "chunkContains": "Norwegian bishop Pontoppidan" }]
+    },
+    {
+      "id": "marmont-essonne-troops",
+      "category": "history",
+      "difficulty": "medium",
+      "question": "How many men did Marshal Marmont command at the camp of Essonne in 1814?",
+      "expectedAnswer": "Marmont had 20,000 men at the commanding position of Essonne after the last battle before Paris in 1814.",
+      "expectedSources": [{ "documentName": "britannica-sample.md", "chunkContains": "Here he had 20,000 men in hand" }]
+    }
+  ]
+}
