@@ -1,0 +1,2159 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "aa59b4032a72494e97c2dd8d995fc628",
+    "startedAt": "2026-12-07T02:41:32.0590355+00:00",
+    "completedAt": "2026-12-07T02:42:08.9042442+00:00",
+    "durationMs": 36844.8791,
+    "cancelled": false,
+    "harnessVersion": "1.0.0",
+    "target": "http://host.docker.internal:8080/",
+    "maxParallelism": 4,
+    "evaluators": [
+      "exact-match",
+      "cosine-similarity",
+      "answer-correctness",
+      "faithfulness",
+      "retrieval-quality"
+    ],
+    "settings": {
+      "judgeModel": "OpenAI/gpt-4o-mini",
+      "embeddingModel": "OpenAI/text-embedding-3-small",
+      "promptsFingerprint": "9e5f1648f093",
+      "retrievalK": 5,
+      "repeats": 3,
+      "requestFields": {
+        "mode": "Vector"
+      },
+      "evaluators": {
+        "exact-match": {
+          "gating": false,
+          "threshold": 1
+        },
+        "cosine-similarity": {
+          "gating": false,
+          "threshold": 0.8
+        },
+        "answer-correctness": {
+          "gating": true,
+          "threshold": 0.75
+        },
+        "faithfulness": {
+          "gating": true,
+          "threshold": 0.8
+        },
+        "retrieval-quality": {
+          "gating": true,
+          "threshold": 1
+        }
+      }
+    }
+  },
+  "dataset": {
+    "name": "britannica-sample",
+    "path": "/datasets/britannica-sample.json",
+    "sha256": "cef41d3a6bca56d44a80af0c756464e2569f2eed158dd91ea0d4ce30e6df8b34",
+    "testCount": 17
+  },
+  "aggregate": {
+    "totalTests": 17,
+    "passed": 17,
+    "failed": 0,
+    "apiErrors": 0,
+    "evaluatorErrors": 0,
+    "passRate": 1,
+    "exactMatchRate": 0,
+    "averageCosineSimilarity": 0.8556621724286273,
+    "answerCorrectness": 0.9460784313725492,
+    "faithfulness": 0.9901960784313727,
+    "retrievalRelevance": null,
+    "recallAt1": 0.9411764705882353,
+    "recallAt3": 1,
+    "recallAt5": 1,
+    "meanExpectedSourceRank": 1.0588235294117647,
+    "averageLatencyMs": 1227.661,
+    "p95LatencyMs": 1728.7835333333333,
+    "totalExecutionMs": 36844.8791,
+    "refusalRate": 0,
+    "flakyTests": 1
+  },
+  "results": [
+    {
+      "id": "joseph-banks-royal-society",
+      "category": "biography",
+      "difficulty": "easy",
+      "question": "Whose place did the naturalist Sir Joseph Banks take as president of the Royal Society, and in what year?",
+      "expectedAnswer": "In 1778 Joseph Banks succeeded Sir John Pringle as president of the Royal Society, and held the office until his death.",
+      "outcome": "Passed",
+      "answer": "Sir Joseph Banks succeeded Sir John Pringle as president of the Royal Society in 1778.",
+      "answerStatus": "Answered",
+      "retrievedChunks": [
+        {
+          "rank": 1,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "15e8f677c575",
+          "text": "but the rich harvest of discovery was more than adequate compensation. Banks was equally anxious to join Cook\u0027s second expedition and expended large sums in engaging assistants and furnishing the necessary equipment; but circumstances obliged him to relinquish his purpose.\n\nHe, however, employed the assistants and materials he had collected in a voyage to Iceland in 1772, returning by the Hebrides and Staffa. In 1778 Banks succeeded Sir John Pringle as president of the Royal Society, of which he had been a fellow from 1766, and held the office until his death. In 1781 he was made a baronet; in 1795 he received the order of the Bath; and in 1797 he was admitted to the privy council. He died at Isleworth on the 19th of June 1820. As president of the Royal Society he did much to raise the state of science in Britain, and was at the same time most assiduous and successful in cultivating friendly relations with scientific men of all nations. It was, however, objected to him that from his own predilections he was inclined to overlook and depreciate the labours of the mathematical and physical sections of the Royal Society and that he exercised his authority somewhat despotically. He bequeathed his collections of books and botanical specimens to the British Museum. His fame rests rather on what his liberality enabled other workers to do than on his own achievements.\n\nSee J. H. Maiden, _Sir Joseph Banks_ (1909).",
+          "score": 0.7087451219558716
+        },
+        {
+          "rank": 2,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "588396a10259",
+          "text": "BANKS, SIR JOSEPH, BART. (1743-1820), English naturalist, was born in Argyle Street, London, on the 13th of February 1743. His father, William Banks, was the son of a successful Lincolnshire doctor, who became sheriff of his county, and represented Peterborough in parliament; and Joseph was brought up as the son of a rich man. In 1760 he went to Oxford, where he showed a decided taste for natural science and was the means of introducing botanical lectures into the university. In 1764 he came into possession of the ample fortune left by his father, and in 1766 he made his first scientific expedition to Newfoundland and Labrador, bringing back a rich collection of plants and insects. Shortly after his return, Captain Cook was sent by the government to observe the transit of Venus in the Pacific Ocean, and Banks, through the influence of his friend Lord Sandwich, obtained leave to join the expedition in the \u0022Endeavour,\u0022 which was fitted out at his own expense. He made the most careful preparations, in order to be able to profit by every opportunity, and induced Dr Daniel Solander, a distinguished pupil of Linnaeus, to accompany him. He even engaged draughtsmen and painters to delineate such objects of interest as did not admit of being transported or preserved. The voyage occupied three years and many hardships had to be undergone; but the rich harvest of discovery was more than adequate compensation. Banks was equally anxious to join Cook\u0027s second expedition and expended large sums in engaging assistants and furnishing the necessary equipment; but circumstances obliged him to relinquish his purpose.",
+          "score": 0.5793111622333527
+        },
+        {
+          "rank": 3,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "6e8639fb4743",
+          "text": "of the Chinese language, on which he subsequently contributed interesting articles to the _Quarterly Review_; and the account of the embassy published by Sir George Staunton records many of Barrow\u0027s valuable contributions to literature and science connected with China.\n\nAlthough Barrow ceased to be officially connected with Chinese affairs after the return of the embassy in 1794, he always took much interest in them, and on critical occasions was frequently consulted by the British government. In 1797 he accompanied Lord Macartney, as private secretary, in his important and delicate mission to settle the government of the newly acquired colony of the Cape of Good Hope. Barrow was entrusted with the task of reconciling the Boers and Kaffirs and of reporting on the country in the interior. On his return from his journey, in the course of which he visited all parts of the colony, he was appointed auditor-general of public accounts. He now decided to settle in South Africa, married Anne Maria Trueter, and in 1800 bought a house in Cape Town. But the surrender of the colony at the peace of Amiens (1802) upset this plan. He returned to England in 1804, was appointed by Lord Melville second secretary to the admiralty, a post which he held for forty years. He enjoyed the esteem and confidence of all the eleven chief lords who successively presided at the admiralty board during that period, and more especially of King William IV. while lord high admiral, who honoured him with tokens of his personal regard. Barrow was a fellow of the Royal Society, and in 1821 received the degree of LL.D. from Edinburgh University. A baronetcy was conferred on him by Sir Robert Peel in 1835.",
+          "score": 0.4574781656265259
+        },
+        {
+          "rank": 4,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "e2d10287d043",
+          "text": "BANKS, NATHANIEL PRENTISS (1816-1894), American politician and soldier, was born at Waltham, Massachusetts, on the 30th of January 1816. He received only a common school education and at an early age began work as a bobbin-boy in a cotton factory of which his father was superintendent. Subsequently he edited a weekly paper at Waltham, studied law and was admitted to the bar, his energy and his ability as a public speaker soon winning him distinction. He served as a Free Soiler in the Massachusetts house of representatives from 1849 to 1853, and was speaker in 1851 and 1852; he was president of the state Constitutional Convention of 1853, and in the same year was elected to the national House of Representatives as a coalition candidate of Democrats and Free Soilers. Although re-elected in 1854 as an American or \u0022Know-Nothing,\u0022 he soon left this party, and in 1855 presided over a Republican convention in Massachusetts. At the opening of the Thirty-Fourth Congress the anti-Nebraska men gradually united in supporting Banks for speaker, and after one of the bitterest and most protracted speakership contests in the history of congress, lasting from the 3rd of December 1855 to the 2nd of February 1856, he was chosen on the 133rd ballot. This has been called the first national victory of the Republican party. Re-elected in 1856 as a Republican, he resigned his seat in December 1857, and was governor of Massachusetts from 1858 to 1861, a period marked by notable administrative and educational reforms.",
+          "score": 0.42318880558013916
+        },
+        {
+          "rank": 5,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "bb88f1d8df2c",
+          "text": "and in 1832 was appointed foreign secretary to the society, an office which he held for seven years. In 1837 he married his second wife, Sarah Stickney, a writer and teacher of some note in her generation.\n\nIn 1841 he went to live at Hoddesdon, Herts, and ministered to a small Congregational church there. On behalf of the London Missionary Society he paid three visits to Madagascar (1853-1857), inquiring into the prospects for resuming the work that had been suspended by Queen Ranavolona\u0027s hostility. A further visit was paid in 1863. Ellis wrote accounts of all his travels, and Southey\u0027s praise (in the _Quarterly Review_) of his _Polynesian Researches_ (2 vols., 1829) finds many echoes. He was a fearless, upright and tactful man, and a keen observer of nature. He died on the 25th of June 1872.",
+          "score": 0.4227377772331238
+        }
+      ],
+      "latencyMs": 1211.1604666666665,
+      "attempts": 3,
+      "durationMs": 7948.4648,
+      "evaluatorResults": [
+        {
+          "evaluator": "exact-match",
+          "status": "Failed",
+          "score": 0,
+          "explanation": "[0 of 3 runs passed; scores 0.00, 0.00, 0.00] Answer differs from the expected answer after normalization.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "cosine-similarity",
+          "status": "Passed",
+          "score": 0.9263534776402441,
+          "explanation": "[3 of 3 runs passed; scores 0.93, 0.92, 0.93] Cosine similarity 0.930 (threshold 0.80). A semantic signal only; it does not prove the answer is correct.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "answer-correctness",
+          "status": "Passed",
+          "score": 0.75,
+          "explanation": "[3 of 3 runs passed; scores 0.75, 0.75, 0.75] Judge score 4/5. The actual answer is correct but omits the detail about Joseph Banks holding the office until his death.",
+          "metrics": {
+            "judgeScore": 4
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "faithfulness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] All 1 claim(s) are supported by the retrieved context.",
+          "metrics": {
+            "claims": 1,
+            "unsupportedClaims": 0
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "retrieval-quality",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Recall@5 = 1.00. All expected sources retrieved (best rank 1; 5 chunks returned).",
+          "metrics": {
+            "recall@1": 1,
+            "recall@3": 1,
+            "recall@5": 1,
+            "expectedSourceRank": 1
+          },
+          "error": null,
+          "gating": true
+        }
+      ],
+      "failureReason": null,
+      "repeatOutcomes": [
+        "Passed",
+        "Passed",
+        "Passed"
+      ],
+      "flaky": false
+    },
+    {
+      "id": "nathaniel-banks-speaker-ballot",
+      "category": "biography",
+      "difficulty": "medium",
+      "question": "How many ballots did it take before Nathaniel Banks was elected Speaker of the US House of Representatives?",
+      "expectedAnswer": "Nathaniel Banks was chosen Speaker on the 133rd ballot, after a contest lasting from 3 December 1855 to 2 February 1856.",
+      "outcome": "Passed",
+      "answer": "It took 133 ballots before Nathaniel Banks was elected Speaker of the US House of Representatives.",
+      "answerStatus": "Answered",
+      "retrievedChunks": [
+        {
+          "rank": 1,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "e2d10287d043",
+          "text": "BANKS, NATHANIEL PRENTISS (1816-1894), American politician and soldier, was born at Waltham, Massachusetts, on the 30th of January 1816. He received only a common school education and at an early age began work as a bobbin-boy in a cotton factory of which his father was superintendent. Subsequently he edited a weekly paper at Waltham, studied law and was admitted to the bar, his energy and his ability as a public speaker soon winning him distinction. He served as a Free Soiler in the Massachusetts house of representatives from 1849 to 1853, and was speaker in 1851 and 1852; he was president of the state Constitutional Convention of 1853, and in the same year was elected to the national House of Representatives as a coalition candidate of Democrats and Free Soilers. Although re-elected in 1854 as an American or \u0022Know-Nothing,\u0022 he soon left this party, and in 1855 presided over a Republican convention in Massachusetts. At the opening of the Thirty-Fourth Congress the anti-Nebraska men gradually united in supporting Banks for speaker, and after one of the bitterest and most protracted speakership contests in the history of congress, lasting from the 3rd of December 1855 to the 2nd of February 1856, he was chosen on the 133rd ballot. This has been called the first national victory of the Republican party. Re-elected in 1856 as a Republican, he resigned his seat in December 1857, and was governor of Massachusetts from 1858 to 1861, a period marked by notable administrative and educational reforms.",
+          "score": 0.5951354503631592
+        },
+        {
+          "rank": 2,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "58634a59bae1",
+          "text": "in May 1863, and after three attempts to carry the works by storm he began a regular siege. The garrison surrendered to Banks on the 9th of July, on receiving word that Vicksburg had fallen.\n\nIn the autumn of 1863 Banks organized a number of expeditions to Texas, chiefly for the purpose of preventing the French in Mexico from aiding the Confederates, and secured possession of the region near the mouths of the Nueces and the Rio Grande. But his Red River expedition, March-May 1864, forced upon him by superior authority, was a complete failure. In August 1865 he was mustered out of the service, and from 1865 to 1873 he was again a representative in congress, serving as chairman of the committee on foreign affairs. A personal quarrel with President Grant led in 1872, however, to his joining the Liberal-Republican revolt in support of Horace Greeley, and as the Liberal-Republican and Democratic candidate he was defeated for re-election. In 1874 he was successful as a Democratic candidate, serving one term (1875-1877). Having rejoined the Republican party in 1876, he was United States marshal for Massachusetts from 1879 until 1888, when for the ninth time he was elected to Congress. He retired at the close of his term (1891) and died at Waltham on the 1st of September 1894.",
+          "score": 0.5198023319244385
+        },
+        {
+          "rank": 3,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "88e505b3e9cf",
+          "text": "party. Re-elected in 1856 as a Republican, he resigned his seat in December 1857, and was governor of Massachusetts from 1858 to 1861, a period marked by notable administrative and educational reforms.\n\nHe then succeeded George B. McClellan as president of the Illinois Central railway. Although while governor he had been a strong advocate of peace, he was one of the earliest to offer his services to President Lincoln, who appointed him in 1861 major-general of volunteers. Banks was one of the most prominent of the volunteer officers. When McClellan entered upon his Peninsular Campaign in 1862 the important duty of defending Washington from the army of \u0022Stonewall\u0022 Jackson fell to the corps commanded by Banks. In the spring Banks was ordered to move against Jackson in the Shenandoah Valley, but the latter with superior forces defeated him at Winchester, Virginia, on the 25th of May, and forced him back to the Potomac river. On the 9th of August Banks again encountered Jackson at Cedar Mountain, and, though greatly outnumbered, succeeded in holding his ground after a very sanguinary battle. He was later placed in command of the garrison at Washington, and in November sailed from New York with a strong force to replace General B. F. Butler at New Orleans as commander of the Department of the Gulf. Being ordered to co-operate with Grant, who was then before Vicksburg, he invested the defences of Port Hudson, Louisiana, in May 1863, and after three attempts to carry the works by storm he began a regular siege. The garrison surrendered to Banks on the 9th of July, on receiving word that Vicksburg had fallen.",
+          "score": 0.4424501061439514
+        },
+        {
+          "rank": 4,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "c2062721fa24",
+          "text": "1811, showed resources of $24,183,046, of which $14,578,294 was in loans and discounts, $2,750,000 in United States stock and $5,009,567 in specie.\n\nThe expiration of the charter of the bank in 1811 was the occasion of a party contest, which prevented renewal and added greatly to the financial difficulties of the government in the war with Great Britain which began in the next year. Although foreign shareholders were not permitted to vote by proxy, and the twenty-five directors were required to be citizens of the United States, the bank was attacked on the ground of foreign ownership as well as on the constitutional ground that congress had no power to create such an institution.\n\nThe government was compelled in the war of 1812 to rely on the state banks. Their suspension of specie payments, in 1814, made it very difficult for the treasury to transfer funds from one part of the Union to the other, because the notes of one section did not circulate readily in another. Gallatin left on record the opinion that the suspension of specie payments \u0022might have been prevented at the time when it took place, had the former Bank of the United States been still in existence.\u0022",
+          "score": 0.36812829971313477
+        },
+        {
+          "rank": 5,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "f71b1109c543",
+          "text": "The Federal charter of the bank expired in 1836. Under a charter obtained by President Nicholas Biddle from the state of Pennsylvania, the bank continued its business, but without success, and in 1841 it went into liquidation.\n\n_The State Banks_.--The Bank of the United States found powerful rivals during its life and successors after its death in the banks chartered by the separate states. In the undeveloped state of the country in the early days there was much unsound and speculative banking. The most successful systems were those of New York and New England, where the surplus capital of the country in the early days was chiefly concentrated. The least successful banking systems were those in the newer and poorer sections of the country, and they grew progressively worse as poverty and inexperience added to the difficulty of setting aside capital for investment in the tools of exchange.\n\nThe termination of the first charter of the Bank of the United States was followed by a banking mania. In Pennsylvania a bill authorizing 41 new banks was passed over the veto of the governor, and 37 of them were in operation in 1814. Similar movements in other states increased the number of banks in four years (1811-1815) from 88 to 208. The amount of specie was not adequate to support the mass of credit which these banks created, and what there was in the country drifted to New England, which was upon a metallic basis. A number of banks collapsed in 1814, and business prostration was prolonged for several years.",
+          "score": 0.36061084270477295
+        }
+      ],
+      "latencyMs": 1115.8998666666666,
+      "attempts": 3,
+      "durationMs": 6917.0216,
+      "evaluatorResults": [
+        {
+          "evaluator": "exact-match",
+          "status": "Failed",
+          "score": 0,
+          "explanation": "[0 of 3 runs passed; scores 0.00, 0.00, 0.00] Answer differs from the expected answer after normalization.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "cosine-similarity",
+          "status": "Passed",
+          "score": 0.8090382703735465,
+          "explanation": "[3 of 3 runs passed; scores 0.81, 0.81, 0.81] Cosine similarity 0.809 (threshold 0.80). A semantic signal only; it does not prove the answer is correct.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "answer-correctness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Judge score 5/5. The actual answer correctly states that it took 133 ballots for Nathaniel Banks to be elected Speaker, which matches the expected answer.",
+          "metrics": {
+            "judgeScore": 5
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "faithfulness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] All 1 claim(s) are supported by the retrieved context.",
+          "metrics": {
+            "claims": 1,
+            "unsupportedClaims": 0
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "retrieval-quality",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Recall@5 = 1.00. All expected sources retrieved (best rank 1; 5 chunks returned).",
+          "metrics": {
+            "recall@1": 1,
+            "recall@3": 1,
+            "recall@5": 1,
+            "expectedSourceRank": 1
+          },
+          "error": null,
+          "gating": true
+        }
+      ],
+      "failureReason": null,
+      "repeatOutcomes": [
+        "Passed",
+        "Passed",
+        "Passed"
+      ],
+      "flaky": false
+    },
+    {
+      "id": "thomas-banks-catherine",
+      "category": "biography",
+      "difficulty": "medium",
+      "question": "Which work by the English sculptor Thomas Banks did the Russian empress buy?",
+      "expectedAnswer": "The empress Catherine purchased Thomas Banks\u0027s \u0022Cupid tormenting a Butterfly\u0022 while he was working in St Petersburg.",
+      "outcome": "Passed",
+      "answer": "The Russian empress Catherine purchased Thomas Banks\u0027s work \u0022Cupid tormenting a Butterfly.\u0022",
+      "answerStatus": "Answered",
+      "retrievedChunks": [
+        {
+          "rank": 1,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "dba2592fda21",
+          "text": "BANKS, THOMAS (1735-1805), English sculptor, son of a surveyor who was land steward to the duke of Beaufort, was born in London on the 29th of December 1735. He was taught drawing by his father, and in 1750 was apprenticed to a wood-carver. In his spare time he worked at sculpture, and before 1772, when he obtained a travelling studentship and proceeded to Rome, he had already exhibited several fine works. Returning to England in 1779 he found that the taste for classic poetry, ever the source of his inspiration, no longer existed, and he spent two years in St Petersburg, being employed by the empress Catherine, who purchased his \u0022Cupid tormenting a Butterfly.\u0022 On his return he modelled his colossal \u0022Achilles mourning the loss of Briseis,\u0022 a work full of force and passion; and thereupon he was elected, in 1784, an associate of the Royal Academy and in the following year a full member. Among other works in St Paul\u0027s cathedral are the monuments to Captain Westcott and Captain Burges, and in Westminster Abbey to Sir Eyre Coote. His bust of Warren Hastings is in the National Portrait Gallery. Banks\u0027s best-known work is perhaps the colossal group of \u0022Shakespeare attended by Painting and Poetry,\u0022 now in the garden of New Place, Stratford-on-Avon. He died in London on the 2nd of February 1805.",
+          "score": 0.5752907395362854
+        },
+        {
+          "rank": 2,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "384ecb56e4ee",
+          "text": "who supplanted Menshikov and hated the memory of Peter the Great, practically banished Peter\u0027s daughter from court. Elizabeth had inherited her father\u0027s sensual temperament and, being free from all control, abandoned herself to her appetites without reserve.\n\nWhile still in her teens, she made a lover of Alexius Shubin, a sergeant in the Semenovsky Guards, and after his banishment to Siberia, minus his tongue, by order of the empress Anne, consoled herself with a handsome young Cossack, Alexius Razumovski, who, there is good reason to believe, subsequently became her husband. During the reign of her cousin Anne (1730-1740), Elizabeth effaced herself as much as possible; but under the regency of Anne Leopoldovna the course of events compelled the indolent but by no means incapable beauty to overthrow the existing government. The idea seems to have been first suggested to her by the French ambassador, La Chetardie, who was plotting to destroy the Austrian influence then dominant at the Russian court. It is a mistake to suppose, however, that La Chetardie took a leading part in the revolution which placed the daughter of Peter the Great on the Russian throne. As a matter of fact, beyond lending the tsesarevna 2000 ducats, instead of the 15,000 she demanded of him, he took no part whatever in the actual _coup d\u0027etat_ which was as great a surprise to him as to every one else. The merit and glory of that singular affair belong to Elizabeth alone. The fear of being imprisoned in a convent for the rest of her life was the determining cause of her irresistible outburst of energy.",
+          "score": 0.4728449583053589
+        },
+        {
+          "rank": 3,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "c3d67843b7eb",
+          "text": "Queen Elizabeth_ (1818); and T. Wright, _Queen Elizabeth and her Times_ (1838). See also A. Jessopp\u0027s article in the _Dict. Nat. Biog._ (A. F. P.)\n\nELIZABETH [PETROVNA] (1709-1762), EMPRESS OF RUSSIA, the daughter of Peter the Great and Martha Skovronskaya, born at Kolomenskoye, near Moscow, on the 18th of December 1709. Even as a child her parts were good, if not brilliant, but unfortunately her education was both imperfect and desultory. Her father had no leisure to devote to her training, and her mother was too illiterate to superintend her studies. She had a French governess, however, and at a later day picked up some Italian, German and Swedish, and could converse in these languages with more fluency than accuracy. From her earliest years she delighted every one by her extraordinary beauty and vivacity. It was Peter\u0027s intention to marry his second daughter to the young French king Louis XV., but the pride of the Bourbons revolted against any such alliance. Other connubial speculations foundered on the personal dislike of the princess for the various suitors proposed to her, so that on the death of her mother (May 1727) and the departure to Holstein of her beloved sister Anne, her only remaining near relation, the princess found herself at the age of eighteen practically her own mistress. So long as Menshikov remained in power, she was treated with liberality and distinction by the government of Peter II., but the Dolgorukis, who supplanted Menshikov and hated the memory of Peter the Great, practically banished Peter\u0027s daughter from court. Elizabeth had inherited her father\u0027s sensual temperament and, being free from all control, abandoned herself to her appetites without reserve.",
+          "score": 0.46599721908569336
+        },
+        {
+          "rank": 4,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "d552494d11a8",
+          "text": "MAROCHETTI, CARLO, BARON (1805-1867), Italian sculptor, was born at Turin. Most of his early life was spent in France, his first systematic instruction being given him by Bosio and Gros in Paris. Here his statue of \u0022A Young Girl playing with a Dog\u0022 won a medal in 1829. But between 1822 and 1830 he studied chiefly in Rome. From 1832 to 1848 he lived in France. His \u0022Fallen Angel\u0022 was exhibited in 1831. In 1848 Marochetti removed to London, and there he lived for the greater part of his time till his death in 1867. Among his chief works were statues of Queen Victoria, Lord Clyde (the obelisk in Waterloo Place), Richard Coeur-de-Lion (Westminster), Emmanuel Philibert (1833, Turin), the tomb of Bellini (P\u00E8re-la-Chaise), and the altar in the Madeleine. His style was vigorous and effective, but rather popular than artistic. Marochetti, who was created a baron by the king of Sardinia, was also a chevalier of the Legion of Honour.",
+          "score": 0.4419633150100708
+        },
+        {
+          "rank": 5,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "81f15e5ff730",
+          "text": "to him as to every one else. The merit and glory of that singular affair belong to Elizabeth alone. The fear of being imprisoned in a convent for the rest of her life was the determining cause of her irresistible outburst of energy.\n\nAt midnight on the 6th of December 1741, with a few personal friends, including her physician, Armand Lestocq, her chamberlain, Michael Ilarionvich Vorontsov, her future husband, Alexius Razumovski, and Alexander and Peter Shuvalov, two of the gentlemen of her household, she drove to the barracks of the Preobrazhensky Guards, enlisted their sympathies by a stirring speech, and led them to the Winter Palace, where the regent was reposing in absolute security. Having on the way thither had all the ministers arrested, she seized the regent and her children in their beds, and summoned all the notables, civil and ecclesiastical, to her presence. So swiftly and noiselessly indeed had the whole revolution proceeded that as late as eight o\u0027clock the next morning very few people in the city were aware of it. Thus, at the age of three-and-thirty, this naturally indolent and self-indulgent woman, with little knowledge and no experience of affairs, suddenly found herself at the head of a great empire at one of the most critical periods of its existence. Fortunately for herself, and for Russia, Elizabeth Petrovna, with all her shortcomings, had inherited some of her father\u0027s genius for government. Her usually keen judgment and her diplomatic tact again and again recall Peter the Great. What in her sometimes seemed irresolution and procrastination, was, most often, a wise suspense of judgment under exceptionally difficult circumstances; and to this may be added that she was ever ready to sacrifice the prejudices of the woman to the duty of the sovereign.",
+          "score": 0.4282230734825134
+        }
+      ],
+      "latencyMs": 1055.6367333333335,
+      "attempts": 3,
+      "durationMs": 7672.5859,
+      "evaluatorResults": [
+        {
+          "evaluator": "exact-match",
+          "status": "Failed",
+          "score": 0,
+          "explanation": "[0 of 3 runs passed; scores 0.00, 0.00, 0.00] Answer differs from the expected answer after normalization.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "cosine-similarity",
+          "status": "Passed",
+          "score": 0.9545806770127028,
+          "explanation": "[3 of 3 runs passed; scores 0.95, 0.95, 0.95] Cosine similarity 0.955 (threshold 0.80). A semantic signal only; it does not prove the answer is correct.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "answer-correctness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Judge score 5/5. The actual answer correctly identifies the work purchased by the Russian empress Catherine and matches the expected answer in both content and detail.",
+          "metrics": {
+            "judgeScore": 5
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "faithfulness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] All 1 claim(s) are supported by the retrieved context.",
+          "metrics": {
+            "claims": 1,
+            "unsupportedClaims": 0
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "retrieval-quality",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Recall@5 = 1.00. All expected sources retrieved (best rank 1; 5 chunks returned).",
+          "metrics": {
+            "recall@1": 1,
+            "recall@3": 1,
+            "recall@5": 1,
+            "expectedSourceRank": 1
+          },
+          "error": null,
+          "gating": true
+        }
+      ],
+      "failureReason": null,
+      "repeatOutcomes": [
+        "Passed",
+        "Passed",
+        "Passed"
+      ],
+      "flaky": false
+    },
+    {
+      "id": "kyshtym-population",
+      "category": "geography",
+      "difficulty": "easy",
+      "question": "What was the population of Kyshtym in 1897?",
+      "expectedAnswer": "Kyshtym, a town in the Russian government of Perm, had a population of 12,331 in 1897.",
+      "outcome": "Passed",
+      "answer": "The population of Kyshtym in 1897 was 12,331.",
+      "answerStatus": "Answered",
+      "retrievedChunks": [
+        {
+          "rank": 1,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "db39c7c555cb",
+          "text": "KYSHTYM, a town of Russia, in the government of Perm, 56 m. by rail N.N.W. of Chelyabinsk, on a river of the same name which connects two lakes. Pop. (1897), 12,331. The official name is Verkhne-Kyshtymskiy-Zavod, or Upper Kyshtym Works, to distinguish it from the Lower (Nizhne) Kyshtym Works, situated two miles lower down the same river.",
+          "score": 0.564842015504837
+        },
+        {
+          "rank": 2,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "b05e08e81c42",
+          "text": "where there are also numbers of mud volcanoes, ranging from small hillocks to hills 365 ft. high and more. The soil is very fertile in the plains, parts of which consist of black earth and are being rapidly populated.\n\nThe population reached 1,928,419 in 1897, of whom 1,788,622 were Russians, 13,926 Armenians, 20,137 Greeks and 20,778 Germans. There were at the same date 945,873 women, and only 156,486 people lived in towns. The estimated population in 1906 was 2,275,400. The aborigines were represented by 100,000 Circassians, 5000 Nogai Tatars and some Ossetes. The Circassians or Adyghe, who formerly occupied the mountain valleys, were compelled, after the Russian conquest in 1861, either to settle on the flat land or to emigrate; those who refused to move voluntarily were driven across the mountains to the Black Sea coast. Most of them (nearly 200,000) emigrated to Turkey, where they formed the Bashi-bazouks. Peasants from the interior provinces of Russia occupied the plains of the Kuba\u00F1, and they now number over 1,000,000, while the Kuba\u00F1 Cossacks in 1897 numbered 804,372 (405,428 women). In point of religion 90% of the population were in 1897 members of the Orthodox Greek Church, 4% Raskolniks and other Christians and 5.4% Mahommedans, the rest being Jews.",
+          "score": 0.5319598019123077
+        },
+        {
+          "rank": 3,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "f59876cba97f",
+          "text": "the valley of the Kura, they are: year 55 deg., January 32 deg. 2, July 77 deg. and rainfall only 10.3 in. Nearly one-fifth of the surface is under forests.\n\nThe population which was 885,379 in 1897 (only 392,124 women; 84,130 urban), and was estimated at 953,300 in 1906, consists chiefly of Tatars (56%) and Armenians (33%). The remainder are Kurds (4.7%), Russians and a few Germans, Jews, Kurins, Udins and Tates. Peasants form the great bulk of the population. Some of the Tatars and the Kurds are nomadic. Wheat, maize, barley, oats and rye are grown, also rice. Cultivation of cotton has begun, but the rearing of silkworms is of old standing, especially at Nukha (1650 tons of cocoons on the average are obtained every year). Nearly 8000 acres are under vines, the yield of wine averaging 82-1/2 million gallons annually. Gardening reaches a high standard of perfection. Liquorice root is obtained to the extent of about 35,000 tons annually. The rearing of live-stock is largely carried on on the steppes. Copper, magnetic iron ore, cobalt and a small quantity of naphtha are extracted, and nearly 10,000 persons are employed in manufacturing industry--copper works and silk-mills. Carpet-weaving is widely spread. Owing to the Transcaucasian railway, which crosses the government, trade, both in the interior and with Persia, is very brisk. The government is divided into eight districts, Elisavetpol, Aresh, Jebrail, Jevanshir, Kazakh, Nukha, Shusha and Zangezur.",
+          "score": 0.5015563368797302
+        },
+        {
+          "rank": 4,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "d6751365166e",
+          "text": "on the increase in the villages, and new ones are being introduced, the chief products being boots, ikons (sacred images) and shrines, toys, caps, vehicles, baskets, and pottery. About 17 m.\n\nfrom the chief town is held the Korennaya fair, formerly the greatest in South Russia, and still with an annual trade valued at \u00A3900,000. The Kursk district contains more than sixty old town sites; and barrows or burial mounds (_kurgans_) are extremely abundant. Notwithstanding the active efforts of the local councils (_zemstvos_), less than 10% of the population read and write. The government is crossed from north to south and from west to south by two main lines of railway. The trade in grain, hemp, hemp-seed oil, sheepskins, hides, tallow, felt goods, wax, honey and leather goods is very brisk. There are fifteen districts, the chief towns of which, with their populations in 1897, are Kursk (q.v.) Byelgorod (21,850), Dmitriev (7315), Fatezh (4959), Graivoron (7669), Korocha (14,405), Lgov (5376), Novyi Oskol (2762), Oboya\u00F1 (11872), Putivl (8965), Rylsk (11,415), Staryi Oskol (16,662), Shchigry (3329), Suja (12,856) and Tim (7380). There are more than twenty villages which have from 5000 to 12,000 inhabitants each. (P. A K.; J. T. Be.)",
+          "score": 0.48303139209747314
+        },
+        {
+          "rank": 5,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "f843edd34c07",
+          "text": "KUSTANAISK, a town of Asiatic Russia, in the province of Turgai, on the Tobol river, 410 m. E.N.E. of Orenburg, in a very fertile part of the steppes. Pop. (1897), 14,065. The first buildings were erected in 1871, and it has since grown with American-like rapidity. The immigrants from Russia built a large village, which became the centre of the district administration in 1884, and a town in 1893, under the name of Nicolaevsk, changed later into Kustanaisk. It is an educational centre, and a cathedral has been built. There are tanneries, tallow works, potteries, and a fair for cattle, while its trade makes it a rival to Orenburg and Troitsk.",
+          "score": 0.48001885414123535
+        }
+      ],
+      "latencyMs": 1247.1729333333333,
+      "attempts": 3,
+      "durationMs": 8462.7297,
+      "evaluatorResults": [
+        {
+          "evaluator": "exact-match",
+          "status": "Failed",
+          "score": 0,
+          "explanation": "[0 of 3 runs passed; scores 0.00, 0.00, 0.00] Answer differs from the expected answer after normalization.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "cosine-similarity",
+          "status": "Failed",
+          "score": 0.6759291366711321,
+          "explanation": "[0 of 3 runs passed; scores 0.68, 0.68, 0.68] Cosine similarity 0.676 (threshold 0.80). A semantic signal only; it does not prove the answer is correct.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "answer-correctness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Judge score 5/5. The actual answer is fully correct and complete, matching the expected answer exactly.",
+          "metrics": {
+            "judgeScore": 5
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "faithfulness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] All 1 claim(s) are supported by the retrieved context.",
+          "metrics": {
+            "claims": 1,
+            "unsupportedClaims": 0
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "retrieval-quality",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Recall@5 = 1.00. All expected sources retrieved (best rank 1; 5 chunks returned).",
+          "metrics": {
+            "recall@1": 1,
+            "recall@3": 1,
+            "recall@5": 1,
+            "expectedSourceRank": 1
+          },
+          "error": null,
+          "gating": true
+        }
+      ],
+      "failureReason": null,
+      "repeatOutcomes": [
+        "Passed",
+        "Passed",
+        "Passed"
+      ],
+      "flaky": false
+    },
+    {
+      "id": "krakatoa-pressure-wave",
+      "category": "science",
+      "difficulty": "medium",
+      "question": "How many times did weather stations pick up the air pressure wave from the 1883 Krakatoa eruption as it circled the globe?",
+      "expectedAnswer": "The atmospheric wave was observed not fewer than seven times at many stations: four passages travelling from Krakatoa and three travelling back from its antipodes.",
+      "outcome": "Passed",
+      "answer": "The air pressure wave from the 1883 Krakatoa eruption was observed not fewer than seven times at many of the stations.",
+      "answerStatus": "Answered",
+      "retrievedChunks": [
+        {
+          "rank": 1,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "d3e24bbf88cd",
+          "text": "at an estimated rate of about 73 m. an hour from east to west, until within a period of six weeks they were diffused over nearly the whole space between the latitudes 30\u00B0 N. and 45\u00B0 S.\n\nEventually they spread northwards and southwards and were carried over North and South America, Europe, Asia, South Africa and Australasia. In the Old World they spread from the north of Scandinavia to the Cape of Good Hope.\n\nAnother remarkable result of this eruption was the world-wide disturbance of the atmosphere. The culminating paroxysm on the morning of the 27th of August gave rise to an atmospheric wave or oscillation, which, travelling outwards from the volcano as a centre, became a great circle at 180\u00B0 from its point of origin, whence it continued travelling onwards and contracting till it reached a node at the antipodes to Krakatoa. It was then reflected or reproduced, travelling backwards again to the volcano, whence it once more returned in its original direction. \u0022In this manner its repetition was observed not fewer than seven times at many of the stations, four passages having been those of the wave travelling from Krakatoa, and three those of the wave travelling from its antipodes, subsequently to which its traces were lost\u0022 (Sir R. Strachey).\n\nThe actual sounds of the volcanic explosions were heard over a vast area, especially towards the west. Thus they were noticed at Rodriguez, nearly 3000 English miles away, at Bangkok (1413 m.), in the Philippine Islands (about 1450 m.), in Ceylon (2058 m.) and in West and South Australia (from 1300 to 2250 m.). On no other occasion have sound-waves ever been perceived at anything like the extreme distances to which the detonations of Krakatoa reached.",
+          "score": 0.6532289087772369
+        },
+        {
+          "rank": 2,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "02a131b283d6",
+          "text": "m.) and in West and South Australia (from 1300 to 2250 m.). On no other occasion have sound-waves ever been perceived at anything like the extreme distances to which the detonations of Krakatoa reached.\n\nNot less manifest and far more serious were the effects of the successive explosions of the volcano upon the waters of the ocean. A succession of waves was generated which appear to have been of two kinds, long waves with periods of more than an hour, and shorter but higher waves, with irregular and much briefer intervals. The greatest disturbance, probably resulting from a combination of both kinds of waves, reached a height of about 50 ft. The destruction caused by the rush of such a body of sea-water along the coasts and low islands was enormous. All vessels lying in harbour or near the shore were stranded, the towns, villages and settlements close to the sea were either at once, or by successive inundations, entirely destroyed, and more than 36,000 human beings perished. The sea-waves travelled to vast distances from the centre of propagation. The long wave reached Cape Horn (7818 geographical miles) and possibly the English Channel (11,040 m.). The shorter waves reached Ceylon and perhaps Mauritius (2900 m.).\n\nSee R. D. M. Verbeek, _Krakatau_ (Batavia, 1886); \u0022The Eruption of Krakatoa and Subsequent Phenomena,\u0022 _Report of the Krakatoa Committee of the Royal Society_ (London, 1888).",
+          "score": 0.6021046042442322
+        },
+        {
+          "rank": 3,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "3fdc2b95e2b3",
+          "text": "in the lava below had found relief it would only gather strength until it was able to burst through the chilled crust and overlying water, and to hurl a vast mass of cooled lava, pumice and dust into the air.\n\nThe amount of material discharged during the two days of paroxysmal energy was enormous, though there are no satisfactory data for even approximately estimating it. A large cavity was formed where the island had previously stood, and the sea-bottom around this crater was covered with a wide and thick sheet of fragmentary materials. Some of the surrounding islands received such a thick accumulation of ejected stones and dust as to bury their forests and greatly to increase the area of the land. So much was the sea filled up that a number of new islands rose above its level. But a vast body of the fine dust was carried far and wide by aerial currents, while the floating pumice was transported for many hundreds of miles on the surface of the ocean. At Batavia, 100 m. from the centre of eruption, the sky was darkened by the quantity of ashes borne across it, and lamps had to be used in the houses at midday. The darkness even reached as far as Bandong, a distance of nearly 150 miles. It was computed that the column of stones, dust and ashes projected from the volcano shot up into the air for a height of 17 m. or more. The finer particles coming into the higher layers of the atmosphere were diffused over a large part of the surface of the earth, and showed their presence by the brilliant sunset glows to which they gave rise. Within the tropics they were at first borne along by air-currents at an estimated rate of about 73 m. an hour from east to west, until within a period of six weeks they were diffused over nearly the whole space between the latitudes 30\u00B0 N. and 45\u00B0 S.",
+          "score": 0.5589235424995422
+        },
+        {
+          "rank": 4,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "e6b4f2ae88a3",
+          "text": "KRAKATOA (KRAKATAO, KRAKATAU), a small volcanic island in Sunda Strait, between the islands of Java and Sumatra, celebrated for its eruption in 1883, one of the most stupendous ever recorded. At some early period a large volcano rose in the centre of the tract where the Sunda Strait now runs. Long before any European had visited these waters an explosion took place by which the mountain was so completely blown away that only the outer portions of its base were left as a broken ring of islands. Subsequent eruptions gradually built up a new series of small cones within the great crater ring. Of these the most important rose to a height of 2623 ft. above the sea and formed the peak of the volcanic island of Krakatoa. But compared with the great neighbouring volcanoes of Java and Sumatra, the islets of the Sunda Strait were comparatively unknown. Krakatoa was uninhabited, and no satisfactory map or chart of it had been made. In 1680 it appears to have been in eruption, when great earthquakes took place and large quantities of pumice were ejected. But the effects of this disturbance had been so concealed by the subsequent spread of tropical vegetation that the very occurrence of the eruption had sometimes been called in question. At last, about 1877, earthquakes began to occur frequently in the Sunda Strait and continued for the next few years. In 1883 the manifestations of subterranean commotion became more decided, for in May Krakatoa broke out in eruption. For some time the efforts of the volcano appear to have consisted mainly in the discharge of pumice and dust, with the usual accompaniment of detonations and earthquakes.",
+          "score": 0.5542574524879456
+        },
+        {
+          "rank": 5,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "32356a290ce8",
+          "text": "commotion became more decided, for in May Krakatoa broke out in eruption. For some time the efforts of the volcano appear to have consisted mainly in the discharge of pumice and dust, with the usual accompaniment of detonations and earthquakes.\n\nBut on the 26th of August a succession of paroxysmal explosions began which lasted till the morning of the 28th. The four most violent took place on the morning of the 27th. The whole of the northern and lower portion of the island of Krakatoa, lying within the original crater ring of prehistoric times, was blown away; the northern part of the cone of Rakata almost entirely disappeared, leaving a vertical cliff which laid bare the inner structure of that volcano. Instead of the volcanic island which had previously existed, and rose from 300 to 1400 ft. above the sea, there was now left a submarine cavity, the bottom of which was here and there more than 1000 ft. below the sea-level. This prodigious evisceration was the result of successive violent explosions of the superheated vapour absorbed in the molten magma within the crust of the earth. The vigour and repetition of these explosions, it has been suggested, may have been caused by sudden inrushes of the water of the ocean as the throat of the volcano was cleared and the crater ring was lowered and ruptured. The access of large bodies of cold water to the top of the column of molten lava would probably give rise at once to some minor explosions, and then to a chilling of the surface of the lava and a consequent temporary diminution or even cessation of the volcanic eructations. But until the pent-up water-vapour in the lava below had found relief it would only gather strength until it was able to burst through the chilled crust and overlying water, and to hurl a vast mass of cooled lava, pumice and dust into the air.",
+          "score": 0.5282332599163055
+        }
+      ],
+      "latencyMs": 1391.4541,
+      "attempts": 3,
+      "durationMs": 8073.9795,
+      "evaluatorResults": [
+        {
+          "evaluator": "exact-match",
+          "status": "Failed",
+          "score": 0,
+          "explanation": "[0 of 3 runs passed; scores 0.00, 0.00, 0.00] Answer differs from the expected answer after normalization.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "cosine-similarity",
+          "status": "Failed",
+          "score": 0.761060199507115,
+          "explanation": "[0 of 3 runs passed; scores 0.76, 0.76, 0.76] Cosine similarity 0.761 (threshold 0.80). A semantic signal only; it does not prove the answer is correct.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "answer-correctness",
+          "status": "Passed",
+          "score": 0.75,
+          "explanation": "[3 of 3 runs passed; scores 0.75, 0.75, 0.75] Judge score 4/5. The actual answer correctly states that the air pressure wave was observed not fewer than seven times, but it omits the detail about the four passages travelling from Krakatoa and three travelling back from its antipodes.",
+          "metrics": {
+            "judgeScore": 4
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "faithfulness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] All 1 claim(s) are supported by the retrieved context.",
+          "metrics": {
+            "claims": 1,
+            "unsupportedClaims": 0
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "retrieval-quality",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Recall@5 = 1.00. All expected sources retrieved (best rank 1; 5 chunks returned).",
+          "metrics": {
+            "recall@1": 1,
+            "recall@3": 1,
+            "recall@5": 1,
+            "expectedSourceRank": 1
+          },
+          "error": null,
+          "gating": true
+        }
+      ],
+      "failureReason": null,
+      "repeatOutcomes": [
+        "Passed",
+        "Passed",
+        "Passed"
+      ],
+      "flaky": false
+    },
+    {
+      "id": "krakatoa-peak-height",
+      "category": "geography",
+      "difficulty": "medium",
+      "question": "Before the 1883 eruption, how high did the tallest cone of Krakatoa rise above sea level?",
+      "expectedAnswer": "The most important cone rose to 2623 ft. above the sea and formed the peak of the island of Krakatoa.",
+      "outcome": "Passed",
+      "answer": "The tallest cone of Krakatoa rose to a height of 2623 ft. above the sea before the 1883 eruption.",
+      "answerStatus": "Answered",
+      "retrievedChunks": [
+        {
+          "rank": 1,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "e6b4f2ae88a3",
+          "text": "KRAKATOA (KRAKATAO, KRAKATAU), a small volcanic island in Sunda Strait, between the islands of Java and Sumatra, celebrated for its eruption in 1883, one of the most stupendous ever recorded. At some early period a large volcano rose in the centre of the tract where the Sunda Strait now runs. Long before any European had visited these waters an explosion took place by which the mountain was so completely blown away that only the outer portions of its base were left as a broken ring of islands. Subsequent eruptions gradually built up a new series of small cones within the great crater ring. Of these the most important rose to a height of 2623 ft. above the sea and formed the peak of the volcanic island of Krakatoa. But compared with the great neighbouring volcanoes of Java and Sumatra, the islets of the Sunda Strait were comparatively unknown. Krakatoa was uninhabited, and no satisfactory map or chart of it had been made. In 1680 it appears to have been in eruption, when great earthquakes took place and large quantities of pumice were ejected. But the effects of this disturbance had been so concealed by the subsequent spread of tropical vegetation that the very occurrence of the eruption had sometimes been called in question. At last, about 1877, earthquakes began to occur frequently in the Sunda Strait and continued for the next few years. In 1883 the manifestations of subterranean commotion became more decided, for in May Krakatoa broke out in eruption. For some time the efforts of the volcano appear to have consisted mainly in the discharge of pumice and dust, with the usual accompaniment of detonations and earthquakes.",
+          "score": 0.6503978967666626
+        },
+        {
+          "rank": 2,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "02a131b283d6",
+          "text": "m.) and in West and South Australia (from 1300 to 2250 m.). On no other occasion have sound-waves ever been perceived at anything like the extreme distances to which the detonations of Krakatoa reached.\n\nNot less manifest and far more serious were the effects of the successive explosions of the volcano upon the waters of the ocean. A succession of waves was generated which appear to have been of two kinds, long waves with periods of more than an hour, and shorter but higher waves, with irregular and much briefer intervals. The greatest disturbance, probably resulting from a combination of both kinds of waves, reached a height of about 50 ft. The destruction caused by the rush of such a body of sea-water along the coasts and low islands was enormous. All vessels lying in harbour or near the shore were stranded, the towns, villages and settlements close to the sea were either at once, or by successive inundations, entirely destroyed, and more than 36,000 human beings perished. The sea-waves travelled to vast distances from the centre of propagation. The long wave reached Cape Horn (7818 geographical miles) and possibly the English Channel (11,040 m.). The shorter waves reached Ceylon and perhaps Mauritius (2900 m.).\n\nSee R. D. M. Verbeek, _Krakatau_ (Batavia, 1886); \u0022The Eruption of Krakatoa and Subsequent Phenomena,\u0022 _Report of the Krakatoa Committee of the Royal Society_ (London, 1888).",
+          "score": 0.6177115440368652
+        },
+        {
+          "rank": 3,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "32356a290ce8",
+          "text": "commotion became more decided, for in May Krakatoa broke out in eruption. For some time the efforts of the volcano appear to have consisted mainly in the discharge of pumice and dust, with the usual accompaniment of detonations and earthquakes.\n\nBut on the 26th of August a succession of paroxysmal explosions began which lasted till the morning of the 28th. The four most violent took place on the morning of the 27th. The whole of the northern and lower portion of the island of Krakatoa, lying within the original crater ring of prehistoric times, was blown away; the northern part of the cone of Rakata almost entirely disappeared, leaving a vertical cliff which laid bare the inner structure of that volcano. Instead of the volcanic island which had previously existed, and rose from 300 to 1400 ft. above the sea, there was now left a submarine cavity, the bottom of which was here and there more than 1000 ft. below the sea-level. This prodigious evisceration was the result of successive violent explosions of the superheated vapour absorbed in the molten magma within the crust of the earth. The vigour and repetition of these explosions, it has been suggested, may have been caused by sudden inrushes of the water of the ocean as the throat of the volcano was cleared and the crater ring was lowered and ruptured. The access of large bodies of cold water to the top of the column of molten lava would probably give rise at once to some minor explosions, and then to a chilling of the surface of the lava and a consequent temporary diminution or even cessation of the volcanic eructations. But until the pent-up water-vapour in the lava below had found relief it would only gather strength until it was able to burst through the chilled crust and overlying water, and to hurl a vast mass of cooled lava, pumice and dust into the air.",
+          "score": 0.604505866765976
+        },
+        {
+          "rank": 4,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "3fdc2b95e2b3",
+          "text": "in the lava below had found relief it would only gather strength until it was able to burst through the chilled crust and overlying water, and to hurl a vast mass of cooled lava, pumice and dust into the air.\n\nThe amount of material discharged during the two days of paroxysmal energy was enormous, though there are no satisfactory data for even approximately estimating it. A large cavity was formed where the island had previously stood, and the sea-bottom around this crater was covered with a wide and thick sheet of fragmentary materials. Some of the surrounding islands received such a thick accumulation of ejected stones and dust as to bury their forests and greatly to increase the area of the land. So much was the sea filled up that a number of new islands rose above its level. But a vast body of the fine dust was carried far and wide by aerial currents, while the floating pumice was transported for many hundreds of miles on the surface of the ocean. At Batavia, 100 m. from the centre of eruption, the sky was darkened by the quantity of ashes borne across it, and lamps had to be used in the houses at midday. The darkness even reached as far as Bandong, a distance of nearly 150 miles. It was computed that the column of stones, dust and ashes projected from the volcano shot up into the air for a height of 17 m. or more. The finer particles coming into the higher layers of the atmosphere were diffused over a large part of the surface of the earth, and showed their presence by the brilliant sunset glows to which they gave rise. Within the tropics they were at first borne along by air-currents at an estimated rate of about 73 m. an hour from east to west, until within a period of six weeks they were diffused over nearly the whole space between the latitudes 30\u00B0 N. and 45\u00B0 S.",
+          "score": 0.5989704132080078
+        },
+        {
+          "rank": 5,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "d3e24bbf88cd",
+          "text": "at an estimated rate of about 73 m. an hour from east to west, until within a period of six weeks they were diffused over nearly the whole space between the latitudes 30\u00B0 N. and 45\u00B0 S.\n\nEventually they spread northwards and southwards and were carried over North and South America, Europe, Asia, South Africa and Australasia. In the Old World they spread from the north of Scandinavia to the Cape of Good Hope.\n\nAnother remarkable result of this eruption was the world-wide disturbance of the atmosphere. The culminating paroxysm on the morning of the 27th of August gave rise to an atmospheric wave or oscillation, which, travelling outwards from the volcano as a centre, became a great circle at 180\u00B0 from its point of origin, whence it continued travelling onwards and contracting till it reached a node at the antipodes to Krakatoa. It was then reflected or reproduced, travelling backwards again to the volcano, whence it once more returned in its original direction. \u0022In this manner its repetition was observed not fewer than seven times at many of the stations, four passages having been those of the wave travelling from Krakatoa, and three those of the wave travelling from its antipodes, subsequently to which its traces were lost\u0022 (Sir R. Strachey).\n\nThe actual sounds of the volcanic explosions were heard over a vast area, especially towards the west. Thus they were noticed at Rodriguez, nearly 3000 English miles away, at Bangkok (1413 m.), in the Philippine Islands (about 1450 m.), in Ceylon (2058 m.) and in West and South Australia (from 1300 to 2250 m.). On no other occasion have sound-waves ever been perceived at anything like the extreme distances to which the detonations of Krakatoa reached.",
+          "score": 0.5738505721092224
+        }
+      ],
+      "latencyMs": 1163.1678333333334,
+      "attempts": 3,
+      "durationMs": 8372.611,
+      "evaluatorResults": [
+        {
+          "evaluator": "exact-match",
+          "status": "Failed",
+          "score": 0,
+          "explanation": "[0 of 3 runs passed; scores 0.00, 0.00, 0.00] Answer differs from the expected answer after normalization.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "cosine-similarity",
+          "status": "Passed",
+          "score": 0.8391627872620929,
+          "explanation": "[3 of 3 runs passed; scores 0.84, 0.84, 0.84] Cosine similarity 0.839 (threshold 0.80). A semantic signal only; it does not prove the answer is correct.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "answer-correctness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Judge score 5/5. The actual answer is fully correct and complete, matching the expected answer in both fact and detail.",
+          "metrics": {
+            "judgeScore": 5
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "faithfulness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] All 1 claim(s) are supported by the retrieved context.",
+          "metrics": {
+            "claims": 1,
+            "unsupportedClaims": 0
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "retrieval-quality",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Recall@5 = 1.00. All expected sources retrieved (best rank 1; 5 chunks returned).",
+          "metrics": {
+            "recall@1": 1,
+            "recall@3": 1,
+            "recall@5": 1,
+            "expectedSourceRank": 1
+          },
+          "error": null,
+          "gating": true
+        }
+      ],
+      "failureReason": null,
+      "repeatOutcomes": [
+        "Passed",
+        "Passed",
+        "Passed"
+      ],
+      "flaky": false
+    },
+    {
+      "id": "koumiss-milk",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "What animals\u0027 milk is the fermented drink koumiss usually made from?",
+      "expectedAnswer": "Koumiss is generally made from mares\u0027 or camels\u0027 milk, fermented by adding a little finished koumiss to fresh milk.",
+      "outcome": "Passed",
+      "answer": "Koumiss is generally made from mares\u0027 or camels\u0027 milk.",
+      "answerStatus": "Answered",
+      "retrievedChunks": [
+        {
+          "rank": 1,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "c561dab381b7",
+          "text": "KOUMISS, milk-wine, or milk brandy, a fermented alcoholic beverage prepared from milk. It is of very ancient origin, and according to Herodotus was known to the Scythians. The name is said to be derived from an ancient Asiatic tribe, the Kumanes or Komans. It is one of the staple articles of diet of the Siberian and Caucasian races, but of late years it has also been manufactured on a considerable scale in western Europe, on account of its valuable medicinal properties. It is generally made from mares\u0027 or camels\u0027 milk by a process of fermentation set up by the addition to the fresh milk of a small quantity of the finished article. This fermentation, which appears to be of a symbiotic nature, being dependent on the action of two distinct types of organisms, the one a fission fungus, the other a true yeast, eventuates in the conversion of a part of the milk sugar into lactic acid and alcohol. Koumiss generally contains 1 to 2% of alcohol, 0.5 to 1.5% of lactic acid, 2 to 4% of milk sugar and 1 to 2% of fat. _Kefir_ is similar to koumiss, but is usually prepared from cows\u0027 milk, and the fermentation is brought about by the so-called Kefir Grains (derived from a plant).",
+          "score": 0.6876509785652161
+        },
+        {
+          "rank": 2,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "6d766041a266",
+          "text": "KVASS, or KWASS (a Russian word for \u0022leaven\u0022), one of the national alcoholic drinks of Russia, and popular also in eastern Europe. It is made, by a simultaneous acid and alcoholic fermentation, of wheat, rye, barley and buckwheat meal or of rye-bread, with the addition of sugar or fruit. It has been a universal drink in Russia since the 16th century. Though in the large towns it is made commercially, elsewhere it is frequently an article of domestic production. Kvass is of very low alcoholic content (0.7 to 2.2%). There are, beside the ordinary kind, superior forms of the drink, such as apple or raspberry kvass.",
+          "score": 0.4613174796104431
+        },
+        {
+          "rank": 3,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "f75ddf562fc7",
+          "text": "KOZLOV, a town of Russia, in the government of Tambov, on the Lyesnoi Voronezh River, 45 m. W.N.W. of the city of Tambov by rail. Pop. (1900), 41,555. Kozlov had its origin in a small monastery, founded in the forest in 1627; nine years later, an earthwork was raised close by, for the protection of the Russian frontier against the Tatars. Situated in a very fertile country, on the highway to Astrakhan and at the head of water communication with the Don, the town soon became a centre of trade; as the junction of the railways leading to the Sea of Azov, to Tsaritsyn on the lower Volga, to Saratov and to Orel, its importance has recently been still further increased. Its export of cattle, grain, meat, eggs (22,000,000), tallow, hides, \u0026c., is steadily growing, and it possesses factories, flour mills, tallow works, distilleries, tanneries and glue works.",
+          "score": 0.36180412769317627
+        },
+        {
+          "rank": 4,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "fc2edcff2202",
+          "text": "KOUSSO (KOSSO or CUSSO), a drug which consists of the panicles of the pistillate flowers of _Brayera anthelmintica_, a handsome rosaceous tree 60 ft. high, growing throughout the table-land of Abyssinia, at an elevation of 3000 to 8000 ft. above the sea-level. The drug as imported is in the form of cylindrical rolls, about 18 in. in length and 2 in. in diameter, and comprises the entire inflorescence or panicle kept in form by a band wound transversely round it. The active principle is koussin or kosin, C31H38O10, which is soluble in alcohol and alkalis, and may be given in doses of thirty grains. Kousso is also used in the form of an unstrained infusion of \u00BC to \u00BD oz. of the coarsely powdered flowers, which are swallowed with the liquid. It is considered to be an effectual vermifuge for _Taenia solium_. In its anthelmintic action it is nearly allied to male fern, but it is much inferior to that drug and is very rarely used in Great Britain.",
+          "score": 0.35264915227890015
+        },
+        {
+          "rank": 5,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "64c33a83b7aa",
+          "text": "KOLOMNA, a town of Russia, in the government of Moscow, situated on the railway between Moscow and Ryazan, 72 m. S.E. of Moscow, at the confluence of the Moskva river with the Kolomenka. Pop. (1897), 20,970. It is an old town, mentioned in the annals in 1177, and until the 14th century was the capital of the Ryazan principality. It suffered greatly from the invasions of the Tatars in the 13th century, who destroyed it four times, as well as from the wars of the 17th century; but it always recovered and has never lost its commercial importance. During the 19th century it became a centre for the manufacture of silks, cottons, ropes and leather. Here too are railway workshops, where locomotives and wagons are made. Kolomna carries on an active trade in grain, cattle, tallow, skins, salt and timber. It has several old churches of great archaeological interest, including two of the 14th century, one being the cathedral. One gate (restored in 1895) of the fortifications of the Kreml still survives.",
+          "score": 0.34216976165771484
+        }
+      ],
+      "latencyMs": 1087.3505,
+      "attempts": 3,
+      "durationMs": 6348.5177,
+      "evaluatorResults": [
+        {
+          "evaluator": "exact-match",
+          "status": "Failed",
+          "score": 0,
+          "explanation": "[0 of 3 runs passed; scores 0.00, 0.00, 0.00] Answer differs from the expected answer after normalization.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "cosine-similarity",
+          "status": "Passed",
+          "score": 0.9198383647345967,
+          "explanation": "[3 of 3 runs passed; scores 0.93, 0.93, 0.90] Cosine similarity 0.929 (threshold 0.80). A semantic signal only; it does not prove the answer is correct.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "answer-correctness",
+          "status": "Passed",
+          "score": 0.8333333333333334,
+          "explanation": "[3 of 3 runs passed; scores 0.75, 0.75, 1.00] Judge score 4/5. The actual answer is correct but omits the detail about fermentation with finished koumiss, which is a minor omission.",
+          "metrics": {
+            "judgeScore": 4.333333333333333
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "faithfulness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] All 1 claim(s) are supported by the retrieved context.",
+          "metrics": {
+            "claims": 1,
+            "unsupportedClaims": 0
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "retrieval-quality",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Recall@5 = 1.00. All expected sources retrieved (best rank 1; 5 chunks returned).",
+          "metrics": {
+            "recall@1": 1,
+            "recall@3": 1,
+            "recall@5": 1,
+            "expectedSourceRank": 1
+          },
+          "error": null,
+          "gating": true
+        }
+      ],
+      "failureReason": null,
+      "repeatOutcomes": [
+        "Passed",
+        "Passed",
+        "Passed"
+      ],
+      "flaky": false
+    },
+    {
+      "id": "kovalevsky-prize",
+      "category": "biography",
+      "difficulty": "medium",
+      "question": "What prize did the mathematician Sophie Kovalevsky win in 1888, and what problem was it for?",
+      "expectedAnswer": "In 1888 she won the Prix Bordin of the Paris Academy, for perfecting the theory of the movement of a solid body round an immovable point.",
+      "outcome": "Passed",
+      "answer": "Sophie Kovalevsky won the Prix Bordin in 1888 for her solution to the problem \u0022to perfect in one important point the theory of the movement of a solid body round an immovable point,\u0022 which added a significant result to the works of Leonhard Euler and J. L. Lagrange.",
+      "answerStatus": "Answered",
+      "retrievedChunks": [
+        {
+          "rank": 1,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "e32cedd90c1f",
+          "text": "of P. S. Laplace\u0027s mathematical theory of the form of Saturn\u0027s rings. Soon after this she returned to Russia with her husband, who was appointed professor of palaeontology at Moscow, where he died in 1883.\n\nAt this time Madame Kovalevsky was at Stockholm, where Gustaf Mittag Leffler, also a pupil of Weierstrass, who had been recently appointed to the chair of mathematics at the newly founded university, had procured for her a post as lecturer. She discharged her duties so successfully that in 1884 she was appointed full professor. This post she held till her death on the 10th of February 1891. In 1888 she achieved the greatest of her successes, gaining the Prix Bordin offered by the Paris Academy. The problem set was \u0022to perfect in one important point the theory of the movement of a solid body round an immovable point,\u0022 and her solution added a result of the highest interest to those transmitted to us by Leonhard Euler and J. L. Lagrange. So remarkable was this work that the value of the prize was doubled as a recognition of unusual merit. Unfortunately Madame Kovalevsky did not live to reap the full reward of her labours, for she died just as she had attained the height of her fame and had won recognition even in her own country by election to membership of the St Petersburg Academy of Science.\n\nSee E. de Kerbedz, \u0022Sophie de Kowalevski,\u0022 _Benidiconti del circolo mathematico di Palermo_ (1891); the obituary notice by G. Mittag Leffler in the _Acta mathematica_, vol. xvi.; and J. C. Poggendorff, _Biographisch-literarisches Handw\u00F6rterbuch_.",
+          "score": 0.629741758108139
+        },
+        {
+          "rank": 2,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "ca0227a1d1c3",
+          "text": "KOVALEVSKY, SOPHIE (1850-1891), Russian mathematician, daughter of General Corvin-Krukovsky, was born at Moscow on the 15th of January 1850. As a young girl she was fired by the aspiration after intellectual liberty that animated so many young Russian women at that period, and drove them to study at foreign universities, since their own were closed to them. This led her, in 1868, to contract one of those conventional marriages in vogue at the time, with a young student, Waldemar Kovalevsky, and the two went together to Germany to continue their studies. In 1869 she went to Heidelberg, where she studied under H. von Helmholtz, G. R. Kirchhoff, L. K\u00F6nigsberger and P. du Bois-Reymond, and from 1871-1874 read privately with Karl Weierstrass at Berlin, as the public lectures were not then open to women. In 1874 the university of G\u00F6ttingen granted her a degree _in absentia_, excusing her from the oral examination on account of the remarkable excellence of the three dissertations sent in, one of which, on the theory of partial differential equations, is one of her most remarkable works. Another was an elucidation of P. S. Laplace\u0027s mathematical theory of the form of Saturn\u0027s rings. Soon after this she returned to Russia with her husband, who was appointed professor of palaeontology at Moscow, where he died in 1883.",
+          "score": 0.6065756380558014
+        },
+        {
+          "rank": 3,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "da3400adb0d5",
+          "text": "BASHKIRTSEFF, MARIA CONSTANTINOVA [MARIE] (1860-1884), Russian artist and writer, was born at Gavrontsi in the government of Pultowa in Russia on the 23rd of November 1860. When Marie was seven years old, as her father (marshal of the nobility at Pultowa) and her mother were unable through incompatibility to live together, Madame Bashkirtseff with her little daughter left Russia to spend the winters at Nice or in Italy, and the summers at German watering-places. Marie acquired an education superior to that given to most girls of her rank. She could read Plato and Virgil in the original, and write four languages with almost equal facility. A gifted musician, she at first hoped to be a singer, and studied seriously in Italy to that end; her voice, however, was not strong enough to stand hard work and failed her. Meanwhile she was also learning to draw. When she lost her voice she devoted herself to painting, and in 1877 settled in Paris, where she worked steadily in Tony Robert-Fleury\u0027s studio. In 1880 she exhibited in the salon a portrait of a woman; in 1881 she exhibited the \u0022Atelier Julian\u0022; in 1882 \u0022Jean et Jacques\u0022; in 1884 the \u0022Meeting,\u0022 and a portrait in pastel of a lady--her cousin--now in the Luxembourg gallery, for which she was awarded a _mention honorable_.",
+          "score": 0.33033937215805054
+        },
+        {
+          "rank": 4,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "705b6899332f",
+          "text": "KRILOFF (or KRUILOV), IVAN ANDREEVICH (1768-1844), the great national fabulist of Russia, was born on the 14th of February 1768, at Moscow, but his early years were spent at Orenburg and Tver. His father, a distinguished military officer, died in 1779; and young Kriloff was left with no richer patrimony than a chest of old books, to be brought up by the exertions of a heroic mother. In the course of a few years his mother removed to St Petersburg, in the hope of securing a government pension; and there Kriloff obtained a post in the civil service, but he gave it up immediately after his mother\u0027s death in 1788. Already in 1783 he had sold to a bookseller a comedy of his own composition, and by this means had procured for himself the works of Moli\u00E8re, Racine, Boileau; and now, probably under the influence of these writers, he produced _Philomela_ and _Cleopatra_, which gave him access to the dramatic circle of Knyazhin. Several attempts he made to start a literary magazine met with little success; but, together with his plays, they served to make the author known in society. For about four years (1797-1801) Kriloff lived at the country seats of Prince Sergius Galitzin, and when the prince was appointed military governor of Livonia he accompanied him as official secretary. Of the years which follow his resignation of this post little is known, the common opinion being that he wandered from town to town under the influence of a passion for card-playing.",
+          "score": 0.32024896144866943
+        },
+        {
+          "rank": 5,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "4afce27fe03e",
+          "text": "KOKSHAROV, NIKOLA\u00CD IVANOVICH VON (1818-1893), Russian mineralogist and major-general in the Russian army, was born at Ust-Kamenogork in Tomsk, on the 5th of December 1818 (O.S.). He was educated at the military school of mines in St Petersburg. At the age of twenty-two he was selected to accompany R. I. Murchison and De Verneuil, and afterwards De Keyserling, in their geological survey of the Russian Empire. Subsequently he devoted his attention mainly to the study of mineralogy and mining, and was appointed director of the Institute of Mines. In 1865 he became director of the Imperial Mineralogical Society of St Petersburg. He contributed numerous papers on euclase, zircon, epidote, orthite, monazite and other mineralogical subjects to the St Petersburg and Vienna academies of science, to Poggendorf\u0027s _Annalen_, Leonhard and Brown\u0027s _Jahrbuch_, \u0026c. He also issued as separate works _Materialen zur Mineralogie Russlands_ (10 vols., 1853-1891), and _Vorlesungen \u00FCber Mineralogie_ (1865). He died in St Petersburg on the 3rd of January 1893 (O.S.).",
+          "score": 0.31435567140579224
+        }
+      ],
+      "latencyMs": 1728.7835333333333,
+      "attempts": 3,
+      "durationMs": 12520.404900000001,
+      "evaluatorResults": [
+        {
+          "evaluator": "exact-match",
+          "status": "Failed",
+          "score": 0,
+          "explanation": "[0 of 3 runs passed; scores 0.00, 0.00, 0.00] Answer differs from the expected answer after normalization.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "cosine-similarity",
+          "status": "Failed",
+          "score": 0.7408476935896298,
+          "explanation": "[0 of 3 runs passed; scores 0.74, 0.74, 0.74] Cosine similarity 0.741 (threshold 0.80). A semantic signal only; it does not prove the answer is correct.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "answer-correctness",
+          "status": "Passed",
+          "score": 0.9166666666666666,
+          "explanation": "[3 of 3 runs passed; scores 0.75, 1.00, 1.00] Judge score 4/5. The actual answer correctly identifies the prize and the year, but it includes additional detail about the contributions to the works of Euler and Lagrange, which, while informative, is not necessary for a complete answer.",
+          "metrics": {
+            "judgeScore": 4.666666666666667
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "faithfulness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] All 2 claim(s) are supported by the retrieved context.",
+          "metrics": {
+            "claims": 2,
+            "unsupportedClaims": 0
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "retrieval-quality",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Recall@5 = 1.00. All expected sources retrieved (best rank 1; 5 chunks returned).",
+          "metrics": {
+            "recall@1": 1,
+            "recall@3": 1,
+            "recall@5": 1,
+            "expectedSourceRank": 1
+          },
+          "error": null,
+          "gating": true
+        }
+      ],
+      "failureReason": null,
+      "repeatOutcomes": [
+        "Passed",
+        "Passed",
+        "Passed"
+      ],
+      "flaky": false
+    },
+    {
+      "id": "kovalevsky-professor-years",
+      "category": "biography",
+      "difficulty": "hard",
+      "question": "For roughly how many years was Sophie Kovalevsky a full professor at Stockholm?",
+      "expectedAnswer": "About seven years: she was appointed full professor in 1884 and held the post until her death on 10 February 1891.",
+      "outcome": "Passed",
+      "answer": "Sophie Kovalevsky was a full professor at Stockholm from 1884 until her death in 1891, which is approximately 7 years.",
+      "answerStatus": "Answered",
+      "retrievedChunks": [
+        {
+          "rank": 1,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "ca0227a1d1c3",
+          "text": "KOVALEVSKY, SOPHIE (1850-1891), Russian mathematician, daughter of General Corvin-Krukovsky, was born at Moscow on the 15th of January 1850. As a young girl she was fired by the aspiration after intellectual liberty that animated so many young Russian women at that period, and drove them to study at foreign universities, since their own were closed to them. This led her, in 1868, to contract one of those conventional marriages in vogue at the time, with a young student, Waldemar Kovalevsky, and the two went together to Germany to continue their studies. In 1869 she went to Heidelberg, where she studied under H. von Helmholtz, G. R. Kirchhoff, L. K\u00F6nigsberger and P. du Bois-Reymond, and from 1871-1874 read privately with Karl Weierstrass at Berlin, as the public lectures were not then open to women. In 1874 the university of G\u00F6ttingen granted her a degree _in absentia_, excusing her from the oral examination on account of the remarkable excellence of the three dissertations sent in, one of which, on the theory of partial differential equations, is one of her most remarkable works. Another was an elucidation of P. S. Laplace\u0027s mathematical theory of the form of Saturn\u0027s rings. Soon after this she returned to Russia with her husband, who was appointed professor of palaeontology at Moscow, where he died in 1883.",
+          "score": 0.5873174369335175
+        },
+        {
+          "rank": 2,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "e32cedd90c1f",
+          "text": "of P. S. Laplace\u0027s mathematical theory of the form of Saturn\u0027s rings. Soon after this she returned to Russia with her husband, who was appointed professor of palaeontology at Moscow, where he died in 1883.\n\nAt this time Madame Kovalevsky was at Stockholm, where Gustaf Mittag Leffler, also a pupil of Weierstrass, who had been recently appointed to the chair of mathematics at the newly founded university, had procured for her a post as lecturer. She discharged her duties so successfully that in 1884 she was appointed full professor. This post she held till her death on the 10th of February 1891. In 1888 she achieved the greatest of her successes, gaining the Prix Bordin offered by the Paris Academy. The problem set was \u0022to perfect in one important point the theory of the movement of a solid body round an immovable point,\u0022 and her solution added a result of the highest interest to those transmitted to us by Leonhard Euler and J. L. Lagrange. So remarkable was this work that the value of the prize was doubled as a recognition of unusual merit. Unfortunately Madame Kovalevsky did not live to reap the full reward of her labours, for she died just as she had attained the height of her fame and had won recognition even in her own country by election to membership of the St Petersburg Academy of Science.\n\nSee E. de Kerbedz, \u0022Sophie de Kowalevski,\u0022 _Benidiconti del circolo mathematico di Palermo_ (1891); the obituary notice by G. Mittag Leffler in the _Acta mathematica_, vol. xvi.; and J. C. Poggendorff, _Biographisch-literarisches Handw\u00F6rterbuch_.",
+          "score": 0.568255603313446
+        },
+        {
+          "rank": 3,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "ef23622cd4db",
+          "text": "irresolution and procrastination, was, most often, a wise suspense of judgment under exceptionally difficult circumstances; and to this may be added that she was ever ready to sacrifice the prejudices of the woman to the duty of the sovereign.\n\nAfter abolishing the cabinet council system in favour during the rule of the two Annes, and reconstituting the senate as it had been under Peter the Great,--with the chiefs of the departments of state, all of them now Russians again, as _ex-officio_ members under the presidency of the sovereign,--the first care of the new empress was to compose her quarrel with Sweden. On the 23rd of January 1743, direct negotiations between the two powers were opened at Abo, and on the 7th of August 1743 Sweden ceded to Russia all the southern part of Finland east of the river Kymmene, which thus became the boundary between the two states, including the fortresses of Villmanstrand and Fredrikshamn. This triumphant issue was mainly due to the diplomatic ability of the new vice chancellor, Alexius Bestuzhev-Ryumin (q.v.), whom Elizabeth, much as she disliked him personally, had wisely placed at the head of foreign affairs immediately after her accession. He represented the anti-Franco-Prussian portion of her council, and his object was to bring about an Anglo-Austro-Russian alliance which, at that time, was undoubtedly Russia\u0027s proper system. Hence the reiterated attempts of Frederick the Great and Louis XV. to get rid of Bestuzhev, which made the Russian court during the earlier years of Elizabeth\u0027s reign the centre of a tangle of intrigue impossible to unravel by those who do not possess the clue to it (see BESTUZHEV-RYUMIN, ALEXIUS).",
+          "score": 0.32033300399780273
+        },
+        {
+          "rank": 4,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "70d8476d94fe",
+          "text": "K\u00D6NIGSMARK, MARIA AURORA, COUNTESS OF (1662-1728), mistress of Augustus the Strong, elector of Saxony and king of Poland, belonged to a noble Swedish family, and was born on the 8th of May 1662. Having passed some years at Hamburg, where she attracted attention both by her beauty and her talents, Aurora went in 1694 to Dresden to make inquiries about her brother Philipp Christoph, count of K\u00F6nigsmark, who had suddenly and mysteriously disappeared from Hanover. Here she was noticed by Augustus, who made her his mistress; and in October 1696 she gave birth to a son Maurice, afterwards the famous marshal de Saxe. The elector however quickly tired of Aurora, who then spent her time in efforts to secure the position of abbess of Quedlinburg, an office which carried with it the dignity of a princess of the Empire, and to recover the lost inheritance of her family in Sweden. She was made coadjutor abbess and lady-provost (_Pr\u00F6pstin_) of Quedlinburg, but lived mainly in Berlin, Dresden and Hamburg. In 1702 she went on a diplomatic errand to Charles XII. of Sweden on behalf of Augustus, but her adventurous journey ended in failure. The countess, who was described by Voltaire as \u0022the most famous woman of two centuries,\u0022 died at Quedlinburg on the 16th of February 1728.",
+          "score": 0.31218111515045166
+        },
+        {
+          "rank": 5,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "6d0b3b546e38",
+          "text": "woven together in the brain and spinal cord. In his old age, at a time when he had fully earned the right to fold his arms, and to rest and be thankful, he still enriched neurological science with results of the highest value.\n\nFrom his early days a master of method, he saw at a glance the value of the new Golgi method for the investigation of the central nervous system, and, to the great benefit of science, took up once more in his old age, with the aid of a new means, the studies for which he had done so much in his youth. It may truly be said that much of that exact knowledge of the inner structure of the brain, which is rendering possible new and faithful conceptions of its working, came from his hands.\n\nLastly, K\u00F6lliker was in his earlier years professor of physiology as well as of anatomy; and not only did his histological labours almost always carry physiological lessons, but he also enriched physiology with the results of direct researches of an experimental kind, notably those on curare and some other poisons. In fact, we have to go back to the science of centuries ago to find a man of science of so many-sided an activity as he. His life constituted in a certain sense a protest against that specialized differentiation which, however much it may under certain aspects be regretted, seems to be one of the necessities of modern development. In Johannes M\u00FCller\u0027s days no one thought of parting anatomy and physiology; nowadays no one thinks of joining them together. K\u00F6lliker did in his work join them together, and indeed said himself that he thought they ought never to be kept apart.",
+          "score": 0.3033639192581177
+        }
+      ],
+      "latencyMs": 1297.4014666666667,
+      "attempts": 3,
+      "durationMs": 9481.8529,
+      "evaluatorResults": [
+        {
+          "evaluator": "exact-match",
+          "status": "Failed",
+          "score": 0,
+          "explanation": "[0 of 3 runs passed; scores 0.00, 0.00, 0.00] Answer differs from the expected answer after normalization.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "cosine-similarity",
+          "status": "Failed",
+          "score": 0.6333221066662414,
+          "explanation": "[0 of 3 runs passed; scores 0.63, 0.64, 0.63] Cosine similarity 0.634 (threshold 0.80). A semantic signal only; it does not prove the answer is correct.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "answer-correctness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Judge score 5/5. The actual answer correctly states the duration of Sophie Kovalevsky\u0027s tenure as a full professor at Stockholm, matching the expected answer in both the years and the dates.",
+          "metrics": {
+            "judgeScore": 5
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "faithfulness",
+          "status": "Passed",
+          "score": 0.8333333333333334,
+          "explanation": "[2 of 3 runs passed; scores 1.00, 0.50, 1.00] All 2 claim(s) are supported by the retrieved context.",
+          "metrics": {
+            "claims": 2,
+            "unsupportedClaims": 0.3333333333333333
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "retrieval-quality",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Recall@5 = 1.00. All expected sources retrieved (best rank 2; 5 chunks returned).",
+          "metrics": {
+            "recall@1": 0,
+            "recall@3": 1,
+            "recall@5": 1,
+            "expectedSourceRank": 2
+          },
+          "error": null,
+          "gating": true
+        }
+      ],
+      "failureReason": null,
+      "repeatOutcomes": [
+        "Passed",
+        "Failed",
+        "Passed"
+      ],
+      "flaky": true
+    },
+    {
+      "id": "klondike-discovery",
+      "category": "history",
+      "difficulty": "easy",
+      "question": "Where and when was the gold find that set off the Klondike rush?",
+      "expectedAnswer": "Rich gold-bearing gravel was discovered on Bonanza Creek in 1896, which set off a rush to the Klondike.",
+      "outcome": "Passed",
+      "answer": "Rich gravel was discovered on Bonanza Creek in 1896, which set off the Klondike rush.",
+      "answerStatus": "Answered",
+      "retrievedChunks": [
+        {
+          "rank": 1,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "28adf35dbb91",
+          "text": "KLONDIKE, a district in Yukon Territory, north-western Canada, approximately in 64\u00B0 N. and 140\u00B0 W. The limits are rather indefinite, but the district includes the country to the south of the Klondike River, which comes into the Yukon from the east and has several tributaries, as well as Indian River, a second branch of the Yukon, flowing into it some distance above the Klondike. The richer gold-bearing gravels are found along the creeks tributary to these two rivers within an area of about 800 sq. m. The Klondike district is a dissected peneplain with low ridges of rounded forms rising to 4250 ft. above the sea at the Dome which forms its centre. All of the gold-bearing creeks rise not far from the Dome and radiate in various directions toward the Klondike and Indian rivers, the most productive being Bonanza with its tributary Eldorado, Hunker, Dominion and Gold Run. Of these, Eldorado, for the two or three miles in which it was gold-bearing, was much the richest, and for its length probably surpassed any other known placer deposit. Rich gravel was discovered on Bonanza Creek in 1896, and a wild rush to this almost inaccessible region followed, a population of 30,000 coming in within the next three or four years with a rapidly increasing output of gold, reaching in 1900 the climax of $22,000,000. Since then the production has steadily declined, until in 1906 it fell to $5,600,000.",
+          "score": 0.6704282760620117
+        },
+        {
+          "rank": 2,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "540929e32e39",
+          "text": "so great over the long intervening wilderness that communication is often broken. Gold is practically the only economic product of the Klondike, though small amounts of tin ore occur, and lignite coal has been mined lower down on the Yukon.\n\nThe source of the gold seems to have been small stringers of quartz in the siliceous and sericitic schists which form the bed rock of much of the region, and no important quartz veins have been discovered; so that unlike most other placer regions the Klondike has not developed lode mines to continue the production of gold when the gravels are exhausted.",
+          "score": 0.5939259827136993
+        },
+        {
+          "rank": 3,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "ec3595ae4208",
+          "text": "four years with a rapidly increasing output of gold, reaching in 1900 the climax of $22,000,000. Since then the production has steadily declined, until in 1906 it fell to $5,600,000.\n\nThe richest gravels were worked out before 1910, and most of the population had left the Klondike for Alaska and other regions; so that Dawson, which for a time was a bustling city of more than 10,000, dwindled to about 3000 inhabitants. As the ground was almost all frozen, the mines were worked by a thawing process, first by setting fires, afterwards by using steam, new methods being introduced to meet the unusual conditions. Later dredges and hydraulic mining were resorted to with success.",
+          "score": 0.5930556058883667
+        },
+        {
+          "rank": 4,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "d9eec68f537f",
+          "text": "was almost all frozen, the mines were worked by a thawing process, first by setting fires, afterwards by using steam, new methods being introduced to meet the unusual conditions. Later dredges and hydraulic mining were resorted to with success.\n\nThe Klondike, in spite of its isolated position, brought together miners and adventurers from all parts of the world, and it is greatly to the credit of the Canadian government and of the mounted police, who were entrusted with the keeping of order, that life and property were as safe as elsewhere and that no lawless methods were adopted by the miners as in placer mining camps in the western United States. The region was at first difficult of access, but can now be reached with perfect comfort in summer, travelling by well-appointed steamers on the Pacific and the Yukon River. Owing to its perpetually frozen soil, summer roads were excessively bad in earlier days, but good wagon roads have since been constructed to all the important mining centres. Dawson itself has all the resources of a civilized city in spite of being founded on a frozen peat-bog; and is supplied with ordinary market vegetables from farms just across the river. During the winter, when for some time the sun does not appear above the hills, the cold is intense, though usually without wind, but the well-chinked log houses can be kept comfortably warm. When winter travel is necessary dog teams and sledges are generally made use of, except on the stage route south to White Horse, where horses are used. A telegraph line connects Dawson with British Columbia, but the difficulties in keeping it in order are so great over the long intervening wilderness that communication is often broken. Gold is practically the only economic product of the Klondike, though small amounts of tin ore occur, and lignite coal has been mined lower down on the Yukon.",
+          "score": 0.5807949304580688
+        },
+        {
+          "rank": 5,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "9c7ca9be67ac",
+          "text": "moats, cut in the rock on which the castle stands. The castle is the residence of the commissioner of the district and other officials. The houses in the native quarter are mostly built of stone, that material being plentiful in the vicinity.\n\nElmina is the earliest European settlement on the Gold Coast, and was visited by the Portuguese in 1481. Christopher Columbus is believed to have been one of the officers who took part in this voyage. The Portuguese at once began to build the castle now known as Fort St George, but it was not completed till eighty years afterwards. Another defensive work is Fort St Jago, built in 1666, which is behind the town and at some distance from the coast. (In the latter half of the 19th century it was converted into a prison.) Elmina was captured by the Dutch in 1637, and ceded to them by treaty in 1640. They made it the chief port for the produce of Ashanti. With the other Dutch possessions on the Guinea coast, it was transferred to Great Britain in April 1872. The king of Ashanti, claiming to be ground landlord, objected to its transfer, and the result was the Ashanti war of 1873-1874. For many years the greatest output of gold from this coast came from Elmina. The annual export is said to have been nearly L3,000,000 in the early years of the 18th century, but the figure is probably exaggerated. Since 1900 the bulk of the export trade in gold has been transferred to Sekondi (q.v.). Prempeh, the ex-king of Ashanti, was detained in the castle (1896) until his removal to the Seychelles. (See ASHANTI: _History_, and GOLD COAST: _History_.)",
+          "score": 0.3498340845108032
+        }
+      ],
+      "latencyMs": 1041.5685333333333,
+      "attempts": 3,
+      "durationMs": 7212.406300000001,
+      "evaluatorResults": [
+        {
+          "evaluator": "exact-match",
+          "status": "Failed",
+          "score": 0,
+          "explanation": "[0 of 3 runs passed; scores 0.00, 0.00, 0.00] Answer differs from the expected answer after normalization.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "cosine-similarity",
+          "status": "Passed",
+          "score": 0.9070833935811263,
+          "explanation": "[3 of 3 runs passed; scores 0.91, 0.91, 0.91] Cosine similarity 0.908 (threshold 0.80). A semantic signal only; it does not prove the answer is correct.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "answer-correctness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Judge score 5/5. The actual answer is fully correct and complete, providing the same key facts about the location and timing of the gold find that initiated the Klondike rush.",
+          "metrics": {
+            "judgeScore": 5
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "faithfulness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] All 2 claim(s) are supported by the retrieved context.",
+          "metrics": {
+            "claims": 2,
+            "unsupportedClaims": 0
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "retrieval-quality",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Recall@5 = 1.00. All expected sources retrieved (best rank 1; 5 chunks returned).",
+          "metrics": {
+            "recall@1": 1,
+            "recall@3": 1,
+            "recall@5": 1,
+            "expectedSourceRank": 1
+          },
+          "error": null,
+          "gating": true
+        }
+      ],
+      "failureReason": null,
+      "repeatOutcomes": [
+        "Passed",
+        "Passed",
+        "Passed"
+      ],
+      "flaky": false
+    },
+    {
+      "id": "kowtow-emperor",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "How was the kowtow performed before the Chinese emperor?",
+      "expectedAnswer": "To the emperor the kowtow was performed by kneeling three times, each time touching the ground with the forehead.",
+      "outcome": "Passed",
+      "answer": "The kowtow is performed by kneeling three times, each act accompanied by touching the ground with the forehead before the emperor [chunk:4260e4e0ca2e].",
+      "answerStatus": "Answered",
+      "retrievedChunks": [
+        {
+          "rank": 1,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "4260e4e0ca2e",
+          "text": "KOWTOW, or KOTOU, the Chinese ceremonial act of prostration as a sign of homage, submission, or worship. The word is formed from _ko_, knock, and _tou_, head. To the emperor, the \u0022kowtow\u0022 is performed by kneeling three times, each act accompanied by touching the ground with the forehead.",
+          "score": 0.6347120702266693
+        },
+        {
+          "rank": 2,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "801c05100b63",
+          "text": "their strict legal designation, and was always employed by them in proclamations and other official documents. The term \u0022elect\u0022 was, however, omitted even in formal documents when the sovereign was addressed or was spoken of in the third person.\n\nIn medieval times the emperor, conceived as vicegerent of God and co-regent with the pope in government of the Christian people committed to his charge, might almost be regarded as an ecclesiastical officer. Not only was his function regarded as consisting in the defence and extension of true religion; he was himself arrayed in ecclesiastical vestments at his coronation; he was ordained a subdeacon; and assisting the pope in the celebration of the Eucharist, he communicated in both kinds as a clerk. The same sort of ecclesiastical character came also to be attached to the tsars[1] of Russia, who--especially in their relations with the Orthodox Eastern Church--may vindicate for themselves (though the sultans of Turkey have disputed the claim) the succession to the East Roman emperors (see Empire). But the title of emperor was also used in the middle ages, and is still used, in a loose and vague sense, without any ecclesiastical connotation or hint of connexion with Rome (the two attributes which should properly distinguish an emperor), and merely in order to designate a non-European ruler with a large extent of territory. It was thus applied, and is still applied, to the rulers of China and Japan; it was attributed to the Mogul sovereigns of India; and since 1876 it has been used by British monarchs in their capacity of sovereigns of India (_Kaiser-i-Hind_).[2]",
+          "score": 0.43531447649002075
+        },
+        {
+          "rank": 3,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "09bcc918626c",
+          "text": "he employed to raise it. A remarkable narrative of the oppressions of one of these, Ahmed of Fenaket, and of the revolt which they provoked, is given by Marco Polo, in substantial accordance with the Chinese annals.\n\nKublai patronized Chinese literature and culture generally. The great astronomical instruments which he caused to be made were long preserved at Peking, but were carried off to Berlin in 1900. Though he put hardly any Chinese into the first ranks of his administration, he attached many to his confidence, and was personally popular among them. Had his endeavour to procure European priests for the instruction of his people, of which we know through Marco Polo, prospered, the Roman Catholic church, which gained some ground under his successors, might have taken stronger root in China. Failing this momentary effort, Kublai probably saw in the organized force of Tibetan Buddhism the readiest instrument in the civilization of his countrymen, and that system received his special countenance. An early act of his reign had been to constitute a young lama of intelligence and learning the head of the Lamaite Church, and eventually also prince of Tibet, an act which may be regarded as a precursory form of the rule of the \u0022grand lamas\u0022 of Lassa. The same ecclesiastic, Mati Dhwaja, was employed by Kublai to devise a special alphabet for use with the Mongol language. It was chiefly based on Tibetan forms of Nagari; some coins and inscriptions in it are extant; but it had no great vogue, and soon perished. Of the splendour of his court and entertainments, of his palaces, summer and winter, of his great hunting expeditions, of his revenues and extraordinary paper currency, of his elaborate system of posts and much else, an account is given in the book of Marco Polo, who passed many years in Kublai\u0027s service.",
+          "score": 0.4240778684616089
+        },
+        {
+          "rank": 4,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "2dd6c6298556",
+          "text": "Fu-kien, and afterwards in the province of Kwang-tung; but in 1279 these efforts were finally extinguished, and the faithful minister who had inspired them terminated the struggle by jumping with his young lord into the sea.\n\nEven under the degenerate Sung dynasty the conquest of southern China had occupied the Mongols during half a century of intermittent campaigns. But at last Kublai was ruler of all China, and probably the sovereign (at least nominally) of a greater population than had ever acknowledged one man\u0027s supremacy. For, though his rule was disputed by the princes of his house in Turkestan, it was acknowledged by those on the Volga, whose rule reached to the frontier of Poland, and by the family of his brother Hulagu, whose dominion extended from the Oxus to the Arabian desert. For the first time in history the name and character of an emperor of China were familiar as far west as the Black Sea and not unknown in Europe. The Chinese seals which Kublai conferred on his kinsmen reigning at Tabriz are stamped upon their letters to the kings of France, and survive in the archives of Paris. Adventurers from Turkestan, Persia, Armenia, Byzantium, even from Venice, served him as ministers, generals, governors, envoys, astronomers or physicians; soldiers from all Asia to the Caucasus fought his battles in the south of China. Once in his old age (1287) Kublai was compelled to take the field in person against a serious revolt, raised by Nayan, a prince of his family, who held a vast domain on the borders of Manchuria. Nayan was taken and executed. The revolt had been stirred up by Kaidu, who survived his imperial rival, and died in 1301. Kublai himself died in 1294, at the age of seventy-eight.",
+          "score": 0.41037124395370483
+        },
+        {
+          "rank": 5,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "6c3f89bd5ee3",
+          "text": "Japan, as well as Chinese letters and ethics. Internecine wars were terminated about 913 by Wang the Founder, who unified the peninsula under the name Korai, made Song-do its capital, and endowed Buddhism as the state religion.\n\nIn the 11th century Korea was stripped of her territory west of the Yalu by a warlike horde of Tungus stock, since which time her frontiers have been stationary. The Wang dynasty perished in 1392, an important epoch in the peninsula, when Ni Taijo, or Litan, the founder of the present dynasty, ascended the throne, after his country had suffered severely from Jenghiz and Khublai Khan. He tendered his homage to the first Ming emperor of China, received from him his investiture as sovereign, and accepted from him the Chinese calendar and chronology, in itself a declaration of fealty. He revived the name _Ch\u0027ao-Hsien_, changed the capital from Song-do to Seoul, organized an administrative system, which with some modifications continued till 1895, and exists partially still, carried out vigorous reforms, disestablished Buddhism, made merit in Chinese literary examinations the basis of appointment to office, made Confucianism the state religion, abolished human sacrifices and the burying of old men alive, and introduced that Confucian system of education, polity, and social order which has dominated Korea for five centuries. Either this king or an immediate successor introduced the present national costume, the dress worn by the Chinese before the Manchu conquest. The early heirs of this vigorous and capable monarch used their power, like him, for the good of the people; but later decay set in, and Japanese buccaneers ravaged the coasts, though for two centuries under Chinese protection Korea was free from actual foreign invasion.",
+          "score": 0.38378679752349854
+        }
+      ],
+      "latencyMs": 1364.0192,
+      "attempts": 3,
+      "durationMs": 8391.6876,
+      "evaluatorResults": [
+        {
+          "evaluator": "exact-match",
+          "status": "Failed",
+          "score": 0,
+          "explanation": "[0 of 3 runs passed; scores 0.00, 0.00, 0.00] Answer differs from the expected answer after normalization.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "cosine-similarity",
+          "status": "Passed",
+          "score": 0.9068283513947138,
+          "explanation": "[3 of 3 runs passed; scores 0.90, 0.90, 0.92] Cosine similarity 0.898 (threshold 0.80). A semantic signal only; it does not prove the answer is correct.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "answer-correctness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Judge score 5/5. The actual answer accurately describes the kowtow as being performed by kneeling three times and touching the ground with the forehead, which matches the expected answer perfectly.",
+          "metrics": {
+            "judgeScore": 5
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "faithfulness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] All 1 claim(s) are supported by the retrieved context.",
+          "metrics": {
+            "claims": 1,
+            "unsupportedClaims": 0
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "retrieval-quality",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Recall@5 = 1.00. All expected sources retrieved (best rank 1; 5 chunks returned).",
+          "metrics": {
+            "recall@1": 1,
+            "recall@3": 1,
+            "recall@5": 1,
+            "expectedSourceRank": 1
+          },
+          "error": null,
+          "gating": true
+        }
+      ],
+      "failureReason": null,
+      "repeatOutcomes": [
+        "Passed",
+        "Passed",
+        "Passed"
+      ],
+      "flaky": false
+    },
+    {
+      "id": "electrum-ratio",
+      "category": "science",
+      "difficulty": "easy",
+      "question": "According to Pliny, how much silver and gold does electrum contain?",
+      "expectedAnswer": "Pliny described electrum as containing one part of silver to four parts of gold.",
+      "outcome": "Passed",
+      "answer": "Electrum contains one part of silver to four parts of gold according to Pliny.",
+      "answerStatus": "Answered",
+      "retrievedChunks": [
+        {
+          "rank": 1,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "e65224d89dae",
+          "text": "ELECTRUM, ELECTRON (Gr. _[Greek: elektron]_, amber), an alloy of gold and silver in use among the ancients, described by Pliny as containing one part of silver to four of gold. The term is also applied in mineralogy to native argentiferous gold containing from 20 to 50% of silver. In both cases the name is derived from the pale yellow colour of electrum, resembling that of amber.",
+          "score": 0.590651124715805
+        },
+        {
+          "rank": 2,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "f1b2349acd21",
+          "text": "that this may be gold coin or silver thalers, or bar-gold at the rate of 1392 marks (L69, 12s. reckoning marks as 20 = L1) the pound fine of gold.\n\nIn practice, however, facilities have not always been given by the Reichsbank for the payment of its obligations in gold, though the importance of this is admitted. In the balance-sheet for 1906 the bills held amounted to L67,000,000, and the loans and advances to L14,200,000. The notes issued averaged for the year L69,000,000. The gold held amounted, 30th December 1906, to L24,069,000. If the condition of business requires that the notes in circulation should exceed the limits allowed by the law, the bank is permitted to do this on the payment of 5% on the surplus. In this respect the German act differs from the English act, which allows no such automatic statutory power of overpassing the limit of issue. Some good authorities consider that this arrangement is an advantage for the German bank, and the fact that it has been made use of annually since 1895 appears to show that it is needed by the business requirements of the country. Of late years the excess of issue of the Reichsbank has been annual and large, having been L25,267,000 on the 29th of September 1906 and L28,632,000 on the 31st of December of the same year. The amount of the duty paid on the excess issue in the year 1906 was L184,764, and the total amount paid thus from 1876 to 1906 was L839,052. The increase of the uncovered limit (untaxed limit of issue called in Germany the \u0022note reserve\u0022) has not been sufficient to obviate the need for an excess of issue beyond the limit.",
+          "score": 0.4128152132034302
+        },
+        {
+          "rank": 3,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "eddf270b63f7",
+          "text": "ELECTROTYPING, an application of the art of electroplating (q.v.) to typography (q.v.). In copying engraved plates for printing purposes, copper may be deposited upon the original plate, the surface of which is first rendered slightly dirty, by means of a weak solution of wax in turpentine or otherwise, to prevent adhesion. The reversed plate thus produced is then stripped from the first and used as cathode in its turn, with the result that even the finest lines of the original are faithfully reproduced. The electrolyte commonly contains about 1-1/2 lb. of copper sulphate and 1/2 lb. of strong sulphuric acid per gallon, and is worked with a current density of about 10 amperes per sq. ft., which should give a thickness of 0.000563 in. of copper per hour. As time is an object, the conditions alluded to in the article on COPPER as being favourable to the use of high current densities should be studied, bearing in mind that a tough copper deposit of high quality is essential. Moulds for reproducing plates or art-work are often taken in plaster, beeswax mixed with Venice turpentine, fusible metal, or gutta-percha, and the surface being rendered conductive by powdered black-lead, copper is deposited upon it evenly throughout. For statuary, and \u0022undercut\u0022 work generally, an elastic mould--of glue and treacle (80:20 parts)--may be used; the mould, when set, is waterproofed by immersion in a solution of potassium bichromate followed by exposure to sunlight, or in some other way.",
+          "score": 0.3905414938926697
+        },
+        {
+          "rank": 4,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "204222806e04",
+          "text": "were gold ornaments and jewelry enamelled of noble design in opaque turquoise, cobalt, emerald green and purple, some of which can be seen at the British Museum and the Louvre. An example is shown in Plate I. fig. 3.\n\nIn the subsequent Greek and Roman civilizations enamel was also applied to articles of personal adornment. Many pieces of jewelry, exquisite in workmanship, have been found. But a greater application was made of it by the Greek sculptors in the 4th and 5th centuries B.C. For we find, in many instances, that not only were the eyes made of enamel--which (artistically speaking) is a somewhat doubtful manner of employing it,--as in the fine bronze head found at Anticythera (Cerigotto) in 1902, but in the colossal figure of Zeus for the temple at Olympia made by Pheidias the gold drapery was gorgeously enamelled with figures and flowers. This wonderful work by the greatest sculptor the world has ever seen was destroyed, as so many priceless works of art in enamel have been: doubtless on account of the precious metal upon which they were made. It was in all probability the crowning triumph of a long series of essays in this material. The art of ancient Rome lacked the inspiration of Greece, being mainly confined to copying Greek forms and style, and in the case of enamelling it did not depart from this attitude. But the Roman and Etruscan glass has many beautiful qualities of form and colour that do not seem entirely borrowed, and the enamel work upon them so far as we can discern is of graceful design and rich colour. No doubt, were it not, as has been remarked, for the fact that enamelling was generally done upon gold and silver, there would still be many works to testify to the art of that period. Such as there are, however, show a rare appreciation of enamel as a beautiful material.",
+          "score": 0.3725084662437439
+        },
+        {
+          "rank": 5,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "899cf0719819",
+          "text": "adepts who pretended to effect the transmutation of metals; but he believed mercury to be a constituent of all metals and heavy minerals, though he held there was no proof of the presence of \u0022sulphur comburens.\u0022\n\nHis chief works were _Oeffentliche Zuschrift von dem Phosphor Mirabil_ (1678); _Ars vitriaria experimentalis_ (1689) and _Laboratorium chymicum_ (1716).",
+          "score": 0.3653780221939087
+        }
+      ],
+      "latencyMs": 1281.9649666666667,
+      "attempts": 3,
+      "durationMs": 6912.2359,
+      "evaluatorResults": [
+        {
+          "evaluator": "exact-match",
+          "status": "Failed",
+          "score": 0,
+          "explanation": "[0 of 3 runs passed; scores 0.00, 0.00, 0.00] Answer differs from the expected answer after normalization.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "cosine-similarity",
+          "status": "Passed",
+          "score": 0.9204662673263798,
+          "explanation": "[3 of 3 runs passed; scores 0.90, 0.90, 0.96] Cosine similarity 0.900 (threshold 0.80). A semantic signal only; it does not prove the answer is correct.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "answer-correctness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Judge score 5/5. The actual answer accurately reflects the expected answer, providing the correct ratio of silver to gold in electrum as described by Pliny.",
+          "metrics": {
+            "judgeScore": 5
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "faithfulness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] All 1 claim(s) are supported by the retrieved context.",
+          "metrics": {
+            "claims": 1,
+            "unsupportedClaims": 0
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "retrieval-quality",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Recall@5 = 1.00. All expected sources retrieved (best rank 1; 5 chunks returned).",
+          "metrics": {
+            "recall@1": 1,
+            "recall@3": 1,
+            "recall@5": 1,
+            "expectedSourceRank": 1
+          },
+          "error": null,
+          "gating": true
+        }
+      ],
+      "failureReason": null,
+      "repeatOutcomes": [
+        "Passed",
+        "Passed",
+        "Passed"
+      ],
+      "flaky": false
+    },
+    {
+      "id": "kite-inventor",
+      "category": "history",
+      "difficulty": "medium",
+      "question": "Who, according to tradition, came up with the kite?",
+      "expectedAnswer": "Tradition says kites were invented by Archytas of Tarentum, four centuries before the Christian era.",
+      "outcome": "Passed",
+      "answer": "According to tradition, kites were invented by Archytas of Tarentum four centuries before the Christian era [chunk:16a76e3b1bde].",
+      "answerStatus": "Answered",
+      "retrievedChunks": [
+        {
+          "rank": 1,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "16a76e3b1bde",
+          "text": "KITE-FLYING, the art of sending up into the air, by means of the wind, light frames of varying shapes covered with paper or cloth (called kites, after the bird--in German _Drache_, dragon), which are attached to long cords or wires held in the hand or wound on a drum. When made in the common diamond form, or triangular with a semicircular head, kites usually have a pendulous tail appended for balancing purposes. The tradition is that kites were invented by Archytas of Tarentum four centuries before the Christian era, but they have been in use among Asiatic peoples and savage tribes like the Maoris of New Zealand from time immemorial. Kite-flying has always been a national pastime of the Koreans, Chinese, Japanese, Tonkinese, Annamese, Malays and East Indians. It is less popular among the peoples of Europe. The origin of the sport, although obscure, is usually ascribed to religion. With the Maoris it still retains a distinctly religious character, and the ascent of the kite is accompanied by a chant called the kite-song. The Koreans attribute its origin to a general, who, hundreds of years ago, inspirited his troops by sending up a kite with a lantern attached, which was mistaken by his army for a new star and a token of divine succour. Another Korean general is said to have been the first to put the kite to mechanical uses by employing one to span a stream with a cord, which was then fastened to a cable and formed the nucleus of a bridge.",
+          "score": 0.7416809499263763
+        },
+        {
+          "rank": 2,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "32bfa1cfef65",
+          "text": "succour. Another Korean general is said to have been the first to put the kite to mechanical uses by employing one to span a stream with a cord, which was then fastened to a cable and formed the nucleus of a bridge.\n\nIn Korea, Japan and China, and indeed throughout Eastern Asia, even the tradespeople may be seen indulging in kite-flying while waiting for customers. Chinese and Japanese kites are of many shapes, such as birds, dragons, beasts and fishes. They vary in size, but are often as much as 7 ft. in height or breadth, and are constructed of bamboo strips covered with rice paper or very thin silk. In China the ninth day of the ninth month is \u0022Kites\u0027 Day,\u0022 when men and boys of all classes betake themselves to neighbouring eminences and fly their kites. Kite-fighting is a feature of the pastime in Eastern Asia. The cord near the kite is usually stiffened with a mixture of glue and crushed glass or porcelain. The kite-flyer manoeuvres to get his kite to windward of that of his adversary, then allows his cord to drift against his enemy\u0027s, and by a sudden jerk to cut it through and bring its kite to grief. The Malays possess a large variety of kites, mostly without tails. The Sultan of Johor sent to the Columbian Exposition at Chicago in 1893 a collection of fifteen different kinds. Asiatic musical kites bear one or more perforated reeds or bamboos which emit a plaintive sound that can be heard for great distances. The ignorant, believing that these kites frighten away evil spirits, often keep them flying all night over their houses.",
+          "score": 0.6624562740325928
+        },
+        {
+          "rank": 3,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "c6bc156d2a8f",
+          "text": "one or more perforated reeds or bamboos which emit a plaintive sound that can be heard for great distances. The ignorant, believing that these kites frighten away evil spirits, often keep them flying all night over their houses.\n\nThere are various metaphorical uses of the term \u0022kite-flying,\u0022 such as in commercial slang, when \u0022flying a kite\u0022 means raising money on credit (cf. \u0022raising the wind\u0022), or in political slang for seeing \u0022how the wind blows.\u0022 And \u0022flying-kites,\u0022 in nautical language, are the topmost sails.\n\nKite-flying for scientific purposes began in the middle of the 18th century. In 1752 Benjamin Franklin made his memorable kite experiment, by which he attracted electricity from the air and demonstrated the electrical nature of lightning. A more systematic use of kites for scientific purposes may, however, be said to date from the experiments made in the last quarter of the 19th century.     (E. B.)",
+          "score": 0.6245350241661072
+        },
+        {
+          "rank": 4,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "d6b80db215b4",
+          "text": "the air and demonstrated the electrical nature of lightning. A more systematic use of kites for scientific purposes may, however, be said to date from the experiments made in the last quarter of the 19th century. (E. B.)\n\n_Meteorological Use._--Many European and American meteorological services employ kites regularly, and obtain information not only of the temperature, but also of the humidity and velocity of the air above. The kites used are mostly modifications of the so-called box-kites, invented by L. Hargrave. Roughly these kites may be said to resemble an ordinary box with the two ends removed, and also the middle part of each of the four sides. The original Hargrave kite, the form generally used, has a rectangular section; in Russia a semicircular section with the curved part facing the wind is most in favour; in England the diamond-shaped section is preferred for meteorological purposes owing to its simplicity of construction. Stability depends on a multitude of small details of construction, and long practice and experience are required to make a really good kite. The sizes most in use have from 30 to 80 sq. ft. of sail area. There is no difficulty about raising a kite to a vertical height of one or even two miles on suitable days, but heights exceeding three miles are seldom reached. On the 29th of November 1905 at Lindenberg, the Prussian Aeronautical Observatory, the upper one of a train of six kites attained an altitude of just four miles. The total lifting surface of these six kites was nearly 300 sq. ft., and the length of wire a little over nine miles.",
+          "score": 0.5864557921886444
+        },
+        {
+          "rank": 5,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "a2df7308326c",
+          "text": "fire or from trees, \u0026c., and are easier to mend; (4) they can be brought into use more quickly; (5) they are very much cheaper, both in construction and in maintenance, not requiring any costly gas.\n\nCaptain B. F. S. Baden-Powell, of the Scots Guards, in June 1894 constructed, at Pirbright Camp, a huge kite 36 ft. high, with which he successfully lifted a man on different occasions. He afterwards improved the contrivance, using five or six smaller kites attached together in preference to one large one. With this arrangement he frequently ascended as high as 100 ft. The kites were hexagonal, being 12 ft. high and 12 ft. across. The apparatus, which could be packed in a few minutes into a simple roll, weighed in all about 1 cwt. This appliance was proved to be capable of raising a man even during a dead calm, the retaining line being fixed to a wagon and towed along. Lieut. H. D. Wise made some trials in America in 1897 with some large kites of the Hargrave pattern (Hargrave having previously himself ascended in Australia), and succeeded in lifting a man 40 ft. above the ground. In the Russian army a military kite apparatus has also been tried, and was in evidence at the manoeuvres in 1898. Experiments have also been carried out by most of the European powers.     (B. F. S. B.-P.)",
+          "score": 0.577243983745575
+        }
+      ],
+      "latencyMs": 1254.6336666666666,
+      "attempts": 3,
+      "durationMs": 7000.543300000001,
+      "evaluatorResults": [
+        {
+          "evaluator": "exact-match",
+          "status": "Failed",
+          "score": 0,
+          "explanation": "[0 of 3 runs passed; scores 0.00, 0.00, 0.00] Answer differs from the expected answer after normalization.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "cosine-similarity",
+          "status": "Passed",
+          "score": 0.9692828870130246,
+          "explanation": "[3 of 3 runs passed; scores 0.97, 0.97, 0.97] Cosine similarity 0.969 (threshold 0.80). A semantic signal only; it does not prove the answer is correct.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "answer-correctness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Judge score 5/5. The actual answer correctly states that kites were invented by Archytas of Tarentum four centuries before the Christian era, matching the expected answer perfectly.",
+          "metrics": {
+            "judgeScore": 5
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "faithfulness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] All 1 claim(s) are supported by the retrieved context.",
+          "metrics": {
+            "claims": 1,
+            "unsupportedClaims": 0
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "retrieval-quality",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Recall@5 = 1.00. All expected sources retrieved (best rank 1; 5 chunks returned).",
+          "metrics": {
+            "recall@1": 1,
+            "recall@3": 1,
+            "recall@5": 1,
+            "expectedSourceRank": 1
+          },
+          "error": null,
+          "gating": true
+        }
+      ],
+      "failureReason": null,
+      "repeatOutcomes": [
+        "Passed",
+        "Passed",
+        "Passed"
+      ],
+      "flaky": false
+    },
+    {
+      "id": "franklin-kite-year",
+      "category": "science",
+      "difficulty": "medium",
+      "question": "In what year did Benjamin Franklin fly his kite to show that lightning is electrical?",
+      "expectedAnswer": "Franklin made his kite experiment in 1752, demonstrating the electrical nature of lightning.",
+      "outcome": "Passed",
+      "answer": "Benjamin Franklin made his memorable kite experiment in 1752, by which he attracted electricity from the air and demonstrated the electrical nature of lightning.",
+      "answerStatus": "Answered",
+      "retrievedChunks": [
+        {
+          "rank": 1,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "c6bc156d2a8f",
+          "text": "one or more perforated reeds or bamboos which emit a plaintive sound that can be heard for great distances. The ignorant, believing that these kites frighten away evil spirits, often keep them flying all night over their houses.\n\nThere are various metaphorical uses of the term \u0022kite-flying,\u0022 such as in commercial slang, when \u0022flying a kite\u0022 means raising money on credit (cf. \u0022raising the wind\u0022), or in political slang for seeing \u0022how the wind blows.\u0022 And \u0022flying-kites,\u0022 in nautical language, are the topmost sails.\n\nKite-flying for scientific purposes began in the middle of the 18th century. In 1752 Benjamin Franklin made his memorable kite experiment, by which he attracted electricity from the air and demonstrated the electrical nature of lightning. A more systematic use of kites for scientific purposes may, however, be said to date from the experiments made in the last quarter of the 19th century.     (E. B.)",
+          "score": 0.6029869914054871
+        },
+        {
+          "rank": 2,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "d6b80db215b4",
+          "text": "the air and demonstrated the electrical nature of lightning. A more systematic use of kites for scientific purposes may, however, be said to date from the experiments made in the last quarter of the 19th century. (E. B.)\n\n_Meteorological Use._--Many European and American meteorological services employ kites regularly, and obtain information not only of the temperature, but also of the humidity and velocity of the air above. The kites used are mostly modifications of the so-called box-kites, invented by L. Hargrave. Roughly these kites may be said to resemble an ordinary box with the two ends removed, and also the middle part of each of the four sides. The original Hargrave kite, the form generally used, has a rectangular section; in Russia a semicircular section with the curved part facing the wind is most in favour; in England the diamond-shaped section is preferred for meteorological purposes owing to its simplicity of construction. Stability depends on a multitude of small details of construction, and long practice and experience are required to make a really good kite. The sizes most in use have from 30 to 80 sq. ft. of sail area. There is no difficulty about raising a kite to a vertical height of one or even two miles on suitable days, but heights exceeding three miles are seldom reached. On the 29th of November 1905 at Lindenberg, the Prussian Aeronautical Observatory, the upper one of a train of six kites attained an altitude of just four miles. The total lifting surface of these six kites was nearly 300 sq. ft., and the length of wire a little over nine miles.",
+          "score": 0.6009136438369751
+        },
+        {
+          "rank": 3,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "16a76e3b1bde",
+          "text": "KITE-FLYING, the art of sending up into the air, by means of the wind, light frames of varying shapes covered with paper or cloth (called kites, after the bird--in German _Drache_, dragon), which are attached to long cords or wires held in the hand or wound on a drum. When made in the common diamond form, or triangular with a semicircular head, kites usually have a pendulous tail appended for balancing purposes. The tradition is that kites were invented by Archytas of Tarentum four centuries before the Christian era, but they have been in use among Asiatic peoples and savage tribes like the Maoris of New Zealand from time immemorial. Kite-flying has always been a national pastime of the Koreans, Chinese, Japanese, Tonkinese, Annamese, Malays and East Indians. It is less popular among the peoples of Europe. The origin of the sport, although obscure, is usually ascribed to religion. With the Maoris it still retains a distinctly religious character, and the ascent of the kite is accompanied by a chant called the kite-song. The Koreans attribute its origin to a general, who, hundreds of years ago, inspirited his troops by sending up a kite with a lantern attached, which was mistaken by his army for a new star and a token of divine succour. Another Korean general is said to have been the first to put the kite to mechanical uses by employing one to span a stream with a cord, which was then fastened to a cable and formed the nucleus of a bridge.",
+          "score": 0.49842369556427
+        },
+        {
+          "rank": 4,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "a2df7308326c",
+          "text": "fire or from trees, \u0026c., and are easier to mend; (4) they can be brought into use more quickly; (5) they are very much cheaper, both in construction and in maintenance, not requiring any costly gas.\n\nCaptain B. F. S. Baden-Powell, of the Scots Guards, in June 1894 constructed, at Pirbright Camp, a huge kite 36 ft. high, with which he successfully lifted a man on different occasions. He afterwards improved the contrivance, using five or six smaller kites attached together in preference to one large one. With this arrangement he frequently ascended as high as 100 ft. The kites were hexagonal, being 12 ft. high and 12 ft. across. The apparatus, which could be packed in a few minutes into a simple roll, weighed in all about 1 cwt. This appliance was proved to be capable of raising a man even during a dead calm, the retaining line being fixed to a wagon and towed along. Lieut. H. D. Wise made some trials in America in 1897 with some large kites of the Hargrave pattern (Hargrave having previously himself ascended in Australia), and succeeded in lifting a man 40 ft. above the ground. In the Russian army a military kite apparatus has also been tried, and was in evidence at the manoeuvres in 1898. Experiments have also been carried out by most of the European powers.     (B. F. S. B.-P.)",
+          "score": 0.4777047634124756
+        },
+        {
+          "rank": 5,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "32bfa1cfef65",
+          "text": "succour. Another Korean general is said to have been the first to put the kite to mechanical uses by employing one to span a stream with a cord, which was then fastened to a cable and formed the nucleus of a bridge.\n\nIn Korea, Japan and China, and indeed throughout Eastern Asia, even the tradespeople may be seen indulging in kite-flying while waiting for customers. Chinese and Japanese kites are of many shapes, such as birds, dragons, beasts and fishes. They vary in size, but are often as much as 7 ft. in height or breadth, and are constructed of bamboo strips covered with rice paper or very thin silk. In China the ninth day of the ninth month is \u0022Kites\u0027 Day,\u0022 when men and boys of all classes betake themselves to neighbouring eminences and fly their kites. Kite-fighting is a feature of the pastime in Eastern Asia. The cord near the kite is usually stiffened with a mixture of glue and crushed glass or porcelain. The kite-flyer manoeuvres to get his kite to windward of that of his adversary, then allows his cord to drift against his enemy\u0027s, and by a sudden jerk to cut it through and bring its kite to grief. The Malays possess a large variety of kites, mostly without tails. The Sultan of Johor sent to the Columbian Exposition at Chicago in 1893 a collection of fifteen different kinds. Asiatic musical kites bear one or more perforated reeds or bamboos which emit a plaintive sound that can be heard for great distances. The ignorant, believing that these kites frighten away evil spirits, often keep them flying all night over their houses.",
+          "score": 0.46703922748565674
+        }
+      ],
+      "latencyMs": 1074.1729666666668,
+      "attempts": 3,
+      "durationMs": 7618.6528,
+      "evaluatorResults": [
+        {
+          "evaluator": "exact-match",
+          "status": "Failed",
+          "score": 0,
+          "explanation": "[0 of 3 runs passed; scores 0.00, 0.00, 0.00] Answer differs from the expected answer after normalization.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "cosine-similarity",
+          "status": "Passed",
+          "score": 0.9239388675557866,
+          "explanation": "[3 of 3 runs passed; scores 0.93, 0.93, 0.91] Cosine similarity 0.928 (threshold 0.80). A semantic signal only; it does not prove the answer is correct.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "answer-correctness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Judge score 5/5. The actual answer correctly states the year of Franklin\u0027s kite experiment as 1752 and accurately describes its purpose, matching the expected answer.",
+          "metrics": {
+            "judgeScore": 5
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "faithfulness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] All 2 claim(s) are supported by the retrieved context.",
+          "metrics": {
+            "claims": 2,
+            "unsupportedClaims": 0
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "retrieval-quality",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Recall@5 = 1.00. All expected sources retrieved (best rank 1; 5 chunks returned).",
+          "metrics": {
+            "recall@1": 1,
+            "recall@3": 1,
+            "recall@5": 1,
+            "expectedSourceRank": 1
+          },
+          "error": null,
+          "gating": true
+        }
+      ],
+      "failureReason": null,
+      "repeatOutcomes": [
+        "Passed",
+        "Passed",
+        "Passed"
+      ],
+      "flaky": false
+    },
+    {
+      "id": "bassoon-tube-length",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "How long is a bassoon\u0027s tube, and how does the instrument stay a manageable size?",
+      "expectedAnswer": "The bassoon\u0027s wooden tube is about 8 ft. long (93 in.); it is doubled back upon itself, which reduces the height of the instrument to about 4 ft.",
+      "outcome": "Passed",
+      "answer": "The bassoon\u0027s tube is about 8 ft. long (93 in.), but it is doubled back upon itself, reducing the height of the instrument to about 4 ft. This is achieved by having a shorter joint that extends to about two-thirds of the length of the longer joint.",
+      "answerStatus": "Answered",
+      "retrievedChunks": [
+        {
+          "rank": 1,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "02f3c3c19a1c",
+          "text": "to be doubled back upon itself; its direct ancestor, the bass pommer, 6 ft. in length, was quite straight. The English and French names refer to the pitch of the instrument as the bass of the wood-wind.\n\nThe bassoon is composed of five pieces, which, when fitted together, form a wooden tube about 8 ft. long (93 in.) with a conical bore tapering from a diameter of 1-3/4 in., at the bell, to 3/16 in. at the reed. The tube is doubled back upon itself, the shorter joint extending to about two-thirds of the length of the longer, whereby the height of the instrument is reduced to about 4 ft. The holes are brought into a convenient position for the fingers by the device of boring them obliquely through the thickness of the wood. The five pieces are:--(1) the bell; (2) the long joint, forming the upper part of the instrument when played, although its notes are the lowest in pitch; (3) the wing overlapping the long joint and having a projecting flap through which are bored three holes; (4) the butt or lower end of the instrument (when played) containing the double bore necessitated by the abrupt bend of the tube upon itself. Both bores are pierced in one block of wood, the prolongation of the double tube being usually stopped by a flat oval pad of cork in the older models, whereas the modern instruments have instead a U-shaped tube; (5) the crook, a narrow curved metal tube about 12 in. long, to which is attached the double reed forming the mouthpiece.",
+          "score": 0.6680504083633423
+        },
+        {
+          "rank": 2,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "fccfc610a4eb",
+          "text": "in the older models, whereas the modern instruments have instead a U-shaped tube; (5) the crook, a narrow curved metal tube about 12 in. long, to which is attached the double reed forming the mouthpiece.\n\nThe performer holds the instrument in a diagonal position; the lower part of the tube (the butt joint) played by the right hand resting against his right thigh, and the little bell, turned upwards, pointing over his left shoulder; a strap round the neck affords additional support. The notes are produced by means of seven holes and 16, 17, or 19 keys. The mechanism and fingering are very intricate. Theoretically the whole construction of the bassoon is imperfect and arbitrary, important acoustic principles being disregarded, but these mechanical defects only enhance its value as an artistic musical instrument. The player is obliged to rely very much on his ear in order to obtain a correct intonation, and next to the strings no instrument gives greater scope to the artist.",
+          "score": 0.6254950761795044
+        },
+        {
+          "rank": 3,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "6a7ed22a6a63",
+          "text": "hole should theoretically occupy. This important principle was well understood by the Romans, and perhaps even by the ancient Greeks, as is proved by existing specimens of the aulos (_q.v._) and by certain passages from the classics.[2]\n\nAnother curious acoustic phenomenon bears upon the construction of wind instruments, and especially upon the bassoon. When the diameter of the lateral opening or bell is smaller than that of the bore, the portion of the tube below the hole, which should theoretically be as though non-existent, asserts itself, lowering the pitch of the note produced at the hole and damping the tone; this is peculiarly noticeable in the A of the bassoon [Notation: A2.] whose hole is much too high and too small in diameter.[3] To cite an example of the scope of Carl Almenraeder\u0027s improvements in the bassoon, he readjusted the position of the A hole, stopped by the third finger of the right hand, boring lower down the tube, not one large hole, but two of medium diameter, covered by an open key to be closed by the same finger from the accustomed position; one of these A holes communicates with the narrower bore in the butt joint, and the other with the wider bore. The effect is a perfectly clear, full and accurate tone. Almenraeder\u0027s other alterations were made on the same principle, and produced an instrument more perfect mechanically and theoretically than Savary\u0027s, but lacking some of the characteristics of the bassoon. In Germany Almenraeder\u0027s improvements[4] have been generally adopted and his model with 16 keys is followed by most makers, and notably by Heckel of Biebrich.[5]",
+          "score": 0.5932048261165619
+        },
+        {
+          "rank": 4,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "6cf721365f1b",
+          "text": "as stated above, by means of keys in the long joint and bell; the next eight notes (holes and keys) each produce two sounds--the fundamental tone, and, by increased pressure of the breath, its harmonic octave.\n\nThe remaining notes are obtained by cross fingering and by overblowing the notes of the fundamental scale a twelfth as far as Ab [Notation: A4b.] which forms the normal compass. From A to Eb the _vox humana_ notes are produced by the help of small harmonic holes opened by means of keys at the top of the wind joint; exceptional players obtain, without additional keys, two or more higher harmonic notes, which, however, are only used by _virtuosi_. This then forms the intricate scheme of fingering for the bassoon, and in order to appreciate the efforts of such instrument makers as Carl Almenraeder in Germany, Triebert and Jancourt in France, Sax in Belgium, Cornelius Ward and Morton in England, to introduce improvements based upon acoustic principles, it is necessary to understand what these general principles are, and why they have been disregarded in the bassoon. In all tubes the note given by the vibrating air column is influenced directly by the length of the tube, but very little, if at all, by the diameter of the bore. The pitch, however, is greatly affected by the diameter of the opening, whether lateral or at the bell, through which the vibrating column of air is again brought into communication with the outer air. The tube only sounds the normal note in proportion to its length, when the diameter of the lateral opening is equal to the internal diameter of the tube at the opening.",
+          "score": 0.5887325406074524
+        },
+        {
+          "rank": 5,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "e25c4a29994a",
+          "text": "register, more especially, the tone is somewhat hollow and wanting in power although mellower than that of the bassoon. In the lowest octave the instrument speaks slowly and is chiefly used for sustained bass or melody notes; rapid passages are impossible.\n\nThe modern orchestral model may be fitted with almost every kind of key-mechanism, including the Boehm, and the degree of perfection and ingenuity attained has removed the all but insuperable difficulties which stood in the way of the original inventors who, not understanding key-work, made many futile attempts to bridge the necessarily great distance between the finger-holes by making the bore serpentine, boring the holes obliquely, \u0026c.\n\nThe low pitch of the bass clarinet (8 ft. tone) contrasted with the moderate length of the instrument--whose bore measures only some 42 to 43 inches from mouthpiece to bell, whereas that of the bassoon, an instrument of the same pitch, is twice that length--is a puzzle to many. An explanation of the fact is to be found in the peculiar acoustic properties of the cylindrical tube played by means of a reed mouthpiece characterizing the clarinet family, which acts as a closed pipe speaking an octave lower than an open pipe of the same length, and overblowing a twelfth instead of an octave. This is more fully explained in the articles CLARINET and AULOS.\n\nThe construction of the bass clarinet demands the greatest care. The bore should theoretically be strictly cylindrical throughout its length from mouthpiece to bell joint; the slightest deviation from mathematical accuracy, such as an undue widening of the bell from the point where it joins the body to the mouth of the bell, would tend to muffle the lower notes of the instrument and to destroy correct intonation.",
+          "score": 0.5748337507247925
+        }
+      ],
+      "latencyMs": 1369.4183,
+      "attempts": 3,
+      "durationMs": 10339.5038,
+      "evaluatorResults": [
+        {
+          "evaluator": "exact-match",
+          "status": "Failed",
+          "score": 0,
+          "explanation": "[0 of 3 runs passed; scores 0.00, 0.00, 0.00] Answer differs from the expected answer after normalization.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "cosine-similarity",
+          "status": "Passed",
+          "score": 0.9605950752519595,
+          "explanation": "[3 of 3 runs passed; scores 0.95, 0.97, 0.95] Cosine similarity 0.954 (threshold 0.80). A semantic signal only; it does not prove the answer is correct.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "answer-correctness",
+          "status": "Passed",
+          "score": 0.8333333333333334,
+          "explanation": "[3 of 3 runs passed; scores 0.75, 1.00, 0.75] Judge score 4/5. The actual answer is correct and complete regarding the length of the bassoon\u0027s tube and how it stays manageable in size, but it includes an unnecessary detail about the shorter joint that does not contradict the expected answer.",
+          "metrics": {
+            "judgeScore": 4.333333333333333
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "faithfulness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] All 3 claim(s) are supported by the retrieved context.",
+          "metrics": {
+            "claims": 2.6666666666666665,
+            "unsupportedClaims": 0
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "retrieval-quality",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Recall@5 = 1.00. All expected sources retrieved (best rank 1; 5 chunks returned).",
+          "metrics": {
+            "recall@1": 1,
+            "recall@3": 1,
+            "recall@5": 1,
+            "expectedSourceRank": 1
+          },
+          "error": null,
+          "gating": true
+        }
+      ],
+      "failureReason": null,
+      "repeatOutcomes": [
+        "Passed",
+        "Passed",
+        "Passed"
+      ],
+      "flaky": false
+    },
+    {
+      "id": "kraken-pontoppidan",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "Which bishop described the kraken sea monster in 1752?",
+      "expectedAnswer": "The Norwegian bishop Pontoppidan described the kraken in 1752, with a back about a mile and a half round.",
+      "outcome": "Passed",
+      "answer": "The kraken sea monster was described in 1752 by the Norwegian bishop Pontoppidan.",
+      "answerStatus": "Answered",
+      "retrievedChunks": [
+        {
+          "rank": 1,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "5cfb4b88176c",
+          "text": "KRAKEN, in Norwegian folk-lore, a sea-monster, believed to haunt the coasts of Norway. It was described in 1752 by the Norwegian bishop Pontoppidan as having a back about a mile and a half round and a body which showed above the sea like an island, and its arms were long enough to enclose the largest ship. The further assertion that the kraken darkened the water around it by an excretion suggests that the myth was based on the appearance of some gigantic cuttle-fish.\n\nSee J. Gibson, _Monsters of the Sea_ (1887); A. S. Packard, \u0022Colossal Cuttle-fishes,\u0022 _American Naturalist_ (Salem, 1873), vol. vii.; A. E. Verrill, \u0022The Colossal Cephalopods of the Western Atlantic,\u0022 in _American Naturalist_ (Salem, 1875), vol. ix.; and \u0022Gigantic Squids,\u0022 in _Trans. of Connecticut Academy_ (1879), vol. v.",
+          "score": 0.6751596331596375
+        },
+        {
+          "rank": 2,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "02a131b283d6",
+          "text": "m.) and in West and South Australia (from 1300 to 2250 m.). On no other occasion have sound-waves ever been perceived at anything like the extreme distances to which the detonations of Krakatoa reached.\n\nNot less manifest and far more serious were the effects of the successive explosions of the volcano upon the waters of the ocean. A succession of waves was generated which appear to have been of two kinds, long waves with periods of more than an hour, and shorter but higher waves, with irregular and much briefer intervals. The greatest disturbance, probably resulting from a combination of both kinds of waves, reached a height of about 50 ft. The destruction caused by the rush of such a body of sea-water along the coasts and low islands was enormous. All vessels lying in harbour or near the shore were stranded, the towns, villages and settlements close to the sea were either at once, or by successive inundations, entirely destroyed, and more than 36,000 human beings perished. The sea-waves travelled to vast distances from the centre of propagation. The long wave reached Cape Horn (7818 geographical miles) and possibly the English Channel (11,040 m.). The shorter waves reached Ceylon and perhaps Mauritius (2900 m.).\n\nSee R. D. M. Verbeek, _Krakatau_ (Batavia, 1886); \u0022The Eruption of Krakatoa and Subsequent Phenomena,\u0022 _Report of the Krakatoa Committee of the Royal Society_ (London, 1888).",
+          "score": 0.41155868768692017
+        },
+        {
+          "rank": 3,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "574becc73962",
+          "text": "BARNACLE, a name applied to Crustacea of the division _Cirripedia_ or _Thyrostraca_. Originally, the name was given to the stalked barnacles (_Lepadidae_ of C. Darwin), which attach themselves in great numbers to drift-wood and other objects floating in the sea and are one of the chief agents in the fouling of ships\u0027 bottoms during long voyages. The sessile barnacles (_Balanidae_ of Darwin) or \u0022acorn-shells\u0022 are found in myriads, encrusting the rocks between tide-marks on all coasts. One of the most extraordinary and persistent myths of medieval natural history, dating back to the 12th century at least, was the cause of transferring to these organisms the name of the barnack or bernacle goose (_Bernicla branta_). This bird is a winter visitor to Britain, and its Arctic nesting-places being then unknown, it was fabled to originate within the shell-like fruit of a tree growing by the sea-shore. In some variants of the story this shell is said to grow as a kind of mushroom on rotting timber in the sea, and is obviously one of the barnacles of the genus _Lepas_. Even after the scientific study of zoology had replaced the fabulous tales of medieval writers, it was a long time before the true affinities of the barnacles were appreciated, and they were at first classed with the Mollusca, some of which they closely resemble in external appearance.",
+          "score": 0.41032737493515015
+        },
+        {
+          "rank": 4,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "e77f3e822eb3",
+          "text": "a protest against the growing tendency of the last years of the 1st century to substitute formal sacraments for the free afflatus of the spirit, and to \u0022crib, cabin and confine\u0022 the gift of prophecy.\n\nThe passage where re-birth is best put forward in connexion with baptism is Luke iii. 22, where ancient texts, including the _Gospel of the Hebrews_, read, \u0022Thou art my beloved Son, this day have I begotten Thee.\u0022 These words were taken in the sense that Jesus was then re-born of the Spirit an adoptive Son of God and Messiah; and with this reading is bound up the entire adoptionist school of Christology. It apparently underlies the symbolizing of Christ as a fish in the art of the catacombs, and in the literature of the 2nd century. Tertullian prefaces with this idea his work on baptism. _Nos pisciculi secundum_ [Greek: ICHTHUN] _nostrum Jesum Christum in aqua nascimur_. \u0022We little fishes, after the example of our _Fish_ Jesus Christ, are _born_ in the water.\u0022 So about the year 440 the Gaulish poet Orientius wrote of Christ; _Piscis natus aquis, auctor baptismatis ipse est_. \u0022A fish born of the waters is himself originator of baptism.\u0022",
+          "score": 0.40438687801361084
+        },
+        {
+          "rank": 5,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "6de7b37cee68",
+          "text": "the fabric of the cathedral of Aberdeen owes much to his care. Early in 1488 the bishop was made lord high chancellor, but on the king\u0027s death in the following June he vacated this office, and retired to Aberdeen.\n\nAs a diplomatist of repute, however, his services were quickly required by the new king, James IV., in whose interests he visited the kings of England and France, and the German king, Maximilian I. Having been made keeper of the privy seal in 1492, and having arranged a dispute between the Scotch and the Dutch, the bishop\u0027s concluding years were mainly spent in the foundation of the university of Aberdeen. The papal bull for this purpose was obtained in 1494, and the royal charter which made old Aberdeen the seat of a university is dated 1498. A small endowment was provided by the king, and the university, modelled on that of Paris and intended principally to be a school of law, soon became the most famous and popular of the Scots seats of learning, a result which was largely due to the wide experience and ripe wisdom of Elphinstone and of his friend, Hector Boece, the first rector. The building of the college of the Holy Virgin in Nativity, now King\u0027s College, was completed in 1506, and the bishop also rebuilt the choir of his cathedral, and built a bridge over the Dee. Continuing to participate in public affairs he opposed the policy of hostility towards England which led to the disaster at Flodden in September 1513, and died in Edinburgh on the 25th of October 1514. Elphinstone was partly responsible for the introduction of printing into Scotland, and for the production of the _Breviarium Aberdonense_.",
+          "score": 0.4026619791984558
+        }
+      ],
+      "latencyMs": 1061.2985333333334,
+      "attempts": 3,
+      "durationMs": 6881.741,
+      "evaluatorResults": [
+        {
+          "evaluator": "exact-match",
+          "status": "Failed",
+          "score": 0,
+          "explanation": "[0 of 3 runs passed; scores 0.00, 0.00, 0.00] Answer differs from the expected answer after normalization.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "cosine-similarity",
+          "status": "Passed",
+          "score": 0.8453169807987342,
+          "explanation": "[3 of 3 runs passed; scores 0.85, 0.85, 0.85] Cosine similarity 0.845 (threshold 0.80). A semantic signal only; it does not prove the answer is correct.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "answer-correctness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Judge score 5/5. The actual answer correctly identifies the Norwegian bishop Pontoppidan as the one who described the kraken in 1752, matching the expected answer.",
+          "metrics": {
+            "judgeScore": 5
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "faithfulness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] All 1 claim(s) are supported by the retrieved context.",
+          "metrics": {
+            "claims": 1,
+            "unsupportedClaims": 0
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "retrieval-quality",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Recall@5 = 1.00. All expected sources retrieved (best rank 1; 5 chunks returned).",
+          "metrics": {
+            "recall@1": 1,
+            "recall@3": 1,
+            "recall@5": 1,
+            "expectedSourceRank": 1
+          },
+          "error": null,
+          "gating": true
+        }
+      ],
+      "failureReason": null,
+      "repeatOutcomes": [
+        "Passed",
+        "Passed",
+        "Passed"
+      ],
+      "flaky": false
+    },
+    {
+      "id": "marmont-essonne-troops",
+      "category": "history",
+      "difficulty": "medium",
+      "question": "How many men did Marshal Marmont command at the camp of Essonne in 1814?",
+      "expectedAnswer": "Marmont had 20,000 men at the commanding position of Essonne after the last battle before Paris in 1814.",
+      "outcome": "Passed",
+      "answer": "Marshal Marmont commanded 20,000 men at the camp of Essonne in 1814.",
+      "answerStatus": "Answered",
+      "retrievedChunks": [
+        {
+          "rank": 1,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "c9a93cba295a",
+          "text": "great defensive campaign of 1814 until the last battle before Paris, from which he drew back his forces to the commanding position of Essonne. Here he had 20,000 men in hand, and was the pivot of all thoughts.\n\nNapoleon said of this camp of Essonne, \u0022C\u0027est l\u00E0 que viendront s\u0027addresser toutes les intrigues, toutes les trahisons; aussi y ai-je plac\u00E9 Marmont, mon enfant \u00E9lev\u00E9 sous ma tente.\u0022 Marmont then took upon himself a political r\u00F4le which has, no doubt justly, been stigmatized as ungrateful and treasonable. A secret convention was concluded, and Marmont\u0027s corps was surrounded by the enemy. Napoleon, who still hoped to retain the crown for his infant son, was prostrated, and said with a sadness deeper than violent words, \u0022Marmont me porte le dernier coup.\u0022",
+          "score": 0.6960952281951904
+        },
+        {
+          "rank": 2,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "732f86712874",
+          "text": "who were made marshals. In 1805 he received the command of a corps, with which he did good service at Ulm. He was then directed to take possession of Dalmatia with his army, and occupied Ragusa.\n\nFor the next five years he was military and civil governor of Dalmatia, and traces of his beneficent r\u00E9gime still survive both in great public works and in the memories of the people. In 1808 he was made duke of Ragusa, and in 1809, being summoned by Napoleon to take part in the Austrian War, he marched to Vienna and bore a share in the closing operations of the campaign. Napoleon now made him a marshal and governor-general of all the Illyrian provinces of the empire. In July 1810 Marmont was hastily summoned to succeed Mass\u00E9na in the command of the French army in the north of Spain. The skill with which he manoeuvred his army during the year he commanded it has been always acknowledged. His relief of Ciudad Rodrigo in the autumn of 1811 in spite of the presence of the English army was a great feat, and in the manoeuvring which preceded the battle of Salamanca he had the best of it. But Wellington more than retrieved his position in the battle (see SALAMANCA), and inflicted a severe defeat on the French, Marmont himself being gravely wounded in the right arm and side. He retired to France to recover, and was still hardly cured when in April 1813 Napoleon, who soon forgot his fleeting resentment for the defeat, gave him the command of a corps. With it he served at the battles of L\u00FCtzen, Bautzen and Dresden, and throughout the great defensive campaign of 1814 until the last battle before Paris, from which he drew back his forces to the commanding position of Essonne. Here he had 20,000 men in hand, and was the pivot of all thoughts.",
+          "score": 0.6397565305233002
+        },
+        {
+          "rank": 3,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "367899319acb",
+          "text": "and Victor. Then, while on the other side Zach was arraying a deep column of troops to pursue along the main road, Napoleon and Desaix, themselves under fire, hastily framed a plan of attack. All arms were combined.\n\nFirst, Marmont with eight of Boudet\u0027s guns and ten others (the rest had been abandoned in the retirement) came into action on the right of the road, replying to the fire of the Austrian guns and checking their advanced infantry; close in rear of the artillery was Desaix\u0027s infantry with the remnants of Lannes\u0027 and Victor\u0027s troops rallying on its right and left; on Lannes\u0027 right, still facing Ott\u0027s column, was Monnier, supported by the Consular Guard of horse and foot; lastly 400 sabres of Kellermann\u0027s cavalry brigade, which had already been engaged several times and had lost heavily, formed up on the right of Desaix. About 5 p.m. Desaix advanced against the head of the Austrian main column formed by Zach. He himself fell in the attack, but the onset of his intact troops drove back the leading Austrians upon their supports, and at the critical moment when the attack of Boudet\u0027s single weak division had almost spent its force, Kellermann with his 400 sabres sallied out of the French line. Marmont had brought up two guns to assist the infantry, and as he fired his last round of case-shot the cavalry raced past him to the front, wheeled inwards against the flank of the great column, and rode through and through it. Zach was taken prisoner with more than 2000 men, and Kellermann, rallying some of his troopers, flung himself upon the astonished Austrian cavalry and with the assistance of the Consular Guard cavalry defeated it. The \u0022will to conquer\u0022 spread along the whole French line, while the surprise of the Austrians suddenly and strangely became mere panic.",
+          "score": 0.6000582873821259
+        },
+        {
+          "rank": 4,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "a3ab03738b25",
+          "text": "corps was surrounded by the enemy. Napoleon, who still hoped to retain the crown for his infant son, was prostrated, and said with a sadness deeper than violent words, \u0022Marmont me porte le dernier coup.\u0022\n\nThis act was never forgiven by Marmont\u0027s countrymen. On the restoration of the Bourbons he was indeed made a peer of France and a major-general of the royal guard, and in 1820 a knight of the Saint Esprit and a grand officer of the order of St Louis; but he was never trusted. He was the major-general of the guard on duty in July 1830, and was ordered to put down with a strong hand any opposition to the ordinances (see FRANCE). Himself opposed to the court policy, he yet tried to do his duty, and only gave up the attempt to suppress the revolution when it became clear that his troops were outmatched. This brought more obloquy upon him, and the duc d\u0027Angoul\u00EAme even ordered him under arrest, saying, \u0022Will you betray us, as you betrayed him?\u0022 Marmont did not betray them; he accompanied the king into exile and forfeited his marshalate thereby. His desire to return to France was never gratified and he wandered in central and eastern Europe, settling finally in Vienna, where he was well received by the Austrian government, and strange to say made tutor to the duke of Reichstadt, the young man who had once for a few weeks been styled Napoleon II. He died at Venice on the 22nd of March 1852.",
+          "score": 0.5810372531414032
+        },
+        {
+          "rank": 5,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "bb9809c74892",
+          "text": "MARMONT, AUGUSTE FR\u00C9D\u00C9RIC LOUIS VIESSE DE, DUKE OF RAGUSA (1774-1852), marshal of France, was born at Ch\u00E2tillon-sur-Seine, on the 20th of July 1774. He was the son of an ex-officer in the army who belonged to the _petite noblesse_ and adopted the principles of the Revolution. His love of soldiering soon showing itself, his father took him to Dijon to learn mathematics prior to entering the artillery, and there he made the acquaintance of Bonaparte, which he renewed after obtaining his commission when he served in Toulon. The acquaintance ripened into intimacy; Marmont became General Bonaparte\u0027s aide-de-camp, remained with him during his disgrace and accompanied him to Italy and Egypt, winning distinction and promotion to general of brigade. In 1799 he returned to Europe with his chief; he was present at the _coup d\u0027\u00E9tat_ of the 18th Brumaire, and organized the artillery for the expedition to Italy, which he commanded with great effect at Marengo. For this he was at once made general of division. In 1801 he became inspector-general of artillery, and in 1804 grand officer of the Legion of Honour, but was greatly disappointed at being omitted from the list of officers who were made marshals. In 1805 he received the command of a corps, with which he did good service at Ulm. He was then directed to take possession of Dalmatia with his army, and occupied Ragusa.",
+          "score": 0.565088540315628
+        }
+      ],
+      "latencyMs": 1125.1334,
+      "attempts": 3,
+      "durationMs": 7598.5891,
+      "evaluatorResults": [
+        {
+          "evaluator": "exact-match",
+          "status": "Failed",
+          "score": 0,
+          "explanation": "[0 of 3 runs passed; scores 0.00, 0.00, 0.00] Answer differs from the expected answer after normalization.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "cosine-similarity",
+          "status": "Passed",
+          "score": 0.8526123949076374,
+          "explanation": "[3 of 3 runs passed; scores 0.85, 0.85, 0.85] Cosine similarity 0.853 (threshold 0.80). A semantic signal only; it does not prove the answer is correct.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "answer-correctness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Judge score 5/5. The actual answer is fully correct and complete, matching the expected answer exactly.",
+          "metrics": {
+            "judgeScore": 5
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "faithfulness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] All 1 claim(s) are supported by the retrieved context.",
+          "metrics": {
+            "claims": 1,
+            "unsupportedClaims": 0
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "retrieval-quality",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Recall@5 = 1.00. All expected sources retrieved (best rank 1; 5 chunks returned).",
+          "metrics": {
+            "recall@1": 1,
+            "recall@3": 1,
+            "recall@5": 1,
+            "expectedSourceRank": 1
+          },
+          "error": null,
+          "gating": true
+        }
+      ],
+      "failureReason": null,
+      "repeatOutcomes": [
+        "Passed",
+        "Passed",
+        "Passed"
+      ],
+      "flaky": false
+    }
+  ],
+  "qualityGates": {
+    "passed": true,
+    "checks": [
+      {
+        "name": "passRate",
+        "kind": "Quality",
+        "comparison": "\u003E=",
+        "actual": 1,
+        "threshold": 0.8,
+        "passed": true
+      },
+      {
+        "name": "answerCorrectness",
+        "kind": "Quality",
+        "comparison": "\u003E=",
+        "actual": 0.9460784313725492,
+        "threshold": 0.7,
+        "passed": true
+      },
+      {
+        "name": "faithfulness",
+        "kind": "Quality",
+        "comparison": "\u003E=",
+        "actual": 0.9901960784313727,
+        "threshold": 0.8,
+        "passed": true
+      },
+      {
+        "name": "recallAt5",
+        "kind": "Quality",
+        "comparison": "\u003E=",
+        "actual": 1,
+        "threshold": 0.8,
+        "passed": true
+      },
+      {
+        "name": "apiErrorRate",
+        "kind": "Reliability",
+        "comparison": "\u003C=",
+        "actual": 0,
+        "threshold": 0,
+        "passed": true
+      },
+      {
+        "name": "evaluatorErrorRate",
+        "kind": "Reliability",
+        "comparison": "\u003C=",
+        "actual": 0,
+        "threshold": 0,
+        "passed": true
+      }
+    ]
+  },
+  "regression": null
+}
