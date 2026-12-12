@@ -1,0 +1,1564 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "25d67876f95948d48e23c506ab6554d7",
+    "startedAt": "2026-12-07T02:42:37.5603732+00:00",
+    "completedAt": "2026-12-07T02:43:01.2454244+00:00",
+    "durationMs": 23684.283,
+    "cancelled": false,
+    "harnessVersion": "1.0.0",
+    "target": "http://host.docker.internal:8080/",
+    "maxParallelism": 4,
+    "evaluators": [
+      "exact-match",
+      "cosine-similarity",
+      "answer-correctness",
+      "faithfulness",
+      "retrieval-quality"
+    ],
+    "settings": {
+      "judgeModel": "OpenAI/gpt-4o-mini",
+      "embeddingModel": "OpenAI/text-embedding-3-small",
+      "promptsFingerprint": "9e5f1648f093",
+      "retrievalK": 5,
+      "repeats": 3,
+      "requestFields": {
+        "mode": "Vector"
+      },
+      "evaluators": {
+        "exact-match": {
+          "gating": false,
+          "threshold": 1
+        },
+        "cosine-similarity": {
+          "gating": false,
+          "threshold": 0.8
+        },
+        "answer-correctness": {
+          "gating": true,
+          "threshold": 0.75
+        },
+        "faithfulness": {
+          "gating": true,
+          "threshold": 0.8
+        },
+        "retrieval-quality": {
+          "gating": true,
+          "threshold": 1
+        }
+      }
+    }
+  },
+  "dataset": {
+    "name": "acme-handbook",
+    "path": "/datasets/acme-handbook.json",
+    "sha256": "1504a0239318523f8f6856fd3c26a55341fbaddb296faee3a72ec70c728a49be",
+    "testCount": 12
+  },
+  "aggregate": {
+    "totalTests": 12,
+    "passed": 12,
+    "failed": 0,
+    "apiErrors": 0,
+    "evaluatorErrors": 0,
+    "passRate": 1,
+    "exactMatchRate": 0.16666666666666666,
+    "averageCosineSimilarity": 0.8447638966070773,
+    "answerCorrectness": 0.9861111111111112,
+    "faithfulness": 0.9722222222222222,
+    "retrievalRelevance": null,
+    "recallAt1": 0.9166666666666666,
+    "recallAt3": 1,
+    "recallAt5": 1,
+    "meanExpectedSourceRank": 1.0833333333333333,
+    "averageLatencyMs": 1146.3271388888888,
+    "p95LatencyMs": 1580.0734666666667,
+    "totalExecutionMs": 23684.283,
+    "refusalRate": 0,
+    "flakyTests": 1
+  },
+  "results": [
+    {
+      "id": "vacation-carryover",
+      "category": "time-off",
+      "difficulty": "easy",
+      "question": "How many unused vacation days can I carry over into the next year?",
+      "expectedAnswer": "Up to 5 unused vacation days carry over into the next calendar year; anything above that expires on January 31.",
+      "outcome": "Passed",
+      "answer": "You can carry over up to 5 unused vacation days into the next calendar year; anything above that expires on January 31.",
+      "answerStatus": "Answered",
+      "retrievedChunks": [
+        {
+          "rank": 1,
+          "documentId": null,
+          "documentName": "acme-handbook.md",
+          "chunkId": "b4b15a646a05",
+          "text": "Full-time employees accrue 1.5 vacation days per month, for 18 days per year. Unused days up to 5 carry over into the next calendar year; anything above that expires on January 31.",
+          "score": 0.49428242444992065
+        },
+        {
+          "rank": 2,
+          "documentId": null,
+          "documentName": "acme-handbook.md",
+          "chunkId": "e0a18e1d9992",
+          "text": "Employees receive 10 paid sick days per year. A doctor\u0027s note is required for absences longer than three consecutive days.",
+          "score": 0.3265557885169983
+        },
+        {
+          "rank": 3,
+          "documentId": null,
+          "documentName": "acme-travel-policy.pdf",
+          "chunkId": "455c58dd99f6",
+          "text": "and the agency negotiates a monthly rate instead. MEALS AND INCIDENTALS. Meals are reimbursed through a flat per diem of $75 per day while traveling, which covers breakfast, lunch, dinner and small incidentals such as coffee and bottled water. Alcohol is never reimbursed. On the first and last day of a trip the per diem is reduced to 75 percent, because the traveler is usually at home for one of the meals. If a client dinner is hosted, the actual cost may be claimed instead of the per diem for that day, provided the attendees are listed on the expense report. GROUND TRANSPORT. Taxis and ride-sharing are reimbursed when public transit is unavailable or unsafe, or when the traveler carries equipment that cannot reasonably be taken on a train. Personal vehicles used for business are reimbursed at $0.67 per mile, and the traveler must record the starting and ending odometer readings. Rental cars should be the smallest class that fits the group, and the company does not reimburse the optional collision waiver because it carries its own corporate insurance. EXPENSE REPORTS. Expense reports must be submitted within 30 days of the end of the trip through the finance portal. Every expense over $25 needs an itemized receipt, and a credit card slip alone is not accepted. Reports submitted after 60 days are returned unpaid and can only be reopened with approval from the finance director. Approved reports are paid in the next bi-weekly payroll run. DEVICE SECURITY. Every company laptop and phone is encrypted and managed by the IT department. Employees must keep the operating system and security tools up to date and must install updates within 7 days of release. Company devices must never be left unattended in vehicles, checked luggage or hotel rooms, and they should not be connected to public wi-fi networks unless the company VPN is active. Customer data may only be stored on company-managed encrypted drives, and personal USB drives are prohibited on company devices.",
+          "score": 0.22897487878799438
+        },
+        {
+          "rank": 4,
+          "documentId": null,
+          "documentName": "acme-travel-policy.pdf",
+          "chunkId": "64688b7db1d5",
+          "text": "ACME CORP TRAVEL AND DEVICE SECURITY POLICY Version 4.2. This policy applies to every employee and contractor of Acme Corp who travels on company business or uses a company-issued device. It replaces all earlier travel and device guidance. Questions about the policy should be sent to the People Operations team, and exceptions can only be granted in writing by the Chief Operating Officer. TRAVEL APPROVAL. All domestic trips that include an overnight stay require approval from the traveler\u0027s direct manager before anything is booked. International travel is stricter: it requires written approval from a director at least 10 business days before departure, and travel to countries on the elevated-risk list also needs sign-off from the security team. Trips booked without the required approval are not reimbursed, even if the trip itself was necessary for the business. BOOKING. Flights, hotels and rental cars must be booked through the approved travel agency so that the company can account for its travelers in an emergency. Economy class is required for flights shorter than six hours. For flights of six hours or longer, premium economy is permitted, and business class is permitted only when a vice president has approved it in advance. Train travel is preferred over flying for any trip under four hours by rail. LODGING. Hotel stays are reimbursed up to $220 per night in Tier 1 cities (New York, San Francisco, London, Tokyo and Singapore) and up to $150 per night everywhere else. Taxes and mandatory resort fees are not counted toward the nightly limit. Stays longer than 14 consecutive nights should be arranged as corporate housing through the travel agency, because the nightly limits no longer apply to extended stays and the agency negotiates a monthly rate instead. MEALS AND INCIDENTALS.\n\nMeals are reimbursed through a flat per diem of $75 per day while traveling, which covers breakfast, lunch, dinner and small incidentals such as coffee and",
+          "score": 0.22628140449523926
+        },
+        {
+          "rank": 5,
+          "documentId": null,
+          "documentName": "acme-travel-policy.pdf",
+          "chunkId": "f05b2ef6eb47",
+          "text": "vehicles, checked luggage or hotel rooms, and they should not be connected to public wi-fi networks unless the company VPN is active. Customer data may only be stored on company-managed encrypted drives, and personal USB drives are prohibited on company devices.\n\nLOST OR STOLEN DEVICES. A lost or stolen company laptop or phone must be reported to the security desk within 4 hours of the moment the loss is discovered, by phone or through the incident portal. Once a report is filed the security team remotely locks the device immediately and wipes it after 24 hours if it has not been recovered. A loss that is",
+          "score": 0.211947500705719
+        }
+      ],
+      "latencyMs": 1162.0466333333334,
+      "attempts": 3,
+      "durationMs": 8789.2361,
+      "evaluatorResults": [
+        {
+          "evaluator": "exact-match",
+          "status": "Failed",
+          "score": 0,
+          "explanation": "[0 of 3 runs passed; scores 0.00, 0.00, 0.00] Answer differs from the expected answer after normalization.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "cosine-similarity",
+          "status": "Passed",
+          "score": 0.9571077636732497,
+          "explanation": "[3 of 3 runs passed; scores 0.96, 0.96, 0.96] Cosine similarity 0.957 (threshold 0.80). A semantic signal only; it does not prove the answer is correct.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "answer-correctness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Judge score 5/5. The actual answer is fully correct and complete, matching the expected answer exactly.",
+          "metrics": {
+            "judgeScore": 5
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "faithfulness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] All 2 claim(s) are supported by the retrieved context.",
+          "metrics": {
+            "claims": 2,
+            "unsupportedClaims": 0
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "retrieval-quality",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Recall@5 = 1.00. All expected sources retrieved (best rank 1; 5 chunks returned).",
+          "metrics": {
+            "recall@1": 1,
+            "recall@3": 1,
+            "recall@5": 1,
+            "expectedSourceRank": 1
+          },
+          "error": null,
+          "gating": true
+        }
+      ],
+      "failureReason": null,
+      "repeatOutcomes": [
+        "Passed",
+        "Passed",
+        "Passed"
+      ],
+      "flaky": false
+    },
+    {
+      "id": "vacation-accrual",
+      "category": "time-off",
+      "difficulty": "easy",
+      "question": "How many vacation days do full-time employees get per year?",
+      "expectedAnswer": "Full-time employees accrue 1.5 vacation days per month, which is 18 days per year.",
+      "outcome": "Passed",
+      "answer": "Full-time employees accrue 18 vacation days per year.",
+      "answerStatus": "Answered",
+      "retrievedChunks": [
+        {
+          "rank": 1,
+          "documentId": null,
+          "documentName": "acme-handbook.md",
+          "chunkId": "b4b15a646a05",
+          "text": "Full-time employees accrue 1.5 vacation days per month, for 18 days per year. Unused days up to 5 carry over into the next calendar year; anything above that expires on January 31.",
+          "score": 0.65636345744133
+        },
+        {
+          "rank": 2,
+          "documentId": null,
+          "documentName": "acme-handbook.md",
+          "chunkId": "e0a18e1d9992",
+          "text": "Employees receive 10 paid sick days per year. A doctor\u0027s note is required for absences longer than three consecutive days.",
+          "score": 0.4378441572189331
+        },
+        {
+          "rank": 3,
+          "documentId": null,
+          "documentName": "acme-travel-policy.pdf",
+          "chunkId": "64688b7db1d5",
+          "text": "ACME CORP TRAVEL AND DEVICE SECURITY POLICY Version 4.2. This policy applies to every employee and contractor of Acme Corp who travels on company business or uses a company-issued device. It replaces all earlier travel and device guidance. Questions about the policy should be sent to the People Operations team, and exceptions can only be granted in writing by the Chief Operating Officer. TRAVEL APPROVAL. All domestic trips that include an overnight stay require approval from the traveler\u0027s direct manager before anything is booked. International travel is stricter: it requires written approval from a director at least 10 business days before departure, and travel to countries on the elevated-risk list also needs sign-off from the security team. Trips booked without the required approval are not reimbursed, even if the trip itself was necessary for the business. BOOKING. Flights, hotels and rental cars must be booked through the approved travel agency so that the company can account for its travelers in an emergency. Economy class is required for flights shorter than six hours. For flights of six hours or longer, premium economy is permitted, and business class is permitted only when a vice president has approved it in advance. Train travel is preferred over flying for any trip under four hours by rail. LODGING. Hotel stays are reimbursed up to $220 per night in Tier 1 cities (New York, San Francisco, London, Tokyo and Singapore) and up to $150 per night everywhere else. Taxes and mandatory resort fees are not counted toward the nightly limit. Stays longer than 14 consecutive nights should be arranged as corporate housing through the travel agency, because the nightly limits no longer apply to extended stays and the agency negotiates a monthly rate instead. MEALS AND INCIDENTALS.\n\nMeals are reimbursed through a flat per diem of $75 per day while traveling, which covers breakfast, lunch, dinner and small incidentals such as coffee and",
+          "score": 0.35421669483184814
+        },
+        {
+          "rank": 4,
+          "documentId": null,
+          "documentName": "acme-travel-policy.pdf",
+          "chunkId": "455c58dd99f6",
+          "text": "and the agency negotiates a monthly rate instead. MEALS AND INCIDENTALS. Meals are reimbursed through a flat per diem of $75 per day while traveling, which covers breakfast, lunch, dinner and small incidentals such as coffee and bottled water. Alcohol is never reimbursed. On the first and last day of a trip the per diem is reduced to 75 percent, because the traveler is usually at home for one of the meals. If a client dinner is hosted, the actual cost may be claimed instead of the per diem for that day, provided the attendees are listed on the expense report. GROUND TRANSPORT. Taxis and ride-sharing are reimbursed when public transit is unavailable or unsafe, or when the traveler carries equipment that cannot reasonably be taken on a train. Personal vehicles used for business are reimbursed at $0.67 per mile, and the traveler must record the starting and ending odometer readings. Rental cars should be the smallest class that fits the group, and the company does not reimburse the optional collision waiver because it carries its own corporate insurance. EXPENSE REPORTS. Expense reports must be submitted within 30 days of the end of the trip through the finance portal. Every expense over $25 needs an itemized receipt, and a credit card slip alone is not accepted. Reports submitted after 60 days are returned unpaid and can only be reopened with approval from the finance director. Approved reports are paid in the next bi-weekly payroll run. DEVICE SECURITY. Every company laptop and phone is encrypted and managed by the IT department. Employees must keep the operating system and security tools up to date and must install updates within 7 days of release. Company devices must never be left unattended in vehicles, checked luggage or hotel rooms, and they should not be connected to public wi-fi networks unless the company VPN is active. Customer data may only be stored on company-managed encrypted drives, and personal USB drives are prohibited on company devices.",
+          "score": 0.35270148515701294
+        },
+        {
+          "rank": 5,
+          "documentId": null,
+          "documentName": "acme-handbook.md",
+          "chunkId": "472b6ea44627",
+          "text": "Employees may work remotely up to three days per week with manager approval. The company reimburses up to $50 per month for home internet. Equipment such as monitors and keyboards can be requested through the IT portal, with a one-time budget of $400.",
+          "score": 0.35137510299682617
+        }
+      ],
+      "latencyMs": 1196.8755666666666,
+      "attempts": 3,
+      "durationMs": 7338.593199999999,
+      "evaluatorResults": [
+        {
+          "evaluator": "exact-match",
+          "status": "Failed",
+          "score": 0,
+          "explanation": "[0 of 3 runs passed; scores 0.00, 0.00, 0.00] Answer differs from the expected answer after normalization.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "cosine-similarity",
+          "status": "Passed",
+          "score": 0.8882997593580454,
+          "explanation": "[3 of 3 runs passed; scores 0.90, 0.90, 0.86] Cosine similarity 0.900 (threshold 0.80). A semantic signal only; it does not prove the answer is correct.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "answer-correctness",
+          "status": "Passed",
+          "score": 0.8333333333333334,
+          "explanation": "[3 of 3 runs passed; scores 0.75, 0.75, 1.00] Judge score 4/5. The actual answer is correct but omits the detail about accruing 1.5 vacation days per month.",
+          "metrics": {
+            "judgeScore": 4.333333333333333
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "faithfulness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] All 1 claim(s) are supported by the retrieved context.",
+          "metrics": {
+            "claims": 1,
+            "unsupportedClaims": 0
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "retrieval-quality",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Recall@5 = 1.00. All expected sources retrieved (best rank 1; 5 chunks returned).",
+          "metrics": {
+            "recall@1": 1,
+            "recall@3": 1,
+            "recall@5": 1,
+            "expectedSourceRank": 1
+          },
+          "error": null,
+          "gating": true
+        }
+      ],
+      "failureReason": null,
+      "repeatOutcomes": [
+        "Passed",
+        "Passed",
+        "Passed"
+      ],
+      "flaky": false
+    },
+    {
+      "id": "vacation-expiry",
+      "category": "time-off",
+      "difficulty": "medium",
+      "question": "When do vacation days above the carryover limit expire?",
+      "expectedAnswer": "Days above the carryover limit of 5 expire on January 31.",
+      "outcome": "Passed",
+      "answer": "Vacation days above the carryover limit expire on January 31.",
+      "answerStatus": "Answered",
+      "retrievedChunks": [
+        {
+          "rank": 1,
+          "documentId": null,
+          "documentName": "acme-handbook.md",
+          "chunkId": "b4b15a646a05",
+          "text": "Full-time employees accrue 1.5 vacation days per month, for 18 days per year. Unused days up to 5 carry over into the next calendar year; anything above that expires on January 31.",
+          "score": 0.5382136106491089
+        },
+        {
+          "rank": 2,
+          "documentId": null,
+          "documentName": "acme-handbook.md",
+          "chunkId": "e0a18e1d9992",
+          "text": "Employees receive 10 paid sick days per year. A doctor\u0027s note is required for absences longer than three consecutive days.",
+          "score": 0.32178157567977905
+        },
+        {
+          "rank": 3,
+          "documentId": null,
+          "documentName": "acme-travel-policy.pdf",
+          "chunkId": "455c58dd99f6",
+          "text": "and the agency negotiates a monthly rate instead. MEALS AND INCIDENTALS. Meals are reimbursed through a flat per diem of $75 per day while traveling, which covers breakfast, lunch, dinner and small incidentals such as coffee and bottled water. Alcohol is never reimbursed. On the first and last day of a trip the per diem is reduced to 75 percent, because the traveler is usually at home for one of the meals. If a client dinner is hosted, the actual cost may be claimed instead of the per diem for that day, provided the attendees are listed on the expense report. GROUND TRANSPORT. Taxis and ride-sharing are reimbursed when public transit is unavailable or unsafe, or when the traveler carries equipment that cannot reasonably be taken on a train. Personal vehicles used for business are reimbursed at $0.67 per mile, and the traveler must record the starting and ending odometer readings. Rental cars should be the smallest class that fits the group, and the company does not reimburse the optional collision waiver because it carries its own corporate insurance. EXPENSE REPORTS. Expense reports must be submitted within 30 days of the end of the trip through the finance portal. Every expense over $25 needs an itemized receipt, and a credit card slip alone is not accepted. Reports submitted after 60 days are returned unpaid and can only be reopened with approval from the finance director. Approved reports are paid in the next bi-weekly payroll run. DEVICE SECURITY. Every company laptop and phone is encrypted and managed by the IT department. Employees must keep the operating system and security tools up to date and must install updates within 7 days of release. Company devices must never be left unattended in vehicles, checked luggage or hotel rooms, and they should not be connected to public wi-fi networks unless the company VPN is active. Customer data may only be stored on company-managed encrypted drives, and personal USB drives are prohibited on company devices.",
+          "score": 0.32096385955810547
+        },
+        {
+          "rank": 4,
+          "documentId": null,
+          "documentName": "acme-travel-policy.pdf",
+          "chunkId": "64688b7db1d5",
+          "text": "ACME CORP TRAVEL AND DEVICE SECURITY POLICY Version 4.2. This policy applies to every employee and contractor of Acme Corp who travels on company business or uses a company-issued device. It replaces all earlier travel and device guidance. Questions about the policy should be sent to the People Operations team, and exceptions can only be granted in writing by the Chief Operating Officer. TRAVEL APPROVAL. All domestic trips that include an overnight stay require approval from the traveler\u0027s direct manager before anything is booked. International travel is stricter: it requires written approval from a director at least 10 business days before departure, and travel to countries on the elevated-risk list also needs sign-off from the security team. Trips booked without the required approval are not reimbursed, even if the trip itself was necessary for the business. BOOKING. Flights, hotels and rental cars must be booked through the approved travel agency so that the company can account for its travelers in an emergency. Economy class is required for flights shorter than six hours. For flights of six hours or longer, premium economy is permitted, and business class is permitted only when a vice president has approved it in advance. Train travel is preferred over flying for any trip under four hours by rail. LODGING. Hotel stays are reimbursed up to $220 per night in Tier 1 cities (New York, San Francisco, London, Tokyo and Singapore) and up to $150 per night everywhere else. Taxes and mandatory resort fees are not counted toward the nightly limit. Stays longer than 14 consecutive nights should be arranged as corporate housing through the travel agency, because the nightly limits no longer apply to extended stays and the agency negotiates a monthly rate instead. MEALS AND INCIDENTALS.\n\nMeals are reimbursed through a flat per diem of $75 per day while traveling, which covers breakfast, lunch, dinner and small incidentals such as coffee and",
+          "score": 0.3164370059967041
+        },
+        {
+          "rank": 5,
+          "documentId": null,
+          "documentName": "acme-handbook.md",
+          "chunkId": "8ff1ba36755e",
+          "text": "Submit expense reports within 30 days of purchase using the finance portal. Receipts are required for any expense over $25. Travel must be booked through the approved travel agency; economy class is required for flights under six hours.",
+          "score": 0.2961019277572632
+        }
+      ],
+      "latencyMs": 1080.1791666666668,
+      "attempts": 3,
+      "durationMs": 6635.1242,
+      "evaluatorResults": [
+        {
+          "evaluator": "exact-match",
+          "status": "Failed",
+          "score": 0,
+          "explanation": "[0 of 3 runs passed; scores 0.00, 0.00, 0.00] Answer differs from the expected answer after normalization.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "cosine-similarity",
+          "status": "Passed",
+          "score": 0.8266158134120624,
+          "explanation": "[3 of 3 runs passed; scores 0.83, 0.83, 0.83] Cosine similarity 0.827 (threshold 0.80). A semantic signal only; it does not prove the answer is correct.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "answer-correctness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Judge score 5/5. The actual answer is fully correct and complete, matching the expected answer exactly.",
+          "metrics": {
+            "judgeScore": 5
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "faithfulness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] All 1 claim(s) are supported by the retrieved context.",
+          "metrics": {
+            "claims": 1,
+            "unsupportedClaims": 0
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "retrieval-quality",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Recall@5 = 1.00. All expected sources retrieved (best rank 1; 5 chunks returned).",
+          "metrics": {
+            "recall@1": 1,
+            "recall@3": 1,
+            "recall@5": 1,
+            "expectedSourceRank": 1
+          },
+          "error": null,
+          "gating": true
+        }
+      ],
+      "failureReason": null,
+      "repeatOutcomes": [
+        "Passed",
+        "Passed",
+        "Passed"
+      ],
+      "flaky": false
+    },
+    {
+      "id": "vacation-accrued-six-months",
+      "category": "time-off",
+      "difficulty": "hard",
+      "question": "I have worked full-time for six months. How many vacation days have I accrued?",
+      "expectedAnswer": "9 days, because full-time employees accrue 1.5 vacation days per month (1.5 x 6).",
+      "outcome": "Passed",
+      "answer": "You have accrued 9 vacation days after working full-time for six months, as full-time employees accrue 1.5 vacation days per month, totaling 9 days for 6 months [chunk:b4b15a646a05].",
+      "answerStatus": "Answered",
+      "retrievedChunks": [
+        {
+          "rank": 1,
+          "documentId": null,
+          "documentName": "acme-handbook.md",
+          "chunkId": "b4b15a646a05",
+          "text": "Full-time employees accrue 1.5 vacation days per month, for 18 days per year. Unused days up to 5 carry over into the next calendar year; anything above that expires on January 31.",
+          "score": 0.5788014531135559
+        },
+        {
+          "rank": 2,
+          "documentId": null,
+          "documentName": "acme-handbook.md",
+          "chunkId": "e0a18e1d9992",
+          "text": "Employees receive 10 paid sick days per year. A doctor\u0027s note is required for absences longer than three consecutive days.",
+          "score": 0.38136065006256104
+        },
+        {
+          "rank": 3,
+          "documentId": null,
+          "documentName": "acme-handbook.md",
+          "chunkId": "472b6ea44627",
+          "text": "Employees may work remotely up to three days per week with manager approval. The company reimburses up to $50 per month for home internet. Equipment such as monitors and keyboards can be requested through the IT portal, with a one-time budget of $400.",
+          "score": 0.2951400876045227
+        },
+        {
+          "rank": 4,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "a5b895a0a2a8",
+          "text": "to the injury to them, but not exceeding the amount payable in the previous case. If the workman leaves no dependents, the amount recoverable is the reasonable expenses of his medical attendance and burial, not exceeding L10.\n\nIn case of total or partial incapacity for work resulting from the injury, what is recovered is a weekly payment during the incapacity after the second week not exceeding 50% of the workman\u0027s average weekly earnings during the previous twelve months, if he has been so long employed, but if not, then for any less period during which he has been in the continuous employment of the same employer; such weekly payment is not to exceed L1--and in fixing it regard is to be had to the difference between the amount of his average weekly earnings before the accident and the average amount which he is able to earn after the accident. Any payments, not being wages, made by the employer in respect of the injury must also be taken into account. The weekly payment may from time to time be reviewed at the request of either party, upon evidence of a change in the circumstances since the award was made, and after six months may be redeemed by the employer by payment of a lump sum. A workman is within the act although at the time of the injury he has been in the employment for less than two weeks, and although there are no actual earnings from the same employer upon which a weekly average can be computed. But how are the average weekly earnings which he would have earned from the same employer to be estimated? The question must be determined as one of fact by reference to all the circumstances of the particular case. Suppose the workman to be engaged at six shillings a day and injured on the first day. If it can be inferred that he would have remained in such employment for a whole week, his average weekly earnings from the same employer may be taken at thirty shillings.",
+          "score": 0.28380995988845825
+        },
+        {
+          "rank": 5,
+          "documentId": null,
+          "documentName": "acme-travel-policy.pdf",
+          "chunkId": "455c58dd99f6",
+          "text": "and the agency negotiates a monthly rate instead. MEALS AND INCIDENTALS. Meals are reimbursed through a flat per diem of $75 per day while traveling, which covers breakfast, lunch, dinner and small incidentals such as coffee and bottled water. Alcohol is never reimbursed. On the first and last day of a trip the per diem is reduced to 75 percent, because the traveler is usually at home for one of the meals. If a client dinner is hosted, the actual cost may be claimed instead of the per diem for that day, provided the attendees are listed on the expense report. GROUND TRANSPORT. Taxis and ride-sharing are reimbursed when public transit is unavailable or unsafe, or when the traveler carries equipment that cannot reasonably be taken on a train. Personal vehicles used for business are reimbursed at $0.67 per mile, and the traveler must record the starting and ending odometer readings. Rental cars should be the smallest class that fits the group, and the company does not reimburse the optional collision waiver because it carries its own corporate insurance. EXPENSE REPORTS. Expense reports must be submitted within 30 days of the end of the trip through the finance portal. Every expense over $25 needs an itemized receipt, and a credit card slip alone is not accepted. Reports submitted after 60 days are returned unpaid and can only be reopened with approval from the finance director. Approved reports are paid in the next bi-weekly payroll run. DEVICE SECURITY. Every company laptop and phone is encrypted and managed by the IT department. Employees must keep the operating system and security tools up to date and must install updates within 7 days of release. Company devices must never be left unattended in vehicles, checked luggage or hotel rooms, and they should not be connected to public wi-fi networks unless the company VPN is active. Customer data may only be stored on company-managed encrypted drives, and personal USB drives are prohibited on company devices.",
+          "score": 0.2651523947715759
+        }
+      ],
+      "latencyMs": 1214.1618333333333,
+      "attempts": 3,
+      "durationMs": 8874.7008,
+      "evaluatorResults": [
+        {
+          "evaluator": "exact-match",
+          "status": "Failed",
+          "score": 0,
+          "explanation": "[0 of 3 runs passed; scores 0.00, 0.00, 0.00] Answer differs from the expected answer after normalization.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "cosine-similarity",
+          "status": "Passed",
+          "score": 0.77863419405102,
+          "explanation": "[2 of 3 runs passed; scores 0.84, 0.65, 0.85] Cosine similarity 0.839 (threshold 0.80). A semantic signal only; it does not prove the answer is correct.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "answer-correctness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Judge score 5/5. The actual answer is fully correct and complete, accurately reflecting the expected answer with the correct calculation and reasoning.",
+          "metrics": {
+            "judgeScore": 5
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "faithfulness",
+          "status": "Passed",
+          "score": 0.6666666666666666,
+          "explanation": "[2 of 3 runs passed; scores 1.00, 0.00, 1.00] All 2 claim(s) are supported by the retrieved context.",
+          "metrics": {
+            "claims": 1.6666666666666667,
+            "unsupportedClaims": 0.3333333333333333
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "retrieval-quality",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Recall@5 = 1.00. All expected sources retrieved (best rank 1; 5 chunks returned).",
+          "metrics": {
+            "recall@1": 1,
+            "recall@3": 1,
+            "recall@5": 1,
+            "expectedSourceRank": 1
+          },
+          "error": null,
+          "gating": true
+        }
+      ],
+      "failureReason": null,
+      "repeatOutcomes": [
+        "Passed",
+        "Failed",
+        "Passed"
+      ],
+      "flaky": true
+    },
+    {
+      "id": "sick-days",
+      "category": "time-off",
+      "difficulty": "easy",
+      "question": "How many paid sick days do employees get each year?",
+      "expectedAnswer": "Employees receive 10 paid sick days per year.",
+      "outcome": "Passed",
+      "answer": "Employees receive 10 paid sick days per year.",
+      "answerStatus": "Answered",
+      "retrievedChunks": [
+        {
+          "rank": 1,
+          "documentId": null,
+          "documentName": "acme-handbook.md",
+          "chunkId": "e0a18e1d9992",
+          "text": "Employees receive 10 paid sick days per year. A doctor\u0027s note is required for absences longer than three consecutive days.",
+          "score": 0.6167767941951752
+        },
+        {
+          "rank": 2,
+          "documentId": null,
+          "documentName": "acme-handbook.md",
+          "chunkId": "b4b15a646a05",
+          "text": "Full-time employees accrue 1.5 vacation days per month, for 18 days per year. Unused days up to 5 carry over into the next calendar year; anything above that expires on January 31.",
+          "score": 0.4343103766441345
+        },
+        {
+          "rank": 3,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "de5e44c0ea64",
+          "text": "to the degree that his wage-earning capacity has been affected. In case of death the compensation is either burial money or an allowance to the family varying in amount from 20 to 60% of the annual earnings according to circumstances.\n\nThe provision of compensation for accidents falls entirely upon employers, and in order to lighten the burden thus falling upon them, and at the same time to guard against the possible insolvency of an individual employer, associations or self-administering bodies of employers have been formed--usually all the employers of each particular branch of industry in a district. These associations fix the amount of compensation after each accident, and at the end of the year assess the amount upon the individual employers. There is an appeal from the association to an arbitration court, and in particularly complicated cases there may be a further appeal to the imperial insurance department. No allowance is paid until after the lapse of thirteen weeks from the accident, and in the meantime the injured person is supported from a sick fund to which the employers contribute one-third, the employee contributing two-thirds. In Germany quite twelve millions of workpeople are insured; in 1905 a sum of nearly eight millions sterling was paid for accidents, and a million and a half to the families of those killed in accidents.\n\nAustria.",
+          "score": 0.3451946973800659
+        },
+        {
+          "rank": 4,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "81503936cbcf",
+          "text": "two-thirds. In Germany quite twelve millions of workpeople are insured; in 1905 a sum of nearly eight millions sterling was paid for accidents, and a million and a half to the families of those killed in accidents. Austria.\n\nIn _Austria_ the compulsory insurance of workmen was provided for by a law of 1887, with subsequent amendments. Briefly, nearly every class of industrial worker is included under the Austrian law, which is administered by special territorial insurance institutions, each of them embracing particular classes of industries or workers. The institutions are managed by committees, one-third of the members of each committee being chosen by the minister of the interior, one-third by the employers and one-third by the workers. Compensation is payable, in case of accidents, on a scale proportionate to the injured person\u0027s wages during the preceding year. In case of death, a certain sum is paid for funeral expenses, an annuity to the widow, if one is left, equal to 20% of the deceased\u0027s annual wages--if the widow remarries, she receives a lump sum equal to three annual payments in liquidation of the annuity--an annuity to each legitimate child equal to 15%, or, if the child has no mother, equal to 20% of the father\u0027s wages; an annuity to the father or mother, if dependent on the deceased for support, equal to 20% of the annual wages. As in the English act of 1906 illegitimate children are recognized by being granted an annuity in the case of the death of a father equal to 10% of his wages. In no case can the total amount of the annuities exceed 50% of the deceased\u0027s annual wages. Where the accident has resulted in total incapacity, the workman receives an annuity equal to 60% of his wages.",
+          "score": 0.3267843723297119
+        },
+        {
+          "rank": 5,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "a5b895a0a2a8",
+          "text": "to the injury to them, but not exceeding the amount payable in the previous case. If the workman leaves no dependents, the amount recoverable is the reasonable expenses of his medical attendance and burial, not exceeding L10.\n\nIn case of total or partial incapacity for work resulting from the injury, what is recovered is a weekly payment during the incapacity after the second week not exceeding 50% of the workman\u0027s average weekly earnings during the previous twelve months, if he has been so long employed, but if not, then for any less period during which he has been in the continuous employment of the same employer; such weekly payment is not to exceed L1--and in fixing it regard is to be had to the difference between the amount of his average weekly earnings before the accident and the average amount which he is able to earn after the accident. Any payments, not being wages, made by the employer in respect of the injury must also be taken into account. The weekly payment may from time to time be reviewed at the request of either party, upon evidence of a change in the circumstances since the award was made, and after six months may be redeemed by the employer by payment of a lump sum. A workman is within the act although at the time of the injury he has been in the employment for less than two weeks, and although there are no actual earnings from the same employer upon which a weekly average can be computed. But how are the average weekly earnings which he would have earned from the same employer to be estimated? The question must be determined as one of fact by reference to all the circumstances of the particular case. Suppose the workman to be engaged at six shillings a day and injured on the first day. If it can be inferred that he would have remained in such employment for a whole week, his average weekly earnings from the same employer may be taken at thirty shillings.",
+          "score": 0.32053256034851074
+        }
+      ],
+      "latencyMs": 1042.6995333333334,
+      "attempts": 3,
+      "durationMs": 6140.4662,
+      "evaluatorResults": [
+        {
+          "evaluator": "exact-match",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Answer equals the expected answer after normalization.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "cosine-similarity",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Cosine similarity 1.000 (threshold 0.80). A semantic signal only; it does not prove the answer is correct.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "answer-correctness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Judge score 5/5. The actual answer matches the expected answer exactly, providing the correct and complete information.",
+          "metrics": {
+            "judgeScore": 5
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "faithfulness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] All 1 claim(s) are supported by the retrieved context.",
+          "metrics": {
+            "claims": 1,
+            "unsupportedClaims": 0
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "retrieval-quality",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Recall@5 = 1.00. All expected sources retrieved (best rank 1; 5 chunks returned).",
+          "metrics": {
+            "recall@1": 1,
+            "recall@3": 1,
+            "recall@5": 1,
+            "expectedSourceRank": 1
+          },
+          "error": null,
+          "gating": true
+        }
+      ],
+      "failureReason": null,
+      "repeatOutcomes": [
+        "Passed",
+        "Passed",
+        "Passed"
+      ],
+      "flaky": false
+    },
+    {
+      "id": "sick-note",
+      "category": "time-off",
+      "difficulty": "medium",
+      "question": "When do I need a doctor\u0027s note for sick leave?",
+      "expectedAnswer": "A doctor\u0027s note is required for absences longer than three consecutive days.",
+      "outcome": "Passed",
+      "answer": "A doctor\u0027s note is required for absences longer than three consecutive days.",
+      "answerStatus": "Answered",
+      "retrievedChunks": [
+        {
+          "rank": 1,
+          "documentId": null,
+          "documentName": "acme-handbook.md",
+          "chunkId": "e0a18e1d9992",
+          "text": "Employees receive 10 paid sick days per year. A doctor\u0027s note is required for absences longer than three consecutive days.",
+          "score": 0.5403239727020264
+        },
+        {
+          "rank": 2,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "d59ae24a9081",
+          "text": "otherwise than for the purposes of the employer\u0027s trade or business, or members of a police force, or out-workers, or members of the employer\u0027s family dwelling in his house. But it expressly applies to seamen. Conditions of claim.\n\nTo entitle a workman engaged in an employment to which the act applies to compensation all the following conditions must be fulfilled: (1) There must be personal injury by accident. This will exclude injury wilfully inflicted, unless the injury results in death or serious and permanent disablement, but the act introduces a new provision by making the suspension or disablement from work or death caused by certain industrial diseases \u0022accidents\u0022 within the meaning of the act. The industrial diseases specified in the 3rd schedule of the act were anthrax, ankylostomiasis, and lead, mercury, phosphorus and arsenic poisoning or their sequelae. But S 8 of the act authorized the secretary of state to make orders from time to time including other industrial diseases, and such orders have embraced glass workers\u0027 cataract, telegraphists\u0027 cramp, eczematous ulceration of the skin produced by dust or liquid, ulceration of the mucous membrane of the nose or mouth produced by dust, \u0026c. To render the employer liable the workman must either obtain a certificate of disablement or be suspended or die by reason of the disease. If the disease has been contracted by a gradual process, all the employers who have employed the workman during the previous twelve months in the employment to which the disease was due are liable to contribute a share of the compensation to the employer primarily liable. (2) The accident must arise out of and in the course of the employment. In each case it will have to be determined whether the workman was at the time of the accident in the course of his employment, and whether the accident arose out of the employment.",
+          "score": 0.29509204626083374
+        },
+        {
+          "rank": 3,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "a5b895a0a2a8",
+          "text": "to the injury to them, but not exceeding the amount payable in the previous case. If the workman leaves no dependents, the amount recoverable is the reasonable expenses of his medical attendance and burial, not exceeding L10.\n\nIn case of total or partial incapacity for work resulting from the injury, what is recovered is a weekly payment during the incapacity after the second week not exceeding 50% of the workman\u0027s average weekly earnings during the previous twelve months, if he has been so long employed, but if not, then for any less period during which he has been in the continuous employment of the same employer; such weekly payment is not to exceed L1--and in fixing it regard is to be had to the difference between the amount of his average weekly earnings before the accident and the average amount which he is able to earn after the accident. Any payments, not being wages, made by the employer in respect of the injury must also be taken into account. The weekly payment may from time to time be reviewed at the request of either party, upon evidence of a change in the circumstances since the award was made, and after six months may be redeemed by the employer by payment of a lump sum. A workman is within the act although at the time of the injury he has been in the employment for less than two weeks, and although there are no actual earnings from the same employer upon which a weekly average can be computed. But how are the average weekly earnings which he would have earned from the same employer to be estimated? The question must be determined as one of fact by reference to all the circumstances of the particular case. Suppose the workman to be engaged at six shillings a day and injured on the first day. If it can be inferred that he would have remained in such employment for a whole week, his average weekly earnings from the same employer may be taken at thirty shillings.",
+          "score": 0.28266966342926025
+        },
+        {
+          "rank": 4,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "0cb32c629730",
+          "text": "out of and in the course of the employment. In each case it will have to be determined whether the workman was at the time of the accident in the course of his employment, and whether the accident arose out of the employment.\n\nIt will have to be considered when and where the particular employment began and ended. Other difficulties have arisen and will frequently arise when the workman at the time of the accident is doing something which is no part of the work he is employed to do. So far as the decisions have gone, they indicate that if what the workman is doing is no act of service, but merely for his own pleasure, or if he is improperly meddling with that which is no part of his work, the accident does not arise out of and in the course of his employment; but if, while on his master\u0027s work, he upon an emergency acts in his master\u0027s interest, though what he does is no part of the work he is employed to do, the accident does arise out of and in the course of his employment. (3) The injury must be such as disables the workman for a period of at least one week from earning full wages at the work at which he was employed. (4) Notice of the accident must be given as soon as practicable after the happening thereof, and before the workman has voluntarily left the employment in which he was injured; and the claim for compensation (by which is meant notice that he claims compensation under the act addressed by the workman to the employer) must be made within six months from the occurrence of the accident or, in case of death, from the time of death. Want of notice of the accident or defects in it are not to be a bar to proceedings, if occasioned by mistake or other reasonable cause, and the employer is not prejudiced thereby.",
+          "score": 0.28198039531707764
+        },
+        {
+          "rank": 5,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "19a1161b4878",
+          "text": "case of death, from the time of death. Want of notice of the accident or defects in it are not to be a bar to proceedings, if occasioned by mistake or other reasonable cause, and the employer is not prejudiced thereby.\n\nBut want of notice of a claim for compensation is a bar to proceedings, unless the employer by his conduct has estopped himself from relying upon it. (5) An injured workman must, if so required by the employer, submit himself to medical examination.\n\nWhen these conditions are fulfilled, an employer who is within the act has no answer unless he can prove that the injury arose from the serious and wilful misconduct of the workman. The precise effect of these terms is not clear; but mere negligence is not within them.\n\nWhere the injury causes death, the right to compensation belongs to the workman\u0027s \u0022dependents\u0022; that is, such of the members of the workman\u0027s family as were at the time of the death wholly or in part dependent upon the earnings of the workman for their maintenance. \u0022Members of a family\u0022 means wife or husband, father, mother, grandfather, grandmother, step-father, step-mother, son, daughter, grandson, granddaughter, step-son, step-daughter, brother, sister, half-brother, half-sister. The act of 1906 makes also a very remarkable departure in including illegitimate relations in the direct line among \u0022dependents,\u0022 for where a workman, being the parent or grandparent of an illegitimate child, leaves such a child dependent upon his earnings, or, being an illegitimate child, leaves a parent or grandparent so dependent upon his earnings, such child or parent is to be included in the \u0022members of a family.\u0022\n\nAmount.",
+          "score": 0.2745808959007263
+        }
+      ],
+      "latencyMs": 1001.6725,
+      "attempts": 3,
+      "durationMs": 6530.0561,
+      "evaluatorResults": [
+        {
+          "evaluator": "exact-match",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Answer equals the expected answer after normalization.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "cosine-similarity",
+          "status": "Passed",
+          "score": 0.9999949114203787,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Cosine similarity 1.000 (threshold 0.80). A semantic signal only; it does not prove the answer is correct.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "answer-correctness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Judge score 5/5. The actual answer matches the expected answer exactly, providing the correct information without any omissions or contradictions.",
+          "metrics": {
+            "judgeScore": 5
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "faithfulness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] All 1 claim(s) are supported by the retrieved context.",
+          "metrics": {
+            "claims": 1,
+            "unsupportedClaims": 0
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "retrieval-quality",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Recall@5 = 1.00. All expected sources retrieved (best rank 1; 5 chunks returned).",
+          "metrics": {
+            "recall@1": 1,
+            "recall@3": 1,
+            "recall@5": 1,
+            "expectedSourceRank": 1
+          },
+          "error": null,
+          "gating": true
+        }
+      ],
+      "failureReason": null,
+      "repeatOutcomes": [
+        "Passed",
+        "Passed",
+        "Passed"
+      ],
+      "flaky": false
+    },
+    {
+      "id": "remote-days",
+      "category": "remote-work",
+      "difficulty": "easy",
+      "question": "How many days per week can I work remotely?",
+      "expectedAnswer": "Up to three days per week, with manager approval.",
+      "outcome": "Passed",
+      "answer": "Employees may work remotely up to three days per week with manager approval.",
+      "answerStatus": "Answered",
+      "retrievedChunks": [
+        {
+          "rank": 1,
+          "documentId": null,
+          "documentName": "acme-handbook.md",
+          "chunkId": "472b6ea44627",
+          "text": "Employees may work remotely up to three days per week with manager approval. The company reimburses up to $50 per month for home internet. Equipment such as monitors and keyboards can be requested through the IT portal, with a one-time budget of $400.",
+          "score": 0.5602444708347321
+        },
+        {
+          "rank": 2,
+          "documentId": null,
+          "documentName": "acme-travel-policy.pdf",
+          "chunkId": "455c58dd99f6",
+          "text": "and the agency negotiates a monthly rate instead. MEALS AND INCIDENTALS. Meals are reimbursed through a flat per diem of $75 per day while traveling, which covers breakfast, lunch, dinner and small incidentals such as coffee and bottled water. Alcohol is never reimbursed. On the first and last day of a trip the per diem is reduced to 75 percent, because the traveler is usually at home for one of the meals. If a client dinner is hosted, the actual cost may be claimed instead of the per diem for that day, provided the attendees are listed on the expense report. GROUND TRANSPORT. Taxis and ride-sharing are reimbursed when public transit is unavailable or unsafe, or when the traveler carries equipment that cannot reasonably be taken on a train. Personal vehicles used for business are reimbursed at $0.67 per mile, and the traveler must record the starting and ending odometer readings. Rental cars should be the smallest class that fits the group, and the company does not reimburse the optional collision waiver because it carries its own corporate insurance. EXPENSE REPORTS. Expense reports must be submitted within 30 days of the end of the trip through the finance portal. Every expense over $25 needs an itemized receipt, and a credit card slip alone is not accepted. Reports submitted after 60 days are returned unpaid and can only be reopened with approval from the finance director. Approved reports are paid in the next bi-weekly payroll run. DEVICE SECURITY. Every company laptop and phone is encrypted and managed by the IT department. Employees must keep the operating system and security tools up to date and must install updates within 7 days of release. Company devices must never be left unattended in vehicles, checked luggage or hotel rooms, and they should not be connected to public wi-fi networks unless the company VPN is active. Customer data may only be stored on company-managed encrypted drives, and personal USB drives are prohibited on company devices.",
+          "score": 0.36434465646743774
+        },
+        {
+          "rank": 3,
+          "documentId": null,
+          "documentName": "acme-handbook.md",
+          "chunkId": "b4b15a646a05",
+          "text": "Full-time employees accrue 1.5 vacation days per month, for 18 days per year. Unused days up to 5 carry over into the next calendar year; anything above that expires on January 31.",
+          "score": 0.32189369201660156
+        },
+        {
+          "rank": 4,
+          "documentId": null,
+          "documentName": "acme-travel-policy.pdf",
+          "chunkId": "64688b7db1d5",
+          "text": "ACME CORP TRAVEL AND DEVICE SECURITY POLICY Version 4.2. This policy applies to every employee and contractor of Acme Corp who travels on company business or uses a company-issued device. It replaces all earlier travel and device guidance. Questions about the policy should be sent to the People Operations team, and exceptions can only be granted in writing by the Chief Operating Officer. TRAVEL APPROVAL. All domestic trips that include an overnight stay require approval from the traveler\u0027s direct manager before anything is booked. International travel is stricter: it requires written approval from a director at least 10 business days before departure, and travel to countries on the elevated-risk list also needs sign-off from the security team. Trips booked without the required approval are not reimbursed, even if the trip itself was necessary for the business. BOOKING. Flights, hotels and rental cars must be booked through the approved travel agency so that the company can account for its travelers in an emergency. Economy class is required for flights shorter than six hours. For flights of six hours or longer, premium economy is permitted, and business class is permitted only when a vice president has approved it in advance. Train travel is preferred over flying for any trip under four hours by rail. LODGING. Hotel stays are reimbursed up to $220 per night in Tier 1 cities (New York, San Francisco, London, Tokyo and Singapore) and up to $150 per night everywhere else. Taxes and mandatory resort fees are not counted toward the nightly limit. Stays longer than 14 consecutive nights should be arranged as corporate housing through the travel agency, because the nightly limits no longer apply to extended stays and the agency negotiates a monthly rate instead. MEALS AND INCIDENTALS.\n\nMeals are reimbursed through a flat per diem of $75 per day while traveling, which covers breakfast, lunch, dinner and small incidentals such as coffee and",
+          "score": 0.2994025945663452
+        },
+        {
+          "rank": 5,
+          "documentId": null,
+          "documentName": "acme-handbook.md",
+          "chunkId": "e0a18e1d9992",
+          "text": "Employees receive 10 paid sick days per year. A doctor\u0027s note is required for absences longer than three consecutive days.",
+          "score": 0.2944742441177368
+        }
+      ],
+      "latencyMs": 1052.0416333333333,
+      "attempts": 3,
+      "durationMs": 7059.460999999999,
+      "evaluatorResults": [
+        {
+          "evaluator": "exact-match",
+          "status": "Failed",
+          "score": 0,
+          "explanation": "[0 of 3 runs passed; scores 0.00, 0.00, 0.00] Answer differs from the expected answer after normalization.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "cosine-similarity",
+          "status": "Failed",
+          "score": 0.7865177096501234,
+          "explanation": "[0 of 3 runs passed; scores 0.79, 0.79, 0.79] Cosine similarity 0.786 (threshold 0.80). A semantic signal only; it does not prove the answer is correct.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "answer-correctness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Judge score 5/5. The actual answer is fully correct and complete, matching the expected answer in both content and meaning.",
+          "metrics": {
+            "judgeScore": 5
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "faithfulness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] All 1 claim(s) are supported by the retrieved context.",
+          "metrics": {
+            "claims": 1,
+            "unsupportedClaims": 0
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "retrieval-quality",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Recall@5 = 1.00. All expected sources retrieved (best rank 1; 5 chunks returned).",
+          "metrics": {
+            "recall@1": 1,
+            "recall@3": 1,
+            "recall@5": 1,
+            "expectedSourceRank": 1
+          },
+          "error": null,
+          "gating": true
+        }
+      ],
+      "failureReason": null,
+      "repeatOutcomes": [
+        "Passed",
+        "Passed",
+        "Passed"
+      ],
+      "flaky": false
+    },
+    {
+      "id": "remote-internet",
+      "category": "remote-work",
+      "difficulty": "easy",
+      "question": "How much does the company reimburse for home internet?",
+      "expectedAnswer": "Up to $50 per month.",
+      "outcome": "Passed",
+      "answer": "The company reimburses up to $50 per month for home internet.",
+      "answerStatus": "Answered",
+      "retrievedChunks": [
+        {
+          "rank": 1,
+          "documentId": null,
+          "documentName": "acme-handbook.md",
+          "chunkId": "472b6ea44627",
+          "text": "Employees may work remotely up to three days per week with manager approval. The company reimburses up to $50 per month for home internet. Equipment such as monitors and keyboards can be requested through the IT portal, with a one-time budget of $400.",
+          "score": 0.5475343465805054
+        },
+        {
+          "rank": 2,
+          "documentId": null,
+          "documentName": "acme-travel-policy.pdf",
+          "chunkId": "455c58dd99f6",
+          "text": "and the agency negotiates a monthly rate instead. MEALS AND INCIDENTALS. Meals are reimbursed through a flat per diem of $75 per day while traveling, which covers breakfast, lunch, dinner and small incidentals such as coffee and bottled water. Alcohol is never reimbursed. On the first and last day of a trip the per diem is reduced to 75 percent, because the traveler is usually at home for one of the meals. If a client dinner is hosted, the actual cost may be claimed instead of the per diem for that day, provided the attendees are listed on the expense report. GROUND TRANSPORT. Taxis and ride-sharing are reimbursed when public transit is unavailable or unsafe, or when the traveler carries equipment that cannot reasonably be taken on a train. Personal vehicles used for business are reimbursed at $0.67 per mile, and the traveler must record the starting and ending odometer readings. Rental cars should be the smallest class that fits the group, and the company does not reimburse the optional collision waiver because it carries its own corporate insurance. EXPENSE REPORTS. Expense reports must be submitted within 30 days of the end of the trip through the finance portal. Every expense over $25 needs an itemized receipt, and a credit card slip alone is not accepted. Reports submitted after 60 days are returned unpaid and can only be reopened with approval from the finance director. Approved reports are paid in the next bi-weekly payroll run. DEVICE SECURITY. Every company laptop and phone is encrypted and managed by the IT department. Employees must keep the operating system and security tools up to date and must install updates within 7 days of release. Company devices must never be left unattended in vehicles, checked luggage or hotel rooms, and they should not be connected to public wi-fi networks unless the company VPN is active. Customer data may only be stored on company-managed encrypted drives, and personal USB drives are prohibited on company devices.",
+          "score": 0.5018105208873749
+        },
+        {
+          "rank": 3,
+          "documentId": null,
+          "documentName": "acme-travel-policy.pdf",
+          "chunkId": "64688b7db1d5",
+          "text": "ACME CORP TRAVEL AND DEVICE SECURITY POLICY Version 4.2. This policy applies to every employee and contractor of Acme Corp who travels on company business or uses a company-issued device. It replaces all earlier travel and device guidance. Questions about the policy should be sent to the People Operations team, and exceptions can only be granted in writing by the Chief Operating Officer. TRAVEL APPROVAL. All domestic trips that include an overnight stay require approval from the traveler\u0027s direct manager before anything is booked. International travel is stricter: it requires written approval from a director at least 10 business days before departure, and travel to countries on the elevated-risk list also needs sign-off from the security team. Trips booked without the required approval are not reimbursed, even if the trip itself was necessary for the business. BOOKING. Flights, hotels and rental cars must be booked through the approved travel agency so that the company can account for its travelers in an emergency. Economy class is required for flights shorter than six hours. For flights of six hours or longer, premium economy is permitted, and business class is permitted only when a vice president has approved it in advance. Train travel is preferred over flying for any trip under four hours by rail. LODGING. Hotel stays are reimbursed up to $220 per night in Tier 1 cities (New York, San Francisco, London, Tokyo and Singapore) and up to $150 per night everywhere else. Taxes and mandatory resort fees are not counted toward the nightly limit. Stays longer than 14 consecutive nights should be arranged as corporate housing through the travel agency, because the nightly limits no longer apply to extended stays and the agency negotiates a monthly rate instead. MEALS AND INCIDENTALS.\n\nMeals are reimbursed through a flat per diem of $75 per day while traveling, which covers breakfast, lunch, dinner and small incidentals such as coffee and",
+          "score": 0.4100572466850281
+        },
+        {
+          "rank": 4,
+          "documentId": null,
+          "documentName": "acme-handbook.md",
+          "chunkId": "8ff1ba36755e",
+          "text": "Submit expense reports within 30 days of purchase using the finance portal. Receipts are required for any expense over $25. Travel must be booked through the approved travel agency; economy class is required for flights under six hours.",
+          "score": 0.31282949447631836
+        },
+        {
+          "rank": 5,
+          "documentId": null,
+          "documentName": "acme-travel-policy.pdf",
+          "chunkId": "f05b2ef6eb47",
+          "text": "vehicles, checked luggage or hotel rooms, and they should not be connected to public wi-fi networks unless the company VPN is active. Customer data may only be stored on company-managed encrypted drives, and personal USB drives are prohibited on company devices.\n\nLOST OR STOLEN DEVICES. A lost or stolen company laptop or phone must be reported to the security desk within 4 hours of the moment the loss is discovered, by phone or through the incident portal. Once a report is filed the security team remotely locks the device immediately and wipes it after 24 hours if it has not been recovered. A loss that is",
+          "score": 0.31188666820526123
+        }
+      ],
+      "latencyMs": 961.6165666666667,
+      "attempts": 3,
+      "durationMs": 5893.4914,
+      "evaluatorResults": [
+        {
+          "evaluator": "exact-match",
+          "status": "Failed",
+          "score": 0,
+          "explanation": "[0 of 3 runs passed; scores 0.00, 0.00, 0.00] Answer differs from the expected answer after normalization.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "cosine-similarity",
+          "status": "Failed",
+          "score": 0.6577548167412971,
+          "explanation": "[0 of 3 runs passed; scores 0.66, 0.66, 0.66] Cosine similarity 0.658 (threshold 0.80). A semantic signal only; it does not prove the answer is correct.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "answer-correctness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Judge score 5/5. The actual answer matches the expected answer exactly, providing the correct amount of reimbursement for home internet.",
+          "metrics": {
+            "judgeScore": 5
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "faithfulness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] All 1 claim(s) are supported by the retrieved context.",
+          "metrics": {
+            "claims": 1,
+            "unsupportedClaims": 0
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "retrieval-quality",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Recall@5 = 1.00. All expected sources retrieved (best rank 1; 5 chunks returned).",
+          "metrics": {
+            "recall@1": 1,
+            "recall@3": 1,
+            "recall@5": 1,
+            "expectedSourceRank": 1
+          },
+          "error": null,
+          "gating": true
+        }
+      ],
+      "failureReason": null,
+      "repeatOutcomes": [
+        "Passed",
+        "Passed",
+        "Passed"
+      ],
+      "flaky": false
+    },
+    {
+      "id": "remote-equipment",
+      "category": "remote-work",
+      "difficulty": "medium",
+      "question": "How do I get a monitor for working from home, and what is the budget?",
+      "expectedAnswer": "Request equipment such as monitors through the IT portal; there is a one-time budget of $400.",
+      "outcome": "Passed",
+      "answer": "Employees can request a monitor through the IT portal, with a one-time budget of $400 for equipment such as monitors and keyboards.",
+      "answerStatus": "Answered",
+      "retrievedChunks": [
+        {
+          "rank": 1,
+          "documentId": null,
+          "documentName": "acme-handbook.md",
+          "chunkId": "472b6ea44627",
+          "text": "Employees may work remotely up to three days per week with manager approval. The company reimburses up to $50 per month for home internet. Equipment such as monitors and keyboards can be requested through the IT portal, with a one-time budget of $400.",
+          "score": 0.4646172523498535
+        },
+        {
+          "rank": 2,
+          "documentId": null,
+          "documentName": "acme-travel-policy.pdf",
+          "chunkId": "455c58dd99f6",
+          "text": "and the agency negotiates a monthly rate instead. MEALS AND INCIDENTALS. Meals are reimbursed through a flat per diem of $75 per day while traveling, which covers breakfast, lunch, dinner and small incidentals such as coffee and bottled water. Alcohol is never reimbursed. On the first and last day of a trip the per diem is reduced to 75 percent, because the traveler is usually at home for one of the meals. If a client dinner is hosted, the actual cost may be claimed instead of the per diem for that day, provided the attendees are listed on the expense report. GROUND TRANSPORT. Taxis and ride-sharing are reimbursed when public transit is unavailable or unsafe, or when the traveler carries equipment that cannot reasonably be taken on a train. Personal vehicles used for business are reimbursed at $0.67 per mile, and the traveler must record the starting and ending odometer readings. Rental cars should be the smallest class that fits the group, and the company does not reimburse the optional collision waiver because it carries its own corporate insurance. EXPENSE REPORTS. Expense reports must be submitted within 30 days of the end of the trip through the finance portal. Every expense over $25 needs an itemized receipt, and a credit card slip alone is not accepted. Reports submitted after 60 days are returned unpaid and can only be reopened with approval from the finance director. Approved reports are paid in the next bi-weekly payroll run. DEVICE SECURITY. Every company laptop and phone is encrypted and managed by the IT department. Employees must keep the operating system and security tools up to date and must install updates within 7 days of release. Company devices must never be left unattended in vehicles, checked luggage or hotel rooms, and they should not be connected to public wi-fi networks unless the company VPN is active. Customer data may only be stored on company-managed encrypted drives, and personal USB drives are prohibited on company devices.",
+          "score": 0.27930474281311035
+        },
+        {
+          "rank": 3,
+          "documentId": null,
+          "documentName": "acme-travel-policy.pdf",
+          "chunkId": "64688b7db1d5",
+          "text": "ACME CORP TRAVEL AND DEVICE SECURITY POLICY Version 4.2. This policy applies to every employee and contractor of Acme Corp who travels on company business or uses a company-issued device. It replaces all earlier travel and device guidance. Questions about the policy should be sent to the People Operations team, and exceptions can only be granted in writing by the Chief Operating Officer. TRAVEL APPROVAL. All domestic trips that include an overnight stay require approval from the traveler\u0027s direct manager before anything is booked. International travel is stricter: it requires written approval from a director at least 10 business days before departure, and travel to countries on the elevated-risk list also needs sign-off from the security team. Trips booked without the required approval are not reimbursed, even if the trip itself was necessary for the business. BOOKING. Flights, hotels and rental cars must be booked through the approved travel agency so that the company can account for its travelers in an emergency. Economy class is required for flights shorter than six hours. For flights of six hours or longer, premium economy is permitted, and business class is permitted only when a vice president has approved it in advance. Train travel is preferred over flying for any trip under four hours by rail. LODGING. Hotel stays are reimbursed up to $220 per night in Tier 1 cities (New York, San Francisco, London, Tokyo and Singapore) and up to $150 per night everywhere else. Taxes and mandatory resort fees are not counted toward the nightly limit. Stays longer than 14 consecutive nights should be arranged as corporate housing through the travel agency, because the nightly limits no longer apply to extended stays and the agency negotiates a monthly rate instead. MEALS AND INCIDENTALS.\n\nMeals are reimbursed through a flat per diem of $75 per day while traveling, which covers breakfast, lunch, dinner and small incidentals such as coffee and",
+          "score": 0.26376837491989136
+        },
+        {
+          "rank": 4,
+          "documentId": null,
+          "documentName": "acme-handbook.md",
+          "chunkId": "8ff1ba36755e",
+          "text": "Submit expense reports within 30 days of purchase using the finance portal. Receipts are required for any expense over $25. Travel must be booked through the approved travel agency; economy class is required for flights under six hours.",
+          "score": 0.23202073574066162
+        },
+        {
+          "rank": 5,
+          "documentId": null,
+          "documentName": "acme-travel-policy.pdf",
+          "chunkId": "f05b2ef6eb47",
+          "text": "vehicles, checked luggage or hotel rooms, and they should not be connected to public wi-fi networks unless the company VPN is active. Customer data may only be stored on company-managed encrypted drives, and personal USB drives are prohibited on company devices.\n\nLOST OR STOLEN DEVICES. A lost or stolen company laptop or phone must be reported to the security desk within 4 hours of the moment the loss is discovered, by phone or through the incident portal. Once a report is filed the security team remotely locks the device immediately and wipes it after 24 hours if it has not been recovered. A loss that is",
+          "score": 0.1715577244758606
+        }
+      ],
+      "latencyMs": 1104.3014999999998,
+      "attempts": 3,
+      "durationMs": 7111.4954,
+      "evaluatorResults": [
+        {
+          "evaluator": "exact-match",
+          "status": "Failed",
+          "score": 0,
+          "explanation": "[0 of 3 runs passed; scores 0.00, 0.00, 0.00] Answer differs from the expected answer after normalization.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "cosine-similarity",
+          "status": "Passed",
+          "score": 0.8499351532893012,
+          "explanation": "[3 of 3 runs passed; scores 0.82, 0.87, 0.87] Cosine similarity 0.816 (threshold 0.80). A semantic signal only; it does not prove the answer is correct.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "answer-correctness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Judge score 5/5. The actual answer correctly states the process for requesting a monitor and accurately reflects the budget of $400, providing complete information without contradictions.",
+          "metrics": {
+            "judgeScore": 5
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "faithfulness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] All 2 claim(s) are supported by the retrieved context.",
+          "metrics": {
+            "claims": 2,
+            "unsupportedClaims": 0
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "retrieval-quality",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Recall@5 = 1.00. All expected sources retrieved (best rank 1; 5 chunks returned).",
+          "metrics": {
+            "recall@1": 1,
+            "recall@3": 1,
+            "recall@5": 1,
+            "expectedSourceRank": 1
+          },
+          "error": null,
+          "gating": true
+        }
+      ],
+      "failureReason": null,
+      "repeatOutcomes": [
+        "Passed",
+        "Passed",
+        "Passed"
+      ],
+      "flaky": false
+    },
+    {
+      "id": "expense-deadline",
+      "category": "expenses",
+      "difficulty": "easy",
+      "question": "How long do I have to submit an expense report?",
+      "expectedAnswer": "Within 30 days of purchase, using the finance portal.",
+      "outcome": "Passed",
+      "answer": "You must submit expense reports within 30 days of purchase using the finance portal [chunk:8ff1ba36755e].",
+      "answerStatus": "Answered",
+      "retrievedChunks": [
+        {
+          "rank": 1,
+          "documentId": null,
+          "documentName": "acme-handbook.md",
+          "chunkId": "8ff1ba36755e",
+          "text": "Submit expense reports within 30 days of purchase using the finance portal. Receipts are required for any expense over $25. Travel must be booked through the approved travel agency; economy class is required for flights under six hours.",
+          "score": 0.5737049579620361
+        },
+        {
+          "rank": 2,
+          "documentId": null,
+          "documentName": "acme-travel-policy.pdf",
+          "chunkId": "455c58dd99f6",
+          "text": "and the agency negotiates a monthly rate instead. MEALS AND INCIDENTALS. Meals are reimbursed through a flat per diem of $75 per day while traveling, which covers breakfast, lunch, dinner and small incidentals such as coffee and bottled water. Alcohol is never reimbursed. On the first and last day of a trip the per diem is reduced to 75 percent, because the traveler is usually at home for one of the meals. If a client dinner is hosted, the actual cost may be claimed instead of the per diem for that day, provided the attendees are listed on the expense report. GROUND TRANSPORT. Taxis and ride-sharing are reimbursed when public transit is unavailable or unsafe, or when the traveler carries equipment that cannot reasonably be taken on a train. Personal vehicles used for business are reimbursed at $0.67 per mile, and the traveler must record the starting and ending odometer readings. Rental cars should be the smallest class that fits the group, and the company does not reimburse the optional collision waiver because it carries its own corporate insurance. EXPENSE REPORTS. Expense reports must be submitted within 30 days of the end of the trip through the finance portal. Every expense over $25 needs an itemized receipt, and a credit card slip alone is not accepted. Reports submitted after 60 days are returned unpaid and can only be reopened with approval from the finance director. Approved reports are paid in the next bi-weekly payroll run. DEVICE SECURITY. Every company laptop and phone is encrypted and managed by the IT department. Employees must keep the operating system and security tools up to date and must install updates within 7 days of release. Company devices must never be left unattended in vehicles, checked luggage or hotel rooms, and they should not be connected to public wi-fi networks unless the company VPN is active. Customer data may only be stored on company-managed encrypted drives, and personal USB drives are prohibited on company devices.",
+          "score": 0.5182518661022186
+        },
+        {
+          "rank": 3,
+          "documentId": null,
+          "documentName": "acme-travel-policy.pdf",
+          "chunkId": "740ea1f7380f",
+          "text": "hours of the moment the loss is discovered, by phone or through the incident portal. Once a report is filed the security team remotely locks the device immediately and wipes it after 24 hours if it has not been recovered. A loss that is reported late may lead to disciplinary action, and the employee may be asked to cover the replacement cost of the device when negligence is established. After a theft the employee should also file a police report and send the report number to the security team. INCIDENT REPORTING. Suspected phishing, malware infections and unauthorized access attempts must be reported to the security team through the incident portal on the same day. Employees should not try to investigate or clean up an incident on their own, because doing so can destroy evidence. The security team acknowledges every report within one hour during business hours, and critical incidents are staffed around the clock by the on-call responder. TRAVEL EMERGENCIES. If a traveler is injured, detained or caught in a natural disaster or civil unrest, they should contact the 24-hour travel assistance line first and their manager second. The company arranges medical evacuation when it is recommended by the assistance provider, and all emergency costs are covered by corporate insurance. Travelers should save the assistance line number in their phone before departure and carry a printed copy of their itinerary. POLICY REVIEW. This policy is reviewed every year by People Operations and the security team together. Changes take effect 30 days after they are announced by email to all employees. Employees who do not follow this policy may lose travel privileges, and repeated or deliberate violations may result in further disciplinary action up to and including termination of employment.",
+          "score": 0.3934248089790344
+        },
+        {
+          "rank": 4,
+          "documentId": null,
+          "documentName": "acme-travel-policy.pdf",
+          "chunkId": "64688b7db1d5",
+          "text": "ACME CORP TRAVEL AND DEVICE SECURITY POLICY Version 4.2. This policy applies to every employee and contractor of Acme Corp who travels on company business or uses a company-issued device. It replaces all earlier travel and device guidance. Questions about the policy should be sent to the People Operations team, and exceptions can only be granted in writing by the Chief Operating Officer. TRAVEL APPROVAL. All domestic trips that include an overnight stay require approval from the traveler\u0027s direct manager before anything is booked. International travel is stricter: it requires written approval from a director at least 10 business days before departure, and travel to countries on the elevated-risk list also needs sign-off from the security team. Trips booked without the required approval are not reimbursed, even if the trip itself was necessary for the business. BOOKING. Flights, hotels and rental cars must be booked through the approved travel agency so that the company can account for its travelers in an emergency. Economy class is required for flights shorter than six hours. For flights of six hours or longer, premium economy is permitted, and business class is permitted only when a vice president has approved it in advance. Train travel is preferred over flying for any trip under four hours by rail. LODGING. Hotel stays are reimbursed up to $220 per night in Tier 1 cities (New York, San Francisco, London, Tokyo and Singapore) and up to $150 per night everywhere else. Taxes and mandatory resort fees are not counted toward the nightly limit. Stays longer than 14 consecutive nights should be arranged as corporate housing through the travel agency, because the nightly limits no longer apply to extended stays and the agency negotiates a monthly rate instead. MEALS AND INCIDENTALS.\n\nMeals are reimbursed through a flat per diem of $75 per day while traveling, which covers breakfast, lunch, dinner and small incidentals such as coffee and",
+          "score": 0.35761016607284546
+        },
+        {
+          "rank": 5,
+          "documentId": null,
+          "documentName": "acme-handbook.md",
+          "chunkId": "472b6ea44627",
+          "text": "Employees may work remotely up to three days per week with manager approval. The company reimburses up to $50 per month for home internet. Equipment such as monitors and keyboards can be requested through the IT portal, with a one-time budget of $400.",
+          "score": 0.3058726191520691
+        }
+      ],
+      "latencyMs": 1167.2981666666667,
+      "attempts": 3,
+      "durationMs": 7510.2698,
+      "evaluatorResults": [
+        {
+          "evaluator": "exact-match",
+          "status": "Failed",
+          "score": 0,
+          "explanation": "[0 of 3 runs passed; scores 0.00, 0.00, 0.00] Answer differs from the expected answer after normalization.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "cosine-similarity",
+          "status": "Failed",
+          "score": 0.7229686754227517,
+          "explanation": "[0 of 3 runs passed; scores 0.72, 0.72, 0.72] Cosine similarity 0.723 (threshold 0.80). A semantic signal only; it does not prove the answer is correct.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "answer-correctness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Judge score 5/5. The actual answer is fully correct and complete, matching the expected answer without any discrepancies.",
+          "metrics": {
+            "judgeScore": 5
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "faithfulness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] All 1 claim(s) are supported by the retrieved context.",
+          "metrics": {
+            "claims": 1,
+            "unsupportedClaims": 0
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "retrieval-quality",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Recall@5 = 1.00. All expected sources retrieved (best rank 1; 5 chunks returned).",
+          "metrics": {
+            "recall@1": 1,
+            "recall@3": 1,
+            "recall@5": 1,
+            "expectedSourceRank": 1
+          },
+          "error": null,
+          "gating": true
+        }
+      ],
+      "failureReason": null,
+      "repeatOutcomes": [
+        "Passed",
+        "Passed",
+        "Passed"
+      ],
+      "flaky": false
+    },
+    {
+      "id": "expense-receipt-threshold",
+      "category": "expenses",
+      "difficulty": "medium",
+      "question": "Do I need a receipt for a $40 expense?",
+      "expectedAnswer": "Yes. Receipts are required for any expense over $25.",
+      "outcome": "Passed",
+      "answer": "Yes, a receipt is required for any expense over $25, including a $40 expense [chunk:8ff1ba36755e], [chunk:455c58dd99f6].",
+      "answerStatus": "Answered",
+      "retrievedChunks": [
+        {
+          "rank": 1,
+          "documentId": null,
+          "documentName": "acme-handbook.md",
+          "chunkId": "8ff1ba36755e",
+          "text": "Submit expense reports within 30 days of purchase using the finance portal. Receipts are required for any expense over $25. Travel must be booked through the approved travel agency; economy class is required for flights under six hours.",
+          "score": 0.43700218200683594
+        },
+        {
+          "rank": 2,
+          "documentId": null,
+          "documentName": "acme-travel-policy.pdf",
+          "chunkId": "455c58dd99f6",
+          "text": "and the agency negotiates a monthly rate instead. MEALS AND INCIDENTALS. Meals are reimbursed through a flat per diem of $75 per day while traveling, which covers breakfast, lunch, dinner and small incidentals such as coffee and bottled water. Alcohol is never reimbursed. On the first and last day of a trip the per diem is reduced to 75 percent, because the traveler is usually at home for one of the meals. If a client dinner is hosted, the actual cost may be claimed instead of the per diem for that day, provided the attendees are listed on the expense report. GROUND TRANSPORT. Taxis and ride-sharing are reimbursed when public transit is unavailable or unsafe, or when the traveler carries equipment that cannot reasonably be taken on a train. Personal vehicles used for business are reimbursed at $0.67 per mile, and the traveler must record the starting and ending odometer readings. Rental cars should be the smallest class that fits the group, and the company does not reimburse the optional collision waiver because it carries its own corporate insurance. EXPENSE REPORTS. Expense reports must be submitted within 30 days of the end of the trip through the finance portal. Every expense over $25 needs an itemized receipt, and a credit card slip alone is not accepted. Reports submitted after 60 days are returned unpaid and can only be reopened with approval from the finance director. Approved reports are paid in the next bi-weekly payroll run. DEVICE SECURITY. Every company laptop and phone is encrypted and managed by the IT department. Employees must keep the operating system and security tools up to date and must install updates within 7 days of release. Company devices must never be left unattended in vehicles, checked luggage or hotel rooms, and they should not be connected to public wi-fi networks unless the company VPN is active. Customer data may only be stored on company-managed encrypted drives, and personal USB drives are prohibited on company devices.",
+          "score": 0.4308243989944458
+        },
+        {
+          "rank": 3,
+          "documentId": null,
+          "documentName": "acme-travel-policy.pdf",
+          "chunkId": "64688b7db1d5",
+          "text": "ACME CORP TRAVEL AND DEVICE SECURITY POLICY Version 4.2. This policy applies to every employee and contractor of Acme Corp who travels on company business or uses a company-issued device. It replaces all earlier travel and device guidance. Questions about the policy should be sent to the People Operations team, and exceptions can only be granted in writing by the Chief Operating Officer. TRAVEL APPROVAL. All domestic trips that include an overnight stay require approval from the traveler\u0027s direct manager before anything is booked. International travel is stricter: it requires written approval from a director at least 10 business days before departure, and travel to countries on the elevated-risk list also needs sign-off from the security team. Trips booked without the required approval are not reimbursed, even if the trip itself was necessary for the business. BOOKING. Flights, hotels and rental cars must be booked through the approved travel agency so that the company can account for its travelers in an emergency. Economy class is required for flights shorter than six hours. For flights of six hours or longer, premium economy is permitted, and business class is permitted only when a vice president has approved it in advance. Train travel is preferred over flying for any trip under four hours by rail. LODGING. Hotel stays are reimbursed up to $220 per night in Tier 1 cities (New York, San Francisco, London, Tokyo and Singapore) and up to $150 per night everywhere else. Taxes and mandatory resort fees are not counted toward the nightly limit. Stays longer than 14 consecutive nights should be arranged as corporate housing through the travel agency, because the nightly limits no longer apply to extended stays and the agency negotiates a monthly rate instead. MEALS AND INCIDENTALS.\n\nMeals are reimbursed through a flat per diem of $75 per day while traveling, which covers breakfast, lunch, dinner and small incidentals such as coffee and",
+          "score": 0.3472362756729126
+        },
+        {
+          "rank": 4,
+          "documentId": null,
+          "documentName": "acme-handbook.md",
+          "chunkId": "472b6ea44627",
+          "text": "Employees may work remotely up to three days per week with manager approval. The company reimburses up to $50 per month for home internet. Equipment such as monitors and keyboards can be requested through the IT portal, with a one-time budget of $400.",
+          "score": 0.28494077920913696
+        },
+        {
+          "rank": 5,
+          "documentId": null,
+          "documentName": "acme-travel-policy.pdf",
+          "chunkId": "740ea1f7380f",
+          "text": "hours of the moment the loss is discovered, by phone or through the incident portal. Once a report is filed the security team remotely locks the device immediately and wipes it after 24 hours if it has not been recovered. A loss that is reported late may lead to disciplinary action, and the employee may be asked to cover the replacement cost of the device when negligence is established. After a theft the employee should also file a police report and send the report number to the security team. INCIDENT REPORTING. Suspected phishing, malware infections and unauthorized access attempts must be reported to the security team through the incident portal on the same day. Employees should not try to investigate or clean up an incident on their own, because doing so can destroy evidence. The security team acknowledges every report within one hour during business hours, and critical incidents are staffed around the clock by the on-call responder. TRAVEL EMERGENCIES. If a traveler is injured, detained or caught in a natural disaster or civil unrest, they should contact the 24-hour travel assistance line first and their manager second. The company arranges medical evacuation when it is recommended by the assistance provider, and all emergency costs are covered by corporate insurance. Travelers should save the assistance line number in their phone before departure and carry a printed copy of their itinerary. POLICY REVIEW. This policy is reviewed every year by People Operations and the security team together. Changes take effect 30 days after they are announced by email to all employees. Employees who do not follow this policy may lose travel privileges, and repeated or deliberate violations may result in further disciplinary action up to and including termination of employment.",
+          "score": 0.24134767055511475
+        }
+      ],
+      "latencyMs": 1580.0734666666667,
+      "attempts": 3,
+      "durationMs": 8451.934299999999,
+      "evaluatorResults": [
+        {
+          "evaluator": "exact-match",
+          "status": "Failed",
+          "score": 0,
+          "explanation": "[0 of 3 runs passed; scores 0.00, 0.00, 0.00] Answer differs from the expected answer after normalization.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "cosine-similarity",
+          "status": "Passed",
+          "score": 0.8787899873544371,
+          "explanation": "[3 of 3 runs passed; scores 0.88, 0.88, 0.88] Cosine similarity 0.876 (threshold 0.80). A semantic signal only; it does not prove the answer is correct.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "answer-correctness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Judge score 5/5. The actual answer correctly states that a receipt is required for any expense over $25, which includes the $40 expense, matching the expected answer perfectly.",
+          "metrics": {
+            "judgeScore": 5
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "faithfulness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] All 2 claim(s) are supported by the retrieved context.",
+          "metrics": {
+            "claims": 2,
+            "unsupportedClaims": 0
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "retrieval-quality",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Recall@5 = 1.00. All expected sources retrieved (best rank 1; 5 chunks returned).",
+          "metrics": {
+            "recall@1": 1,
+            "recall@3": 1,
+            "recall@5": 1,
+            "expectedSourceRank": 1
+          },
+          "error": null,
+          "gating": true
+        }
+      ],
+      "failureReason": null,
+      "repeatOutcomes": [
+        "Passed",
+        "Passed",
+        "Passed"
+      ],
+      "flaky": false
+    },
+    {
+      "id": "expense-flight-class",
+      "category": "expenses",
+      "difficulty": "medium",
+      "question": "What class must I book for a four-hour flight?",
+      "expectedAnswer": "Economy class, which is required for flights under six hours, booked through the approved travel agency.",
+      "outcome": "Passed",
+      "answer": "Economy class is required for flights shorter than six hours, including a four-hour flight [chunk:64688b7db1d5].",
+      "answerStatus": "Answered",
+      "retrievedChunks": [
+        {
+          "rank": 1,
+          "documentId": null,
+          "documentName": "acme-travel-policy.pdf",
+          "chunkId": "64688b7db1d5",
+          "text": "ACME CORP TRAVEL AND DEVICE SECURITY POLICY Version 4.2. This policy applies to every employee and contractor of Acme Corp who travels on company business or uses a company-issued device. It replaces all earlier travel and device guidance. Questions about the policy should be sent to the People Operations team, and exceptions can only be granted in writing by the Chief Operating Officer. TRAVEL APPROVAL. All domestic trips that include an overnight stay require approval from the traveler\u0027s direct manager before anything is booked. International travel is stricter: it requires written approval from a director at least 10 business days before departure, and travel to countries on the elevated-risk list also needs sign-off from the security team. Trips booked without the required approval are not reimbursed, even if the trip itself was necessary for the business. BOOKING. Flights, hotels and rental cars must be booked through the approved travel agency so that the company can account for its travelers in an emergency. Economy class is required for flights shorter than six hours. For flights of six hours or longer, premium economy is permitted, and business class is permitted only when a vice president has approved it in advance. Train travel is preferred over flying for any trip under four hours by rail. LODGING. Hotel stays are reimbursed up to $220 per night in Tier 1 cities (New York, San Francisco, London, Tokyo and Singapore) and up to $150 per night everywhere else. Taxes and mandatory resort fees are not counted toward the nightly limit. Stays longer than 14 consecutive nights should be arranged as corporate housing through the travel agency, because the nightly limits no longer apply to extended stays and the agency negotiates a monthly rate instead. MEALS AND INCIDENTALS.\n\nMeals are reimbursed through a flat per diem of $75 per day while traveling, which covers breakfast, lunch, dinner and small incidentals such as coffee and",
+          "score": 0.30927765369415283
+        },
+        {
+          "rank": 2,
+          "documentId": null,
+          "documentName": "acme-handbook.md",
+          "chunkId": "8ff1ba36755e",
+          "text": "Submit expense reports within 30 days of purchase using the finance portal. Receipts are required for any expense over $25. Travel must be booked through the approved travel agency; economy class is required for flights under six hours.",
+          "score": 0.2347191572189331
+        },
+        {
+          "rank": 3,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "a7a278d406ae",
+          "text": "the ratio of work performed to power expended in the same time, was in these elevators found by test to be between 70 and 75%. [Illustration: FIG. 3. Safety Air-Cushion.] Safety devices.\n\nSafety devices constitute perhaps the most important of the later improvements in elevator construction where passengers are carried. The simplest and, where practicable, most certain of them is the \u0022air-cushion\u0022, a chamber into which the cage drops if detached or from any cause allowed to fall too rapidly to the bottom, compression of the air bringing it to rest without shock (fig. 3). This chamber must be perfectly air-tight, except in so far as a purposely arranged clearance around the sides, diminishing downwards and in well-established proportion, is adjusted to permit a \u0022dash-pot\u0022 action and to prevent rebound. The air-cushion should be about one-tenth the depth of the elevator shaft; in high buildings it may be a well 20 or 30 ft. deep. The Empire building, in New York, is twenty storeys in height, the total travel of the cage is 287 ft., and the air-cushion is 50 ft. deep, extending from the floor of the third storey to the bottom of the shaft. Sliding doors of great strength, and automatic in action, at the first and second floors, are the only openings. The shaft is tapered for some distance below the third floor, and then carried straight to the bottom. An inlet valve admits air freely as the cage rises, and an adjusted safety-valve provides against excess pressure. A \u0022car,\u0022 falling freely from the twentieth storey, was checked by this arrangement without injury to a basket of eggs placed on its floor. Other safety devices consist of catches under the floor of the cage, so arranged that they are held out of engagement by the pull on the cables.",
+          "score": 0.22017168998718262
+        },
+        {
+          "rank": 4,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "a2d5789a6fa4",
+          "text": "must be smooth and easy, the stop must be capable of being made precisely where and when intended, and no danger must be incurred by the passengers from contact with running parts of the mechanism or with the walls and doors of the elevator shaft.\n\nThese requirements have been fully met in the later forms of elevator commonly employed for passenger service. Usual sizes range from loads of 1000 to 5000 lb. with speeds of from 80 to 250 ft. a minute unloaded, and 75 to 200 ft. loaded, and a height of travel of from 50 to 200 ft. In some very tall buildings, as the Singer and Metropolitan buildings in New York, elevators have been installed having a maximum speed of 600 ft. a minute, with a rise of over 500 ft. Where electric motors are employed, their speed ranges from 600 and 700 revolutions per minute in the larger to 1000 and 1200 in the smaller sizes, corresponding to from 20 down to 4 or 5 h.p. Two or more counter-weights are employed, and from four to six suspension cables ensure as nearly as possible absolute safety. The electric elevators of the Central London railway are guaranteed to raise 17,000 lb. 65 ft. in some of its shafts, in 30 secs. from start to stop. Over 100,000 ft. of 7/8 in. and 17,000 ft. of 3/4 in. steel rope are required for its 24 shafts, and each rope can carry from 16 to 22 tons without breaking. The steel used in the cables, of which there are four to six for each car and counter-weight, has a tenacity of 85 to 90 tons per sq. in. of section of wire.",
+          "score": 0.21477144956588745
+        },
+        {
+          "rank": 5,
+          "documentId": null,
+          "documentName": "britannica-sample.md",
+          "chunkId": "7152888cf1e2",
+          "text": "he desires by pressing another button inside the car. The motive power in such cases may be either electric or hydraulic, but the control of the switches or valves that govern the action of the apparatus is electric. Essentials of design, \u0026c.\n\nThe history of the elevator is chronologically extensive, but only since 1850 has rapid or important progress been effected. In that year George H. Fox \u0026 Co. built an elevator operated by the motion of a vertical screw, the nut on which carried the cage. This device was used in a number of instances, especially in hotels in the large cities, during the succeeding twenty years, and was then generally supplanted by the hydraulic lift of the kind already described as the plunger-lift. With the increased demand for power, speed, safety, convenience of manipulation, and comfort in operation, the inventive ability of the engineer developed the various systems more and more perfectly, and experience gradually showed to what service each type was best adapted and the best construction of each for its peculiar work. Whatever the class, the following are the essentials of design, construction and operation: the elevator must be safe, comfortable, speedy and convenient, must not be too expensive in either first cost or maintenance, and must be absolutely trustworthy. It must not be liable to fracture of any element of the hoisting gear that will permit either the fall of the cage or its projection by an overweighted balance upwards against the top of its shaft. It must be possible to stop it, whether in regular working or in emergency, or when accident occurs, with sufficient promptness, yet without endangering life or property, or even very seriously inconveniencing the passengers. Acceleration and retardation in starting and stopping must be smooth and easy, the stop must be capable of being made precisely where and when intended, and no danger must be incurred by the passengers from contact with running parts of the mechanism or with the walls and doors of the elevator shaft.",
+          "score": 0.2065916657447815
+        }
+      ],
+      "latencyMs": 1192.9591,
+      "attempts": 3,
+      "durationMs": 7795.4246,
+      "evaluatorResults": [
+        {
+          "evaluator": "exact-match",
+          "status": "Failed",
+          "score": 0,
+          "explanation": "[0 of 3 runs passed; scores 0.00, 0.00, 0.00] Answer differs from the expected answer after normalization.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "cosine-similarity",
+          "status": "Failed",
+          "score": 0.790547974912259,
+          "explanation": "[0 of 3 runs passed; scores 0.79, 0.79, 0.79] Cosine similarity 0.791 (threshold 0.80). A semantic signal only; it does not prove the answer is correct.",
+          "metrics": null,
+          "error": null,
+          "gating": false
+        },
+        {
+          "evaluator": "answer-correctness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Judge score 5/5. The actual answer correctly states that Economy class is required for flights shorter than six hours, which includes a four-hour flight, matching the expected answer.",
+          "metrics": {
+            "judgeScore": 5
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "faithfulness",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] All 2 claim(s) are supported by the retrieved context.",
+          "metrics": {
+            "claims": 2,
+            "unsupportedClaims": 0
+          },
+          "error": null,
+          "gating": true
+        },
+        {
+          "evaluator": "retrieval-quality",
+          "status": "Passed",
+          "score": 1,
+          "explanation": "[3 of 3 runs passed; scores 1.00, 1.00, 1.00] Recall@5 = 1.00. All expected sources retrieved (best rank 2; 5 chunks returned).",
+          "metrics": {
+            "recall@1": 0,
+            "recall@3": 1,
+            "recall@5": 1,
+            "expectedSourceRank": 2
+          },
+          "error": null,
+          "gating": true
+        }
+      ],
+      "failureReason": null,
+      "repeatOutcomes": [
+        "Passed",
+        "Passed",
+        "Passed"
+      ],
+      "flaky": false
+    }
+  ],
+  "qualityGates": {
+    "passed": true,
+    "checks": [
+      {
+        "name": "passRate",
+        "kind": "Quality",
+        "comparison": "\u003E=",
+        "actual": 1,
+        "threshold": 0.8,
+        "passed": true
+      },
+      {
+        "name": "answerCorrectness",
+        "kind": "Quality",
+        "comparison": "\u003E=",
+        "actual": 0.9861111111111112,
+        "threshold": 0.7,
+        "passed": true
+      },
+      {
+        "name": "faithfulness",
+        "kind": "Quality",
+        "comparison": "\u003E=",
+        "actual": 0.9722222222222222,
+        "threshold": 0.8,
+        "passed": true
+      },
+      {
+        "name": "recallAt5",
+        "kind": "Quality",
+        "comparison": "\u003E=",
+        "actual": 1,
+        "threshold": 0.8,
+        "passed": true
+      },
+      {
+        "name": "apiErrorRate",
+        "kind": "Reliability",
+        "comparison": "\u003C=",
+        "actual": 0,
+        "threshold": 0,
+        "passed": true
+      },
+      {
+        "name": "evaluatorErrorRate",
+        "kind": "Reliability",
+        "comparison": "\u003C=",
+        "actual": 0,
+        "threshold": 0,
+        "passed": true
+      }
+    ]
+  },
+  "regression": null
+}
